@@ -93,3 +93,11 @@ test('batch, weekly, leap days, year boundaries and DST',()=>{
  assert.equal(releaseInstant('2027-07-29',{type:'weekly',weekday:1,days:7,hour:9}).toISOString(),'2027-07-19T13:00:00.000Z')
  for(const s of [{type:'phone'},{type:'irregular'},{type:'weekly'},{type:'monthly_batch'},{...rolling,hour:25}])assert.equal(releaseInstant('2027-03-04',s),null)
 })
+test('every priced experience uses one per-person multiplier, including pairings',()=>{
+ for(const r of all)for(const i of r.items.filter(i=>i.basis==='Per person'&&r.priced)){
+  for(const size of [2,4,6].filter(n=>n<=(r.maxParty||6))){
+   assert.equal(checkCost(r.items,{[i.id]:1},size,rates,{},asOf).subtotal,Math.round(i.price*100)*size)
+   assert.equal(checkCost(r.items,{[i.id]:size},size,rates,{},asOf),null)
+  }
+ }
+})

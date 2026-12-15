@@ -12,7 +12,7 @@ api/notes.js lib/guides.js lib/integrity.mjs lib/notes.js lib/pages.js lib/profi
 public/app.js public/discovery.js public/index.html public/logic.js public/logo.png public/logo.webp
 public/style.css public/sw.js public/table.js public/views.js
 data/edit.json data/edition.json data/guides.json data/slugs.json
-scripts/backup.py scripts/health.mjs scripts/check-links.py scripts/contract.py scripts/import.py scripts/lint.mjs
+scripts/backup.py scripts/health.mjs scripts/maintenance.sh scripts/check-links.py scripts/contract.py scripts/import.py scripts/lint.mjs
 scripts/reports.py scripts/requirements.txt scripts/smoke.py scripts/venues.json
 qa/upgrade.cjs qa/v4.test.mjs qa/browsers.cjs scripts/scorecard.py scripts/routes.py qa/all-links.cjs qa/edition.test.mjs qa/editorial.test.mjs qa/lighthouse.sh
 qa/reliability.cjs qa/test.cjs qa/v3.cjs qa/workbook.py""".split()
