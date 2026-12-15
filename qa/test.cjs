@@ -81,6 +81,7 @@ const base=process.env.TEST_URL||'http://localhost:3101'
     assert.equal(await p.inputValue('[name=topic]'),'Correction')
     await check()
     if(!process.env.TEST_URL){
+      await p.route('**/api/notes',r=>r.fulfill({status:201,json:{ok:true}}))
       for(const value of ['Dining question','Correction','Restaurant recommendation']){
        await p.selectOption('[name=topic]',value)
        await p.fill('[name=email]','qa@example.invalid')

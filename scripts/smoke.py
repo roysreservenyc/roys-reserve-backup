@@ -1,12 +1,14 @@
 """Verify the public production build without credentials. Run after promotion."""
-import json,subprocess,concurrent.futures,re,sys,xml.etree.ElementTree as ET
+import os,hashlib,json,subprocess,concurrent.futures,re,sys,xml.etree.ElementTree as ET
 from pathlib import Path
-root='https://roys-reservevercelapp.vercel.app'
+root=os.environ.get('TEST_URL','https://roys-reservevercelapp.vercel.app').rstrip('/')
 def get(url,status='200'):
  r=subprocess.run(['curl','--max-time','18','--retry','1','-sS','-w','%{http_code}',url],capture_output=True)
  assert r.returncode==0 and r.stdout[-3:].decode()==str(status), (url,r.stdout[-3:])
  return r.stdout[:-3]
-v=json.loads(get(root+'/version.json'))['version']
+live=json.loads(get(root+'/version.json'))
+v=live['version']
+assert hashlib.sha256(get(root+'/edition.json')).hexdigest()==live['datasetSha256']==json.loads(Path('dist/version.json').read_text())['datasetSha256']
 assert v==json.loads(Path('dist/version.json').read_text())['version'],v
 sitemap=ET.fromstring(get(root+'/sitemap.xml'))
 urls=[el.text for el in sitemap.iter() if el.tag.endswith('}loc')]+[root+'/saved']

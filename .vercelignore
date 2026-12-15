@@ -18,3 +18,9 @@ editorial.json
 restaurant-index.json
 
 .venv
+
+.aws
+.agents
+.codex
+.github
+*.bundle

@@ -47,7 +47,7 @@ with tempfile.TemporaryDirectory() as tmp:
         for ref in (c for c in norm['calculator']if c['id']==key):
             if not r['priced']:continue
             total=sum(q*signed[k]['Verified price USD']*(ref['rounds'] if signed[k]['Category']in ('Cocktail','Mocktail')else 1)for k,q in o['lines'].items())
-            assert ref['recomputed']==total
+            assert round(ref['recomputed']*100)==round(total*100)
     r=next(r for r in published['restaurants'] if r['key']=='RR-009')
     first=r['orders'][0]
     key=next(iter(first['lines']))

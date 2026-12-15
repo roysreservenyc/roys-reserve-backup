@@ -51,6 +51,10 @@ function changePreference(value){
 }
 function applyPreference(){
  if(!menuBox)return
+ const essentials=current.items.filter(i=>i.essential&&['meat_seafood','vegetarian'].includes(i.category)&&(['Everything','Mixed dining'].includes(pref.value)||preferenceMatch(i,pref.value))).slice(0,3)
+ const quick=$('#essentials')
+ quick.hidden=essentials.length<2
+ quick.innerHTML='<i>The essentials</i> · '+essentials.map(i=>`<a href="#dish-${i.id}">${escape(i.name)}</a>`).join(' · ')
  const wanted=pref.value
  const choices=[...menuBox.querySelectorAll('[data-choice]')].map(b=>b.dataset.choice)
  const note=$('.preference-note')
@@ -61,9 +65,9 @@ function applyPreference(){
  else if(wanted!=='Everything')active=choices.filter(c=>c===wanted)
  if(wanted==='Mixed dining'&&active.length<2||!active.length){
   note.hidden=false
-  note.textContent=wanted==='Drinks'?'There’s no drinks selection here yet.':wanted==='Meat & seafood'?'No separate meat or seafood selection is listed.':current.dietType==='Not accommodated'?current.diet||'This menu cannot accommodate vegetarian diners.':'A complete vegetarian selection is unavailable here.'
-  if(isTasting(current))active=[choices[0]]
-  else if(!active.length)active=choices.filter(c=>!['Meat & seafood','Vegetarian','Pasta & sides','Pizza'].includes(c)).slice(0,1)
+  note.textContent=wanted==='Drinks'?'There’s no drinks selection here yet.':wanted==='Meat & seafood'?'No separate meat or seafood selection is listed.':current.dietType==='Not accommodated'?current.diet||'This menu cannot accommodate vegetarian diners.':current.diet||'For vegetarian choices beyond these highlights, see the restaurant’s current menu.'
+  if(isTasting(current)||choices.includes('Menu options')&&veg(current))active=['Menu options']
+  else if(!active.length&&wanted==='Drinks')active=[choices[0]]
  }
  for(const b of menuBox.querySelectorAll('[data-choice]'))b.setAttribute('aria-pressed',active.includes(b.dataset.choice))
  for(const panel of menuBox.querySelectorAll('[data-panel]'))panel.hidden=!active.includes(panel.dataset.panel)
@@ -144,6 +148,7 @@ async function checkEdition(){
   }catch{}finally{checking=false}
 }
 if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).catch(()=>{})
+setTimeout(checkEdition,4500)
 window.addEventListener('online',checkEdition)
 window.addEventListener('pageshow',e=>{if(e.persisted)checkEdition()})
 document.addEventListener('visibilitychange',checkEdition)
@@ -153,6 +158,13 @@ function checkBooking(){
  if(el&&el.dataset.booking&&needsReview({bookingVerified:el.dataset.booking}))el.innerHTML='<p>'+fallbackBooking+'</p>'
 }
 checkBooking()
+const compact=$('#compact')
+if(compact)compact.onclick=()=>{
+ const on=document.body.classList.toggle('at-table')
+ compact.setAttribute('aria-pressed',on)
+ compact.textContent=on?'Full guide':'At the table'
+ $('.profile').scrollIntoView()
+}
 const calendar=$('.calendar')
 if(calendar)calendar.onsubmit=event=>{
  event.preventDefault()
@@ -163,7 +175,7 @@ if(calendar)calendar.onsubmit=event=>{
  if(!day){status.textContent='No matching release date. Call the restaurant for its policy.';return}
  if(day<=new Date()||needsReview(booking)){status.textContent='That release has passed or needs reconfirmation.';return}
  const format=d=>d.toISOString().replace(/[-:]/g,'').split('.')[0]+'Z'
- const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Roys Reserve//NYC//EN','BEGIN:VEVENT','UID:'+booking.key+input.value+'@roys-reservevercelapp.vercel.app','DTSTAMP:'+format(new Date()),'DTSTART:'+format(day),'DTEND:'+format(new Date(+day+900000)),'SUMMARY:Check '+booking.name+' for '+input.value,'URL:'+booking.book,'END:VEVENT','END:VCALENDAR',''].join('\r\n')
+ const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Roys Reserve//NYC//EN','BEGIN:VEVENT','UID:'+booking.key+input.value+'@roys-reservevercelapp.vercel.app','DTSTAMP:'+format(new Date()),'DTSTART:'+format(day),'DTEND:'+format(new Date(+day+900000)),'SUMMARY:Check '+booking.name+' for '+input.value,'DESCRIPTION:'+booking.book,'URL:'+booking.book,'END:VEVENT','END:VCALENDAR',''].join('\r\n')
  const anchor=document.createElement('a')
  anchor.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}))
  anchor.download=booking.slug+'.ics'
@@ -190,8 +202,8 @@ const cuisine=r=>[r.cuisine,family(r)]
 const filterMap={
  area:['Neighborhood',r=>r.area],
  cuisine:['Cuisine',cuisine],
- diet:['Vegetarian experience',r=>verdict(r)],
- cost:['Menu price per person',priceRange],
+ diet:['Vegetarian experience',dietFilters],
+ cost:['Dinner per guest',r=>budgetBand(r,rates)],
  format:['Dining format',r=>r.format],
  platform:['Booking platform',r=>r.platform],
  occasion:['Occasion',r=>r.occasions]
@@ -240,7 +252,7 @@ if(directory){
  query.value=params.get('q')||''
  amount=Math.max(12,Math.min(amount,all.length))
  const fields=Object.entries(filterMap)
- $('#filters').innerHTML=`<div class="filter-head">${fields.slice(0,2).map(filterMarkup).join('')}</div><details ${fields.slice(2).some(([k])=>params.has(k))?'open':''}><summary id="additional">More filters</summary><div class="more-filters">${fields.slice(2).map(filterMarkup).join('')}</div><p class="fine">Prices refer to a verified menu per person, before drinks, taxes and gratuity. Filters exclude unknown values.</p></details><div class="result-count"><span id="total" role="status"></span><button class="text-link" id="clear">Clear filters</button></div>`
+ $('#filters').innerHTML=`<div class="filter-head">${fields.slice(0,2).map(filterMarkup).join('')}</div><details ${fields.slice(2).some(([k])=>params.has(k))?'open':''}><summary id="additional">More filters</summary><div class="more-filters">${fields.slice(2).map(filterMarkup).join('')}</div><p class="fine">Dinner per guest uses the meat &amp; seafood order for two with one drink each, tax and gratuity. Dessert is excluded. Only fully priced menus qualify.</p></details><div class="result-count"><span id="total" role="status"></span><button class="text-link" id="clear">Clear filters</button></div>`
  $('#filters').onchange=()=>{amount=12;renderDirectory(true)}
  $('#clear').onclick=()=>{
    query.value=''
@@ -283,7 +295,7 @@ if(query){
      const match=matchResult(q,r)
      if(!match)continue
      if(match.rank<3)groups.Restaurants.push([path(r),r.name+' · '+r.area])
-     for(const item of r.items)if(match.rank===3&&dishMatches(q,item,r)){
+     for(const item of r.items)if(fold(q)&&dishMatches(q,item,r)){
        groups[beverages.includes(item.category)?'Drinks':'Dishes'].push([path(r)+'#dish-'+item.id,[item.name,item.variant,r.name].filter(Boolean).join(' · ')])
      }
    }

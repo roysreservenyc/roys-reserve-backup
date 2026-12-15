@@ -19,7 +19,7 @@ const url=process.env.TEST_URL||'http://localhost:3101'
     observer.observe(document,{childList:true,subtree:true})
   })
   await p.goto(url+'/contact')
-  await p.waitForFunction(()=>navigator.serviceWorker.controller)
+  await p.waitForFunction(()=>!!navigator.serviceWorker.controller)
   await p.fill('textarea','Unsent message')
   const simulate=()=>p.evaluate(()=>dispatchEvent(new Event('online')))
   await Promise.all([p.waitForResponse('**/version.json'),simulate()])

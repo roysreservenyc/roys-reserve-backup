@@ -324,3 +324,23 @@ footer a{display:inline-flex;align-items:center}
 .sizes{display:flex;flex-wrap:wrap;gap:0 24px}
 .sizes button{font:15px Arial,sans-serif;color:var(--wine);text-decoration:underline;text-underline-offset:4px}
 .dish.portions{padding-bottom:7px}
+
+/* Keep the same live order when switching to a shorter reading view. */
+#compact{float:right;margin-left:12px;min-height:44px}
+.intro:after{content:"";display:block;clear:both}
+.at-table .profile>.back,.at-table .profile>section,.at-table .intro>:not(h1,#compact),.at-table .columns>aside,.at-table .mobile-book,.at-table .verdict p{display:none}
+.at-table .intro{padding:6px 0 12px}
+.at-table .intro h1{font-size:clamp(26px,5vw,40px);margin:0}
+.at-table #compact{float:none}
+.at-table .columns{display:block;max-width:720px;margin:auto}
+.verdict,#essentials{font-size:16px;line-height:1.4;margin:12px 0;color:var(--wine)}
+.verdict p{margin:3px 0;color:var(--soft);max-width:55ch}
+#essentials a{text-decoration:underline;text-underline-offset:4px}
+.order-actions{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.order-actions button,#composition select{min-height:44px}
+#composition select{font:inherit;padding:4px 14px;background:transparent;color:inherit;border:1px solid var(--rule)}
+#shared-order textarea{width:100%;height:145px}
+#meal-content [hidden]{display:none}
+.quantity>span,.line span:first-child{min-width:0;overflow-wrap:anywhere}
+.line span:last-child{white-space:nowrap}
+

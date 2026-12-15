@@ -2,7 +2,7 @@
 
 [Read the guide](https://roys-reservevercelapp.vercel.app) · [Restaurant index](https://roys-reservevercelapp.vercel.app/restaurants) · [Research & sources](https://roys-reservevercelapp.vercel.app/sources)
 
-This is a **public source backup**. It includes the approved website dataset, static page generator, workbook importer and tests. Keep the workbook, evidence, inbox, local environment and validation reports separately in private storage. No live credentials or personal notes are needed to run this copy.
+This is the **V4 release candidate**. The public site stays on the prior release until its promotion gates clear. It includes the approved website dataset, static page generator, workbook importer and tests. Keep the workbook, evidence, inbox, local environment and validation reports separately in private storage. No live credentials or personal notes are needed to run this copy.
 
 ## Run the public guide
 
@@ -18,7 +18,7 @@ PORT=3101 node server.mjs
 
 Open http://localhost:3101/restaurants/rubirosa#order. Local contact submissions append to `inbox.jsonl` or `LOCAL_INBOX`. The Vercel function uses the existing private Blob store. Tally remains a separate Ask Roy link.
 
-## How V3 fits together
+## How V4 fits together
 
 | File | Role |
 |---|---|
@@ -37,7 +37,7 @@ The old Rubirosa profile rendered just two public drinks. Its approved record ha
 
 ## Prepare a private editorial update
 
-Use Python 3.12 and the supplied **updated V3 workbook**. Keep the old and new copies with access controls. Work on a copy before replacing `private/ordering.xlsx`. A raw intake spreadsheet without V3 approval columns can be audited but cannot republish prior decisions.
+Use Python 3.12 and the supplied **private V4 workbook**. Keep the old and new copies with access controls. Work on a copy before replacing `private/ordering.xlsx`. A raw intake spreadsheet without V4 approval columns can be audited but cannot republish prior decisions.
 
 ```sh
 python -m venv .venv
@@ -52,14 +52,15 @@ npm run import -- private/ordering.xlsx --audit
 3. Edit the **Item Database**. Supply the exact category, dietary assessment, rank, official price/menu URL and Last reviewed. Use `Listed by restaurant` only with evidence. Keep notes, legacy claims and internal caveats separate from Public description. Verified USD prices require `Verified on official menu`, a numeric value, supported price basis and a Price checked date matching review. Leave missing prices empty. Specify a menu variant for pizza. Use the draft editorial rank to record the approved display order after reconciling prior overrides.
 4. The accepted vegetarian values are `Vegetarian as served`, `Vegan as served`, `Vegetarian by request` and `Vegan by request`. Only use these when supported. Exclude uncertain stocks, cheese, gelatin and similar ingredients from vegetarian orders. A mocktail must be listed as nonalcoholic. Do not infer alcohol content from the name.
 5. In **Curated Orders** record the guests, vegetarian and nonvegetarian counts, one example round of cocktails and mocktails, mandatory service and a short Public order note. Set Taxable service to No only when appropriate. Link each row in **Order Line Items** by restaurant, order and item ID, cost category and positive integral quantity. Include food, beverages and any suitable dessert. Review portions individually for 2, 4 and 6. For each order add Dining Cost Calculator rows for 0, 1 and 2 drinks per guest. Extend formula ranges if adding rows. The importer recomputes subtotals independently.
-6. In **Editorial Guide**, maintain public text, official menu, booking link, policy URL, phone, local release hour, window and verification dates. Use `rolling`, `matching_month`, `monthly_batch`, `weekly`, `phone`, `walk_in`, `irregular` or `unknown`. Enter a booking note for non-rolling schedules. Calendar downloads require a verified rolling or matching-month rule with an hour. A missing date in the previous month has no inferred release. For Roy’s Pick use only expressly approved firsthand text in Approved personal note.
+6. In **Editorial Guide**, maintain public text, official menu, booking link, policy URL, phone, local release hour, window and verification dates. Use `rolling`, `matching_month`, `monthly_batch`, `weekly`, `phone`, `walk_in`, `irregular` or `unknown`. Enter a booking note for non-rolling schedules. Calendar files require a complete, dated rule and Eastern hour. For a monthly batch supply a single day and month offset. Weekly rules use an explicit release weekday and minimum lead time. A missing date in the previous month has no inferred release. For Roy’s Pick use only expressly approved firsthand text in Approved personal note.
 7. After human review set **Public approval** on an item, **Approval** on an order or **Website approval** on a profile to `Approved`. Run the audit again. Inspect `private/audit/validation.json` and `private/audit/revisions.json`. Copy only the reviewed record’s fingerprint into its **Approval revision** cell as plain text. A changed, previously approved profile can stop the audit after writing the new fingerprints. Review the changes before applying a new revision. Order fingerprints also include all item revisions and quantities. The fingerprint detects accidental changes and is not an access-control mechanism. Return anything unverified to Hold.
-8. Preserve manual edits in the workbook. Review public copy separately from research notes. Summary (wide) and Recommendations (long) are compatibility views. V3 never publishes from them. The research dashboards and legacy publication statuses describe earlier review stages. Consult the new audit for live coverage.
+8. Preserve manual edits in the workbook. Review public copy separately from research notes. Summary (wide) and Recommendations (long) are compatibility views. V4 never publishes from them. The research dashboards and legacy publication statuses describe earlier review stages. Consult the new audit for live coverage.
 
 ## Compile and validate
 
 ```sh
 npm run import
+npm run build
 npm run links
 python scripts/reports.py
 npm run test:workbook
@@ -79,16 +80,36 @@ export NODE_PATH=/tmp/rr-qa/node_modules
 export PATH=/tmp/rr-qa/node_modules/.bin:$PATH
 npm run test:browser
 npm run test:profiles
+npm run test:engines
 ```
 
-## Publish and maintain
+## Dietary and order checks
 
-1. Keep the existing Vercel project, production domain, Blob integration and environment. No private workbook belongs in a Vercel or GitHub checkout. Publish only after reviewing the dataset diff and tests. Vercel uses `npm ci` and `npm run build` on the validated export.
-2. Stage with `vercel deploy --prod --skip-domain`. Record the previous production ID for rollback. Check the build with `vercel inspect DEPLOYMENT_ID` and use an authorized signed-in session for protected previews. Keep deployment protection enabled. After acceptance and authorization use `vercel promote DEPLOYMENT_ID`.
-3. Check the public version with `npm run smoke`. Run the two browser commands with `TEST_URL=https://roys-reservevercelapp.vercel.app` exported to avoid sending test messages. Run `bash qa/lighthouse.sh` to measure mobile and desktop pages. A propagation delay can briefly produce different versions. Verify again before signing off. Roll back with `vercel rollback PREVIOUS_ID` if a critical regression persists.
-4. Use `npm run review` at least monthly and after a restaurant changes policies. Stale release guidance falls back to official links after 30 days. Prices expire together when a unit becomes stale. Availability, booking-provider behavior, hosting limits and restaurant changes require ongoing checks. The app checks for new editions on reconnect, foregrounding and at five-minute intervals, while protecting active forms. Offline support is limited to cached content.
-5. `npm run backup` creates a public-only ZIP and Git bundle under `shared/downloads`. The allowlist excludes private notes, the workbook, inbox, local environment, dependencies and build history. `npm run backup -- --github` uses the authenticated GitHub CLI and a normal non-forced push from the existing local backup history. For a fresh clone, use the clone’s existing Git history and review the staged file list before a normal push. Keep an encrypted private backup of the workbook and contact records separately.
+Keep the 15 worksheets and use the V4 columns on the private canonical copy. Never put the workbook in source control. The historical filename `private/normalized-v3.json` remains the compatibility path for compiler output. It is regenerated on each successful import.
 
-## Scope and calculations
+* Each item needs independent Vegetarian suitability and Vegan suitability values. Use `as_served`, `modified`, `no` or `unknown`. Verify every course, including drinks, desserts and garnishes. An affirmative record needs a matching assessment and Diet source. Record the Modification when needed. Set Substantial main only for a plate that can anchor a meal. Sharing, Serves and Service period describe the actual variant. Independent evidence is required for Essential. Menu options may appear as listings without implying endorsement.
+* Use Dining format V4, Maximum party, Operating status and Mixed suitable on Editorial Guide. Diet type accepts Exceptional, Excellent, Good, Limited, Not accommodated or Not assessed. The last is internal. Missing evidence is never a negative verdict. Mixed suitability requires review of the actual full meal.
+* Review each composition on its own. All-vegetarian orders exclude any unknown, including the drink example. A balanced mixed order requires a substantial vegetarian main. The standard options have zero, half or all guests vegetarian. Add distinct approved orders for other counts. No generic scaling or substitutions. Use one per-person unit for a full-table tasting. The billing engine applies the guest count once.
+* Party size changes load the selected diet’s standard composition. Changing composition keeps compatible custom drinks for the same size. Switching restaurants clears the draft. Reset restores the reviewed order. Sharing copies text and a guide link. The link opens the guide with the receiving device’s preferences.
+* Use the matching date one calendar month ahead for The Polo Bar. Suppress the reminder when that date does not exist. For closures or corrections, record evidence and the prior value in Change Log, withdraw affected approvals, audit all dependent orders, then review the new revision. Remove a closed venue from the release through editorial review before promotion.
 
-The directory includes listings at different research stages. Menu highlights and bar selections are separate from complete group orders. A matched official listing alone does not establish universal critical support. No claim of a visit is implied. A publicly priced à la carte selection needs the nine primary scenarios and compatible verified prices for every published item, including drinks. Tasting prices are per guest and separate from table estimates. Dinner calculations use integer cents, NYC tax of 8.875% and an optional 20% pretax gratuity. A recorded mandatory service charge replaces the suggested tip. Unrecorded charges and optional extras can change the actual bill. The restaurant remains the authority on current prices, availability and dietary accommodations.
+## Bill and price review
+
+All displayed prices for one restaurant require a complete compatible set, with either a reviewed order or a supported menu experience. A restaurant may have a priced order for just one diet. Never infer an unsupported order from that price. The set expires after day 30 to prevent totals changing depending on the order selected. Scheduled builds do not reset age. Check `Price checks` and `Pricing` in the audit before expiry.
+
+Enter Mandatory service rate as a decimal. Record Taxable service, Fixed fee, Booking fee per guest, Fee taxable, Gratuity included, Additional gratuity and Tip basis. Deposit and Prepayment each have treatment, amount and nonrefundable fields. Use Credited, Additional or None. Amounts are for the whole party. Verify tax treatment on the individual policy. The example estimate uses 8.875% sales tax and 20% pretax gratuity unless already included. A mandatory service fee alone does not cancel the suggested tip. Recorded mandatory gratuities use a conservative taxable assumption when the distribution terms are unknown. Check the actual bill. Credited deposits reduce the balance. Nonrefundable payments can set a floor on the amount spent. The workbook’s legacy formulas are comparisons only. The website uses integer cents and a separate reference test.
+
+Budget bands compare the approved meat and seafood dinner for two, with one example drink each, tax, applicable mandatory fees and tip. Dessert is always excluded. No price, no comparable meal or no compatible example round means exclusion from the budget bands.
+
+## Release and monthly maintenance
+
+Run `npm run check` from a clean checkout. This builds the site, checks release integrity, runs lint and unit tests, inspects the generated routes, and reports upcoming expiry. Use `TEST_URL=http://localhost:3101 npm run test:routes` against the running server. Install Playwright’s WebKit and Firefox builds for the matching version before `npm run test:engines`. Use `OLD_DIST=/private/path/to/v3/dist npm run test:upgrade` to install a real older worker in an isolated Chromium session. The browser tests intercept sharing and contact submissions. For Lighthouse set TEST_URL to the desired origin and run `bash qa/lighthouse.sh`.
+
+Keep the private test logs under `private/v4-tests` as `browser.log`, `profiles.log` and `engines.log` for the scorecard. Run `npm run scorecard` after tests. The workbook and JSON cover the whole directory, counting absent standard combinations separately from the behavior of existing orders. Use `npm run gate:editorial` to fail on open editorial work or incomplete QA. A verified exception belongs in Restaurant Coverage with its evidence URL. Review coverage logic when introducing a new exception. Final editorial review and Final review date must be signed off by the editor in that sheet. Never use a passing build as an approval signal.
+
+Schedule `npm run check` weekly in existing CI or a private scheduler. Run `npm run links` monthly and look at each destination, including redirected venue name, city and service. Check every price and platform policy monthly, and urgently review alerts, service changes and correction emails. Preserve known-good data until a human confirms new evidence. The checks only report issues. Keep backups of the workbook and inbox in private storage.
+
+1. Keep the existing Vercel project and Blob connection. Save the prior deployment ID, Git SHA and workbook before a release. Review the staging file list. Use `npm run backup` to create a public source ZIP and Git bundle from allowlisted paths. `npm run backup -- --github --preview` targets the v4-preview branch. A clean clone of the remote reproduces the approved public data without the workbook.
+2. Create a Vercel preview from the clean candidate with `vercel deploy --build-env RELEASE_SHA=$(git rev-parse HEAD)`. Inspect build output and compare version.json, edition.json hash, app, stylesheet, service worker and pages. Run the route and browser checks on the real preview with approved access. Do not disable deployment protection. The manifest exposes only release identifiers and hashes.
+3. Only after the gates and explicit production authorization, build for the production environment with `vercel deploy --prod --skip-domain` and the same RELEASE_SHA. Check the staged artifact, then promote the reviewed deployment. Run `npm run smoke` and the route checks on production. Fast-forward the backup main branch only to the reviewed source.
+4. Roll back with `vercel rollback PREVIOUS_DEPLOYMENT_ID` and verify the public version. Recover locally with `git clone Roys-Reserve-V4.bundle restored` or clone the backup branch, then use `npm ci` and `npm run build`. Older price sets can expire between builds. Compare the source hash first and respect expiry. A changed public dataset requires a new workbook import.

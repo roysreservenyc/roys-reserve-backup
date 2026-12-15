@@ -3,6 +3,7 @@ import {readFileSync,appendFileSync} from 'node:fs'
 import {receive} from './lib/notes.js'
 http.createServer(async(req,res)=>{
  const route=req.url.split('?')[0]
+ if(route==='/collections'){res.writeHead(308,{Location:'/guides'});return res.end()}
  if(route==='/api/notes')return receive(req,res,note=>{
    appendFileSync(process.env.LOCAL_INBOX||'inbox.jsonl',JSON.stringify(note)+'\n',{mode:0o600})
  })

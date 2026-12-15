@@ -4,6 +4,8 @@ import {strict as assert} from 'node:assert'
 import {escape as e,path,needsReview,summary} from './public/views.js'
 import {home,about,contact,directory,methodology} from './lib/pages.js'
 import {guides,guideList,guide,homeSections} from './lib/guides.js'
+import {execFileSync} from 'node:child_process'
+import {compatible} from './public/discovery.js'
 import {expirePricing} from './public/logic.js'
 import {profile} from './lib/profile.js'
 const root='https://roys-reservevercelapp.vercel.app'
@@ -24,7 +26,7 @@ for(const r of all){
     for(const [id,n] of Object.entries(o.lines)){
       const item=r.items.find(i=>i.id===id)
       assert(item&&Number.isInteger(n)&&n>0)
-      assert(o.veg!==o.size||!['meat_seafood','other'].includes(item.category))
+      assert(o.veg!==o.size||compatible(item))
     }
   }
   assert(/^RR-\d{3,}$/.test(r.key)&&/^[a-z0-9-]+$/.test(r.slug))
@@ -105,7 +107,13 @@ for(const [route,html] of pages){
 
 emit('brand.png',readFileSync('public/logo.png'))
 emit('logo.webp',readFileSync('public/logo.webp'))
-emit('version.json',json({version}))
+let commit=process.env.RELEASE_SHA||process.env.VERCEL_GIT_COMMIT_SHA||null
+if(!commit&&existsSync('.git/HEAD'))commit=execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim()
+const dataset=JSON.stringify({restaurants:all,rates,refresh})
+const hash=value=>createHash('sha256').update(value).digest('hex')
+const manifest={version,commit,datasetSha256:hash(dataset),sourceSha256:hash(readFileSync('data/edition.json')),refresh,deployment:process.env.VERCEL_DEPLOYMENT_ID||process.env.VERCEL_URL||null}
+emit('edition.json',dataset)
+emit('version.json',json(manifest))
 emit('sw.js',source('sw.js').replace('__EDITION__',version).replace('__ASSETS__',json(['/','/restaurants','/guides','/saved','/about','/logo.webp',js,style])))
 emit('404.html','<!doctype html><html lang="en"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Page unavailable | Roy’s Reserve</title><link rel="stylesheet" href="'+style+'"><main class="read"><h1>Page unavailable</h1><p>That page may have moved. You can find the current guide by restaurant name.</p><a class="cta" href="/restaurants">Explore restaurants</a></main></html>')
 emit('robots.txt','User-agent: *\nAllow: /\nSitemap: '+root+'/sitemap.xml\n')

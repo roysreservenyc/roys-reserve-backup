@@ -56,6 +56,15 @@
           "value": "noindex"
         }
       ]
+    },
+    {
+      "source": "/edition.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
     }
   ],
   "redirects": [

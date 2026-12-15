@@ -23,9 +23,9 @@ const restaurants=require('../data/edition.json').restaurants
      assert(result.width<=width,url+' has horizontal overflow')
      assert.deepEqual(result.nav,['/','/restaurants','/guides','/saved','/about'])
      for(const link of ['/contact?topic=Correction','https://tally.so/r/VpzdLJ','/about#privacy'])assert(result.footer.includes(link),url)
-     assert(result.links.includes(r.book||r.website||r.map),url)
+     assert(result.links.includes(r.schedule.type==='walk_in'&&r.policy||r.book||r.website||r.map),url)
      if(r.menu)assert(result.links.includes(r.menu),url)
-     if(r.book)assert.deepEqual(result.sticky,[r.book],url)
+     if(r.book)assert.deepEqual(result.sticky,[r.schedule.type==='walk_in'&&r.policy||r.book],url)
      await p.locator('.intro a').first().click({trial:true,timeout:3500})
     }
    }))

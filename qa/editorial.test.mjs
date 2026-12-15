@@ -26,7 +26,7 @@ test('all restaurant, item, order and price references are internally consistent
  assert.equal(new Set(rs.map(r=>r.key)).size,rs.length)
  const ids=new Set()
  for(const r of rs){
-  if(r.format!=='Bar'&&r.items.length)assert(r.items.some(i=>!['cocktail','mocktail','beverage_pairing','champagne','wine','sake'].includes(i.category)))
+  if(r.format!=='Cocktail bar'&&r.items.length)assert(r.items.some(i=>!['cocktail','mocktail','beverage_pairing','champagne','wine','sake'].includes(i.category)))
   for(const i of r.items){
    assert(!ids.has(i.id));ids.add(i.id)
    assert.equal('price' in i,!!r.priced)
@@ -57,7 +57,7 @@ test('mandatory restaurant regressions',()=>{
  assert(venue(40).items.filter(i=>i.category==='vegetarian').every(i=>i.byRequest))
  assert.equal(venue(9).items.find(i=>i.name==='Gunpowder Dosa').price,21)
  assert.equal(venue(9).items.filter(i=>i.category==='dessert').length,0)
- assert(!veg(venue(8))&&!veg(venue(1)))
+ assert(!veg(venue(8))&&veg(venue(1))&&venue(1).dietType==='Limited')
  assert.equal(venue(8).items.find(i=>i.name.includes('Counter')).price,425)
  assert(venue(8).items.every(i=>i.basis==='Per person'))
  assert.match(venue(1).how,/six/)
@@ -69,7 +69,7 @@ test('mandatory restaurant regressions',()=>{
  assert(venue(4).orders.every(o=>!o.veg))
  assert(venue(10).diet.includes('consommé'))
  assert(!veg(venue(84)))
- assert(!venue(11).bookingVerified)
+ assert(venue(11).bookingVerified&&venue(11).schedule.type==='irregular')
 })
 test('Polo Bar uses matching calendar days and local time across DST',()=>{
  const r=venue(6)
@@ -97,8 +97,8 @@ test('shared units, zero, incomplete menus, variants, service, tax and gratuity'
  assert.equal(cost({large:1,free:1}).subtotal,4000)
  assert.equal(cost({pie:2}).subtotal,6000)
  const lines={pie:1,large:1,drink:2,sweet:1}
- assert.deepEqual(cost(lines),{food:8000,drinks:3000,subtotal:11000,perPerson:5500,service:0,tax:976,tip:2200,total:14176,perGuest:7088})
- assert.equal(cost(lines,{service:0.2}).tip,0)
+ assert.deepEqual(cost(lines),{food:7000,dessert:1000,credit:0,unused:0,due:14176,fees:0,drinks:3000,subtotal:11000,perPerson:5500,service:0,tax:976,tip:2200,total:14176,perGuest:7088})
+ assert.equal(cost(lines,{service:0.2}).tip,2200)
  assert.equal(cost(lines,{service:0.2}).tax,1172)
  assert.equal(cost(lines,{service:0.2,serviceTaxable:false}).tax,976)
  assert.equal(cost(lines,{included:true}).tip,0)

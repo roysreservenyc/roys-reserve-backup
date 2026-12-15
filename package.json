@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node build.mjs",
+    "build": "node build.mjs && node lib/integrity.mjs",
     "start": "npm run build && node server.mjs",
     "review": "node build.mjs --review",
     "test": "node --test qa/*.test.mjs",
@@ -14,7 +14,14 @@
     "test:browser": "node qa/v3.cjs && node qa/test.cjs && node qa/reliability.cjs",
     "smoke": "python scripts/smoke.py",
     "test:profiles": "node qa/all-links.cjs",
-    "backup": "python scripts/backup.py"
+    "backup": "python scripts/backup.py",
+    "test:engines": "node qa/browsers.cjs",
+    "test:upgrade": "node qa/upgrade.cjs",
+    "test:routes": "python scripts/routes.py",
+    "scorecard": "python scripts/scorecard.py",
+    "gate:editorial": "python scripts/scorecard.py --gate",
+    "health": "node scripts/health.mjs",
+    "check": "npm run build && npm run lint && npm test && npm run test:routes && npm run health"
   },
   "dependencies": {
     "@vercel/blob": "2.9.0"

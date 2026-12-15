@@ -10,9 +10,9 @@ export const share='<button class="share" type="button"><svg width="20" height="
 export const out=(url,label,cls='')=>url?`<a class="${cls}" href="${escape(url)}">${escape(label)} <svg width="12" height="12" aria-hidden="true" viewBox="0 0 16 16"><path d="M2 14 14 2M3 2h11v11"/></svg></a>`:''
 export const tagline=r=>[r.area,r.cuisine].map(escape).join(' · ')
 export const verdict=r=>r.dietType==='Not accommodated'?'Not accommodated':r.verdict||(r.dietType!=="Confirm preparation"&&r.dietType)||(r.verifiedDetails?.vegetarian?'Dietary notes':undefined)
-export const booking=r=>r.book?out(r.book,r.book.startsWith('tel:')?'Call to reserve':r.platform==='Restaurant'?'Reservations':'Reserve on '+r.platform,'cta reserve'):r.website?out(r.website,'Restaurant website','cta reserve'):out(r.map,'Find on map','cta')
+export const booking=r=>r.schedule?.type==='walk_in'&&r.policy?out(r.policy,'Walk-in details','cta reserve'):r.book?out(r.book,r.book.startsWith('tel:')?'Call to reserve':r.platform==='Restaurant'?'Reservations':'Reserve on '+r.platform,'cta reserve'):r.website?out(r.website,'Restaurant website','cta reserve'):out(r.map,'Find on map','cta')
 export const priceLine=r=>r.price?dollars(r.price)+' · '+escape(r.priceLabel):''
-export const isTasting=r=>r.format==='Tasting menu'||r.cuisine==='Omakase'||r.cuisine.includes('kaiseki')
+export const isTasting=r=>['Tasting menu','Omakase'].includes(r.format)||r.cuisine==='Omakase'||r.cuisine.includes('kaiseki')
 export const heading=r=>isTasting(r)?(r.cuisine==='Omakase'?'The omakase':'The tasting menu'):'What to order'
 export const fallbackBooking='Check the official booking page for current reservation details.'
 export function needsReview(r,now=Date.now()){
@@ -23,16 +23,16 @@ export function summary(r) {
   if(r.description)return r.description
   if(r.cuisine==='Omakase')return 'The chef sets the sequence. Check the seating time and dietary policy before booking.'
   if(isTasting(r))return 'The kitchen sets the menu. Check the current courses and any dietary restrictions before committing.'
-  if(r.format==='Bar')return 'Check the current drinks list and seating policy before going.'
+  if(r.format==='Cocktail bar')return 'Check the current drinks list and seating policy before going.'
   if(r.menu)return 'Read the restaurant’s own '+(r.menuLabel||'menu').toLowerCase()+' before choosing a table.'
   if(r.book)return 'Use '+(r.platform==='Restaurant'?'the restaurant’s booking page':r.platform)+' for current dates, party sizes and seating options.'
   return 'Contact the restaurant directly about the current menu and seating.'
 }
 export function card(r,pref='',highlight){
   const dish=highlight||r.items.find(i=>preferenceMatch(i,pref))||(!pref||pref==='Everything'?r.items.find(i=>!['cocktail','mocktail'].includes(i.category))||r.items[0]:null)
-  return `<article class="card">${save(r)}<a class="card-body" href="${path(r)}"><small>${tagline(r)}</small><h3>${escape(r.name)}</h3><p>${escape(summary(r))}</p>
+  return `<article class="card">${save(r)}<a class="card-body" href="${path(r)}${highlight?'#dish-'+highlight.id:''}"><small>${tagline(r)}</small><h3>${escape(r.name)}</h3><p>${escape(summary(r))}</p>
   ${dish?`<div class="pick"><i>On the menu</i> · ${escape(dish.name)}${dish.variant&&!dish.name.includes(dish.variant)?' · '+escape(dish.variant):''}</div>`:''}
-  ${pref==='Vegetarian'&&verdict(r)?`<div class="diet"> ${escape(verdict(r))}</div>`:''}
+  ${['Vegetarian','Mixed dining'].includes(pref)&&verdict(r)?`<div class="diet">Vegetarian · ${escape(verdict(r))}</div>`:''}
   ${r.price?`<div class="price" data-price="${r.key}">${priceLine(r)}</div>`:''}
   <span class="more">${r.ordered?'View orders':'Read more'} <span aria-hidden="true">→</span></span></a></article>`
 }

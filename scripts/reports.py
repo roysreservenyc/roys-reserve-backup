@@ -30,8 +30,8 @@ def report(edition,root):
         held=[i for i in inputs['items'] if i['restaurantId']==key and i['itemId'] not in ids]
         head={'ID':key,'Restaurant':r['name']}
         cat=Counter(i['category'] for i in r['items'])
-        menu=r.get('format','Unclassified')=='Tasting menu' or r['cuisine']=='Omakase'
-        bar=r.get('format','Unclassified')=='Bar'
+        menu=r.get('format','Unclassified')in ('Tasting menu','Omakase') or r['cuisine']=='Omakase'
+        bar=r.get('format','Unclassified')=='Cocktail bar'
         problems=[]
         def flag(text):
             problems.append(text)
@@ -112,9 +112,9 @@ def report(edition,root):
                 cell.fill=PatternFill('solid',fgColor='5B2026' if i==1 else 'FAF4EC' if i%2==0 else 'FFFFFF')
                 cell.alignment=Alignment(vertical='center',wrap_text=True)
     wb.save(root/'Audit.xlsx')
-    (root/'summary.md').write_text(f"""# Roy’s Reserve V3 · {as_of}
+    (root/'summary.md').write_text(f"""# Roy’s Reserve V4 · {as_of}
 
-The previous Rubirosa record contained two drinks. The legacy importer used seven sheets and the profile displayed the limited published selection. The replacement reads all 15 sheets. No cache fault was needed to explain the gap.
+The compiler reads 15 worksheets. See V4-Audit.xlsx for the full denominator, pricing expiry, dietary and booking review.
 
 {len(results)} matched restaurants, {totals['items']} public items, {totals['orders']} orders and {totals['priced']} venues with price display. {counts['Nine orders']} venues cover every party and diet. See Coverage for the distinction between menus, orders and directory listings. Counts include separately sized pizzas. Missing categories require research unless an exception is recorded. Selections reflect editorial judgment, with no claim that every menu listing has independent critical support.
 

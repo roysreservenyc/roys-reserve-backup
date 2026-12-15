@@ -7,6 +7,7 @@ const {restaurants}=require('../data/edition.json')
  try{
   for(const width of [320,375,390,430,768,1440]){
    const ctx=await browser.newContext({viewport:{width,height:850},isMobile:width<760,hasTouch:width<760})
+   await ctx.addInitScript(()=>Object.defineProperty(navigator,'share',{configurable:true,value:async data=>{window.shared=data}}))
    const p=await ctx.newPage(), errors=[]
    p.on('pageerror',e=>errors.push(e.message)); p.setDefaultTimeout(12000)
    async function check(){
@@ -56,12 +57,22 @@ const {restaurants}=require('../data/edition.json')
       $('[data-party="'+o.size+'"]').click()
       const diet=o.veg===0?'Meat & seafood':o.size===o.veg?'Vegetarian':'Mixed dining'
       $('[data-diet="'+diet+'"]').click()
+      if(o.veg&&o.veg!==o.size&&o.veg!==o.size/2){
+        const select=$('#composition select')
+        select.value=String(o.veg)
+        select.dispatchEvent(new Event('change'))
+      }
       ok($('#pref').value===diet&& !$('#meal-content').hidden,'preference mismatch')
       $('#restore').click()
-      for(const rounds of [0,1,2]){
+      window.shared=null
+      $('#share-order').click()
+      ok(window.shared?.text.includes(r.name)&&window.shared.text.includes(o.veg+' vegetarian')&&window.shared.url.endsWith('/'+r.slug+'#table'),'share detail')
+      for(const id of Object.keys(o.lines))ok(window.shared.text.includes(r.items.find(i=>i.id===id).name),'missing shared item')
+      ok(!!r.priced===window.shared.text.includes('Estimated total'),'share price')
+      for(const rounds of (Object.keys(o.lines).some(id=>['cocktail','mocktail'].includes(r.items.find(i=>i.id===id).category))?[0,1,2]:[0])){
        $('[data-rounds="'+rounds+'"]').click()
        let subtotal=0
-       const actual=[...document.querySelectorAll('#meal-list [data-qty="-1"],#drink-list [data-qty="-1"]')].map(b=>b.dataset.item)
+       const actual=[...document.querySelectorAll('#meal-list [data-qty="-1"],#dessert-list [data-qty="-1"],#drink-list [data-qty="-1"]')].map(b=>b.dataset.item)
        const expected=[]
        for(const [id,q] of Object.entries(o.lines)){
         const i=r.items.find(i=>i.id===id)
@@ -69,12 +80,12 @@ const {restaurants}=require('../data/edition.json')
         if(!count)continue
         expected.push(id)
         ok(qty(id)===count,'wrong quantity '+id)
-        if(o.veg===o.size)ok(!['meat_seafood','other'].includes(i.category),'diet')
+        if(o.veg===o.size)ok(['as_served','modified'].includes(i.vegetarian),'diet')
         if(r.priced)subtotal+=Math.round(i.price*100)*count
        }
        ok(actual.sort().join()===expected.sort().join(),'wrong items')
        const bill=$('#bill').innerText
-       ok(r.priced?bill.includes(money(subtotal)+' for')&&bill.includes(money(Math.round(subtotal/o.size))+' per person'):!bill.includes('$'),'bill '+bill)
+       ok(r.priced?bill.includes(money(subtotal)+' for')&&bill.includes(money(Math.round(subtotal/o.size))+' per guest'):!bill.includes('$'),'bill '+bill)
        ok(document.documentElement.scrollWidth<=innerWidth,'overflow')
        n++
       }
@@ -91,6 +102,10 @@ const {restaurants}=require('../data/edition.json')
       for(const cat of ['cocktail','mocktail']){
        const drink=r.items.find(i=>i.category===cat)
        if(!drink)continue
+       if(o.veg===o.size&&!['as_served','modified'].includes(drink.vegetarian)){
+        ok(!$('#adjust [data-item="'+drink.id+'"]'),'unverified drink')
+        continue
+       }
        $('#adjust [data-item="'+drink.id+'"][data-qty="1"]').click()
        ok(qty(drink.id)===1,'drink add')
        $('#drink-list [data-item="'+drink.id+'"][data-qty="-1"]').click()
@@ -101,6 +116,10 @@ const {restaurants}=require('../data/edition.json')
     },r)
     await p.click('#restore');await p.click('#custom summary');await check()
     if(r.priced){await p.click('#breakdown summary');await check()}
+    await p.click('#compact')
+    assert(!(await p.isVisible('#booking'))&&await p.isVisible('#table'))
+    await p.click('#compact')
+    assert(await p.isVisible('#booking'))
     if(r.slug==='don-angie'){
      await p.selectOption('#pref','Vegetarian')
      assert(!await p.isVisible('#meal-content'))

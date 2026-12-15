@@ -34,3 +34,23 @@ def signature(row):
  return digest({k:clean(v) for k,v in row.items() if k!='Approval revision' and clean(v)!=None})
 def order_signature(row,lines,items):
  return digest([signature(row),[[x['Item ID'],x['Restaurant ID'],x['Cost category'],clean(x['Quantity / round']),signature(items[x['Item ID']])]for x in lines]])
+
+SUITABILITY={'as_served','modified','unknown','no'}
+AFFIRMATIVE={'as_served','modified'}
+DIET={'Exceptional','Excellent','Good','Limited','Not accommodated','Not assessed'}
+FORMATS={'À la carte','Prix fixe','Tasting menu','Choice of menus','Omakase','Cocktail bar','Vegetarian','Vegan','Other'}
+BASES={'Per glass','Per shared order','Per item','Per listed item','Per person','Per pizza','Per bottle','Per ounce'}
+DETAIL={'Vegetarian suitability':'vegetarian','Vegan suitability':'vegan','Substantial main':'main','Modification':'modification','Diet source':'dietSource','Independent evidence':'independentEvidence','Sharing':'sharing','Serves':'serves','Service period':'period','Essential':'essential'}
+V4={'Item Database':[*DETAIL,'Approval revision','Public description','Menu variant','Currency'],'Curated Orders':['Gratuity included','Taxable service','Fixed fee','Booking fee per guest','Fee taxable','Tip basis','Deposit treatment','Prepayment treatment','Additional gratuity','Approval revision'],'Editorial Guide':['Dining format V4','Diet type','Mixed suitable','Maximum party','Website approval','Approval revision','Operating status']}
+def fee_policy(o,number):
+ policy={'service':number(o['Mandatory service rate (input)']) or 0,'serviceTaxable':o.get('Taxable service')!='No','included':o.get('Gratuity included')=='Yes','fixed':number(o.get('Fixed fee')) or 0,'booking':number(o.get('Booking fee per guest')) or 0,'feeTaxable':o.get('Fee taxable')!='No','tipBasis':o.get('Tip basis') or 'Subtotal','additionalTip':o.get('Additional gratuity')}
+ if policy['service']>1 or policy['tipBasis'] not in ['Subtotal','Food only','Subtotal and fees']:raise ValueError('Invalid billing policy')
+ if any(o.get(f) not in ('Yes','No')for f in ('Taxable service','Fee taxable','Gratuity included')):raise ValueError('Fee policy needs review')
+ for key in ('Deposit','Prepayment'):
+  how=o.get(key+' treatment') or 'None'
+  if how not in ['Credited','None','Additional']:raise ValueError('Unknown payment treatment')
+  amount=number(o.get(key+' amount')) or 0
+  if (amount and how=='None') or (how=='Additional' and not amount):raise ValueError('Payment amount or treatment missing')
+  policy[key.lower()]={'treatment':how,'amount':amount,'nonrefundable':o.get(key+' nonrefundable')=='Yes'}
+ return policy
+

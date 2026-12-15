@@ -1,0 +1,95 @@
+import {test} from 'node:test'
+import assert from 'node:assert/strict'
+import {readFileSync,mkdirSync,writeFileSync} from 'node:fs'
+import {matchResult,dishMatches,fold,compatible,dietFilters,orderByPreference} from '../public/discovery.js'
+import {checkCost,releaseInstant,budgetBand,pricingCurrent} from '../public/logic.js'
+const {restaurants:all,rates,refresh}=JSON.parse(readFileSync('data/edition.json'))
+const asOf=Date.parse(refresh)
+const results=[]
+test('full edition, literal and punctuation-normalized search, diets and scenario integrity',()=>{
+ assert.equal(all.length,100)
+ assert.equal(new Set(all.map(r=>r.slug)).size,all.length)
+ for(const r of all){
+  const variants=[r.name,r.name.toLowerCase(),r.name.toUpperCase(),r.name.substring(0,Math.max(2,r.name.length>>1)),'  '+r.name.replaceAll(' ','  ')+' ',r.name.replace(/[’']/g,'').replace(/[-.,]/g,' '),r.name.normalize('NFD').replace(/\p{M}/gu,'')]
+  for(const q of variants)assert(matchResult(q,r)?.rank<=1,q)
+  const seen=new Set()
+  for(const i of r.items){
+   assert(!seen.has(i.id));seen.add(i.id)
+   assert.match(i.id,new RegExp('^'+r.key+'-'))
+   assert(dishMatches(i.name,i,r),i.name)
+   const hit=matchResult(i.name,r)
+   assert(hit&& (hit.rank<3||fold(hit.item.name)===fold(i.name)),i.name)
+   for(const flag of ['vegetarian','vegan'])assert(['as_served','modified','unknown','no'].includes(i[flag]))
+   if(i.category==='vegetarian')assert(compatible(i)&&dietFilters(r).length)
+   if(i.main)assert(compatible(i))
+   assert(Number.isInteger(i.rank)&&i.rank>0)
+  }
+  if(r.dietType==='Not accommodated')assert(!dietFilters(r).length&&!orderByPreference([r],'Vegetarian').length)
+  if(r.dietType==='Limited')assert(dietFilters(r).includes('Limited'))
+  if(!r.dietType)assert(!dietFilters(r).length)
+  const scenarios=[]
+  for(const size of [2,4,6])for(let n=0;n<=size;n++){
+   const orders=r.orders.filter(o=>o.size===size&&o.veg===n)
+   assert(orders.length<=1)
+   const o=orders[0]
+   const row={size,veg:n,standard:[0,size/2,size].includes(n),present:!!o,rounds:0}
+   scenarios.push(row)
+   if(!o)continue
+   const lines=Object.entries(o.lines).map(([id,q])=>[r.items.find(i=>i.id===id),q])
+   assert(lines.length>0&&lines.every(([i,q])=>i&&Number.isInteger(q)&&q>=1&&q<=99))
+   if(n===size)assert(lines.every(([i])=>compatible(i)))
+   if(n>0)assert(lines.some(([i])=>compatible(i)&&i.main))
+   if(n<size)assert(lines.some(([i])=>i.category==='meat_seafood'))
+   if(size>r.maxParty)assert.fail('party limit')
+   for(const round of [0,1,2]){
+    if(round&&!lines.some(([i])=>['cocktail','mocktail'].includes(i.category)))continue
+    const counts=Object.fromEntries(lines.map(([i,q])=>[i.id,q*(['cocktail','mocktail'].includes(i.category)?round:1)]))
+    const result=checkCost(r.items,counts,size,rates,o,asOf)
+    row.rounds++
+    if(!pricingCurrent(r,asOf)){assert.equal(result,null);continue}
+    // Independent reference in hundredths, using integer rational half-up rounding.
+    const base=lines.reduce((s,[i])=>s+Math.round(i.price*100)*counts[i.id],0)
+    const service=Math.floor((base*Math.round(o.service*100)+50)/100)
+    const fees=Math.round((o.fixed+o.booking*size)*100)
+    const tax=Math.floor(((base+(o.serviceTaxable?service:0)+(o.feeTaxable?fees:0))*8875+50000)/100000)
+    const tip=o.included?0:Math.floor((base+2)/5)
+    const total=Math.max(base+service+fees+tax+tip,o.deposit.nonrefundable?o.deposit.amount*100:0)
+    assert.deepEqual([result.subtotal,result.service,result.fees,result.tax,result.tip,result.total,result.perGuest],[base,service,fees,tax,tip,total,Math.round(total/size)],r.name)
+   }
+  }
+  results.push({id:r.key,searchVariants:variants.length,items:seen.size,filters:dietFilters(r),budget:budgetBand(r,rates,asOf),scenarios})
+ }
+ for(const q of ['4','63','550','4 Charles','Polo','Rubirosa','Carbone','Gunpowder Dosa','martini','pizza','tiramisu','West Village','Italian','zzzzzz','']){
+  const matches=all.filter(r=>matchResult(q,r))
+  if(/^\d+$/.test(q))for(const r of matches)assert(r.name.includes(q)||matchResult(q,r).item?.name.includes(q))
+  if(q==='zzzzzz')assert.equal(matches.length,0)
+  else if(!q)assert.equal(matches.length,100)
+  else assert(matches.length,q)
+ }
+ mkdirSync('private',{recursive:true})
+ writeFileSync('private/scenarios.json',JSON.stringify(results,null,2))
+})
+test('service, payment and freshness boundary cases',()=>{
+ const i={id:'a',price:100,basis:'Per person',verifiedAt:refresh}
+ const cost=p=>checkCost([i],{a:1},2,rates,p,asOf)
+ const c=cost({service:.1,fixed:3,booking:2,serviceTaxable:false,feeTaxable:true,deposit:{amount:10,treatment:'Credited'},prepayment:{amount:5,treatment:'Credited'}})
+ assert.equal(c.tax,1837)
+ assert.equal(c.tip,4000)
+ assert.equal(c.credit,1500)
+ assert.equal(c.due,c.total-1500)
+ assert.equal(cost({included:true}).tip,0)
+ assert.equal(cost({service:.2,tipBasis:'Subtotal and fees'}).tip,4800)
+ assert.equal(checkCost([i],{a:2},2,rates,{},asOf),null)
+ assert.equal(checkCost([i],{a:1},2,rates,{},asOf+31*86400000),null)
+ assert.equal(checkCost([{...i,basis:'Per ounce'}],{a:3},2,rates,{},asOf).subtotal,30000)
+})
+test('batch, weekly, leap days, year boundaries and DST',()=>{
+ const rolling={type:'rolling',hour:10,days:1}
+ assert.equal(releaseInstant('2028-03-01',rolling).toISOString(),'2028-02-29T15:00:00.000Z')
+ assert.equal(releaseInstant('2027-01-01',rolling).getUTCFullYear(),2026)
+ assert.equal(releaseInstant('2027-03-15',{...rolling,hour:2}),null)
+ assert.equal(releaseInstant('2027-11-08',{...rolling,hour:1}),null)
+ assert.equal(releaseInstant('2027-01-02',{type:'monthly_batch',batch:'1',monthOffset:1,hour:12}).toISOString(),'2026-12-01T17:00:00.000Z')
+ assert.equal(releaseInstant('2027-07-29',{type:'weekly',weekday:1,days:7,hour:9}).toISOString(),'2027-07-19T13:00:00.000Z')
+ for(const s of [{type:'phone'},{type:'irregular'},{type:'weekly'},{type:'monthly_batch'},{...rolling,hour:25}])assert.equal(releaseInstant('2027-03-04',s),null)
+})

@@ -1,4 +1,4 @@
-"""The local V3 workbook compiler. Nothing in private/ is needed by Vercel."""
+"""The local V4 workbook compiler. Nothing in private/ is needed by Vercel."""
 from pathlib import Path
 from collections import Counter,defaultdict
 from contract import *
@@ -39,6 +39,10 @@ def parse(file):
  return tables
 def run(file,save_public=True):
  t=parse(file)
+ if save_public or 'Website approval' in t['Editorial Guide'][0]:
+  for table,fields in V4.items():
+   missing=set(fields)-set(t[table][0] if t[table] else {})
+   if missing:raise ValueError(f'{table} missing columns {missing}')
  problems=[];errors=[]
  def issue(kind,identity,why,fatal=False):
   row={'table':kind,'record':identity,'reason':why}
@@ -73,7 +77,14 @@ def run(file,save_public=True):
   if g.get('Website approval')=='Approved':
    for field,name in {'Public introduction':'description','Booking URL':'book','Booking platform':'platform','Booking verified':'bookingVerified','Booking policy':'policy','Booking note':'how','Telephone':'phone','Official menu':'menu','Menu verified':'menuChecked','Diet type':'dietType','Public dietary note':'diet','Public tip':'tip','Approved personal note':'personal'}.items():
     if g.get(field):r[name]=g[field]
-   r['schedule']={'type':g.get('Booking type')or'unknown','days':g.get('Booking window'),'hour':g.get('Release hour ET'),'batch':g.get('Batch days'),'timezone':'America/New_York'}
+   if g.get('Diet type') not in DIET or g.get('Dining format V4')not in FORMATS:issue('Editorial Guide',k,'Invalid diet or format',True)
+   if r.get('dietType')=='Not assessed':r.pop('dietType')
+   r.update(format=g['Dining format V4'],mixed=g.get('Mixed suitable')=='Yes')
+   if g.get('Maximum party'):
+    if not isinstance(g['Maximum party'],int) or g['Maximum party']<1:issue('Editorial Guide',k,'Invalid party limit',True)
+    r['maxParty']=g['Maximum party']
+   if g.get('Booking verified') and not https(g.get('Booking policy')):issue('Editorial Guide',k,'Check dated policy link')
+   r['schedule']={'monthOffset':g.get('Batch month offset'),'weekday':g.get('Release weekday'),'type':g.get('Booking type')or'unknown','days':g.get('Booking window'),'hour':g.get('Release hour ET'),'batch':g.get('Batch days'),'timezone':'America/New_York'}
   else:
    issue('Editorial Guide',k,'No separately approved website profile. Only directory fields retained.')
    r['schedule']={'type':'unknown'}
@@ -100,6 +111,18 @@ def run(file,save_public=True):
   raw['variant']=row.get('Menu variant');raw['currency']=row.get('Currency')
   raw['revision']=snapshots[uid]=signature(row)
   reason=[]
+  raw.update({v:row.get(f) for f,v in DETAIL.items()})
+  v=raw['vegetarian']
+  if raw['publicationStatus'] not in ('Approved','Hold','Archived','Draft'):reason.append('Unknown approval status')
+  if v not in SUITABILITY or raw['vegan'] not in SUITABILITY:reason.append('Invalid suitability')
+  if v in AFFIRMATIVE and (raw['dietaryAssessment'] not in VEG or not https(raw['dietSource']) or cat=='meat_seafood' or profiles[k].get('dietType')=='Not accommodated'):reason.append('Unsupported diet claim')
+  if (v=='modified' or raw['vegan']=='modified') and not raw['modification']:reason.append('Missing modification')
+  if v in AFFIRMATIVE and (v=='modified')!=('by request' in str(raw['dietaryAssessment'])):reason.append('Preparation mismatch')
+  if raw['vegan']in AFFIRMATIVE and (v not in AFFIRMATIVE or not str(raw['dietaryAssessment']).startswith('Vegan')):reason.append('Unsupported vegan claim')
+  if raw['essential']=='Yes' and not https(raw['independentEvidence']):reason.append('Missing independent evidence')
+  if cat=='vegetarian' and v not in AFFIRMATIVE:reason.append('Unconfirmed preparation')
+  if raw['priceBasis'] not in BASES|{'Market price','Variable price'}:reason.append('Unsupported price basis')
+  if raw['price'] is not None and raw['priceStatus']=='Verified on official menu' and not raw['priceVerifiedAt']:reason.append('Missing price date')
   if (row['Category']or'').lower() not in CATS:reason.append('Unknown category')
   if row['Category'] in ('Insider / special','Other beverage — review'):reason.append('Research-only record')
   for f in ('price','editorialRank','legacyRank','previousRankOverride'):
@@ -116,6 +139,7 @@ def run(file,save_public=True):
   if raw['reviewedAt'] and str(raw['reviewedAt'])>dt.date.today().isoformat():reason.append('Future review')
   if not raw['name']:reason.append('Missing item name')
   if row['Public approval']!='Approved':reason.append('Not approved')
+  if row['Public approval']=='Approved' and (not isinstance(raw['editorialRank'],int) or raw['editorialRank']<1):reason.append('Invalid public rank')
   if not reason and row.get('Approval revision')!=raw['revision']:reason.append('Changed selection requires approval')
   if cat=='meat_seafood' and raw['dietaryAssessment']!='Nonvegetarian':reason.append('Unconfirmed meat or fish')
   if cat=='vegetarian' and (raw['dietaryAssessment']not in VEG or profiles[k].get('dietType')=='Not accommodated'):reason.append('No verified vegetarian classification')
@@ -129,9 +153,13 @@ def run(file,save_public=True):
    issue('Item Database',uid,', '.join(reason));continue
   if any(i['name']==raw['name'] and i.get('variant')==raw['variant'] for i in profiles[k]['items']):issue('Item Database',uid,'Duplicate publication',True);continue
   when=raw['reviewedAt'];dates.append(when)
-  priceok=raw['price']is not None and raw['currency']=='USD' and raw['priceStatus']=='Verified on official menu' and raw['priceVerifiedAt']==when and raw['priceBasis']in ('Per glass','Per shared order','Per item','Per listed item','Per person','Per pizza','Per bottle') and (raw['priceBasis']!='Per pizza' or raw['variant'])
+  priceok=raw['price']is not None and raw['currency']=='USD' and raw['priceStatus']=='Verified on official menu' and raw['priceVerifiedAt']==when and raw['priceBasis']in BASES and bool(raw['period']) and (raw['priceBasis']!='Per pizza' or raw['variant'])
+  if raw['priceVerifiedAt'] and date(raw['priceVerifiedAt'])>dt.date.today():priceok=False
   if not priceok:issue('Item Database',uid,'Unpriced or incompatible price evidence')
   display={'id':uid,'name':raw['name'],'category':cat,'rank':raw['editorialRank'] or raw['previousRankOverride'] or raw['legacyRank'] or 1000}
+  display.update(vegetarian=raw['vegetarian'],vegan=raw['vegan'],main=raw['main']=='Yes')
+  if raw['essential']=='Yes':display['essential']=True
+  if raw['editorialTier']=='Menu option':display['listing']=True
   for field,v in [('variant',raw['variant']),('description',row.get('Public description')),('serves',row.get('Serves')),('byRequest',raw['dietaryAssessment'] in ('Vegan by request','Vegetarian by request')),('course',raw['course'] if cat=='other' else None)]:
    if v:display[field]=v
   if priceok:display.update(price=raw['price'],basis=raw['priceBasis'],verifiedAt=when)
@@ -156,7 +184,11 @@ def run(file,save_public=True):
   pin=snapshots[oid]=order_signature(o,ls,db)
   if not all(isinstance(o[a],int) for a in ('Guests','Vegetarian guests','Nonvegetarian guests')):issue('Curated Orders',oid,'Invalid guest count',True);continue
   if not ls or o['Nonvegetarian guests']+v!=guests or v<0 or v>guests or guests not in (2,4,6):issue('Curated Orders',oid,'Empty or invalid composition',True);continue
-  if o['Approval']!='Approved' or o.get('Approval revision')!=pin:issue('Curated Orders',oid,'Draft or changed order');continue
+  if o['Approval'] not in ('Approved','Hold','Draft','Archived','Draft — editorial and portion review'):issue('Curated Orders',oid,'Unknown publication status')
+  if o['Approval']!='Approved' or o.get('Approval revision')!=pin:
+   issue('Curated Orders',oid,'Draft or changed order')
+   for line in ls:issue('Order Line Items',oid+'/'+line['Item ID'],'Parent order not approved')
+   continue
   if not all(l['Item ID']in approved for l in ls):issue('Curated Orders',oid,'An item was withheld');continue
   names={l['Item ID']:l['Quantity / round'] for l in ls};cats=Counter()
   for l in ls:
@@ -165,10 +197,15 @@ def run(file,save_public=True):
    if l['Cost category']!=cost:issue('Order Line Items',oid,'Cost category mismatch',True)
   if (v and not cats['vegetarian']) or (v==guests and (cats['meat_seafood'] or cats['other'])) or (v<guests and not cats['meat_seafood']):issue('Curated Orders',oid,'Unsafe diet composition',True);continue
   if any(cats[c]!=o[c.title()+' drinkers (example)'] for c in ['cocktail','mocktail']):issue('Curated Orders',oid,'Drink count mismatch',True)
+  if v==guests and any(approved[uid]['vegetarian'] not in AFFIRMATIVE for uid in names):issue('Curated Orders',oid,'Unconfirmed course in vegetarian meal',True)
+  if v and not any(approved[uid]['main'] and approved[uid]['vegetarian'] in AFFIRMATIVE for uid in names):issue('Curated Orders',oid,'Missing vegetarian main',True)
+  if guests>profiles[k].get('maxParty',6) or any(q>99 or approved[uid].get('basis')=='Per person' and q!=1 for uid,q in names.items()):issue('Curated Orders',oid,'Party or portion limit',True)
+  try:fees=fee_policy(o,numeric)
+  except (ValueError,TypeError) as err:issue('Curated Orders',oid,str(err),True);continue
   service=numeric(o['Mandatory service rate (input)'])
   if service!=None and service>1:issue('Curated Orders',oid,'Service rate invalid',True)
   if any(a['size']==guests and a['veg']==v for a in profiles[k]['orders']):issue('Curated Orders',oid,'Duplicate scenario',True)
-  profiles[k]['orders'].append(dict(size=guests,veg=v,lines=names,note=o.get('Public order note'),service=service,serviceTaxable=o.get('Taxable service')!='No'))
+  profiles[k]['orders'].append(dict(size=guests,veg=v,lines=names,note=o.get('Public order note'),**fees))
  costs={r['Assumption']:numeric(r['Value'])for r in t['Cost Assumptions']}
  if costs.get('NYC sales tax')!=0.08875 or not 0<=costs['Default gratuity']<=1:issue('Cost Assumptions','rates','Review tax or gratuity',True)
  refs=set();compared=[]
@@ -190,19 +227,19 @@ def run(file,save_public=True):
  for k,r in profiles.items():
   r['items'].sort(key=lambda i:i['rank'])
   if not r['items']:continue
-  tasting=r.get('format')=='Tasting menu' or r['cuisine']=='Omakase'
+  tasting=r.get('format')in ('Tasting menu','Omakase') or r['cuisine']=='Omakase'
   cats={i['category'] for i in r['items']}
-  if cats<=DRINKS and r.get('format')!='Bar':
+  if cats<=DRINKS and r.get('format')!='Cocktail bar':
    issue('Website',k,'Drinks-only restaurant withheld')
    r['items']=[];continue
   allpriced=all('price'in i for i in r['items'])
   nine=all(any(o['size']==s and o['veg']==v for o in r['orders'])for s in (2,4,6)for v in (0,s//2,s))
-  priced=allpriced and (nine or tasting and 'tasting_menu'in cats)
+  priced=allpriced and (bool(r['orders']) or 'tasting_menu'in cats and (tasting or cats<=DRINKS|{'tasting_menu'}))
   r['priced']=priced
   if not priced:
    for i in r['items']:
     for attr in ('price','basis','verifiedAt'):i.pop(attr,None)
-  if priced and tasting:
+  if priced and tasting and 'tasting_menu' in cats:
    r['price']=min(i['price']for i in r['items']if i['category']=='tasting_menu')
    r['priceLabel']='Starting menu per person'
   r['ordered']=nine
