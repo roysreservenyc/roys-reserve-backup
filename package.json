@@ -1,0 +1,22 @@
+{
+  "name": "roys-reserve",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "npm run build && node server.mjs",
+    "review": "node build.mjs --review",
+    "test": "node --test qa/*.test.mjs",
+    "import": "python scripts/import.py",
+    "lint": "node scripts/lint.mjs",
+    "links": "python scripts/check-links.py",
+    "test:workbook": "python qa/workbook.py",
+    "test:browser": "node qa/v3.cjs && node qa/test.cjs && node qa/reliability.cjs",
+    "smoke": "python scripts/smoke.py",
+    "test:profiles": "node qa/all-links.cjs",
+    "backup": "python scripts/backup.py"
+  },
+  "dependencies": {
+    "@vercel/blob": "2.9.0"
+  }
+}

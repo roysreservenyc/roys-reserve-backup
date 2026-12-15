@@ -1,0 +1,16 @@
+inbox.jsonl
+node_modules/
+.vercel/
+.env*
+dist/
+*.zip
+.vercel
+
+private/
+*.xlsx
+__pycache__/
+public/images/
+shared/
+library-files/
+scratch/
+.venv/

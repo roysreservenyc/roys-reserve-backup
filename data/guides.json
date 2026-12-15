@@ -1,0 +1,169 @@
+[
+  {
+    "slug": "indian-restaurants-for-a-mixed-table",
+    "approved": true,
+    "title": "One Indian dinner, two different appetites",
+    "section": "At the table",
+    "description": "Where to order for friends who want both meat and a substantial vegetarian dinner.",
+    "date": "2026-12-15",
+    "updated": "2026-12-15",
+    "intro": "The useful question for a mixed table is what everyone can share once the starters have gone. Begin with a dish that works as a main, then keep the meat on a separate plate.",
+    "minimum": 3,
+    "entries": [
+      {
+        "id": "RR-007",
+        "item": "RR-007-I-014B78FCB",
+        "text": "Start with the morels and order bread for the sauce. Pass the butter chicken chops to the meat eaters. For another shared dish, look at the romanesco and chickpea biryani."
+      },
+      {
+        "id": "RR-015",
+        "item": "RR-015-I-84D024337",
+        "text": "Eggplant with smoked onion and peas sits on the same menu as the lamb chops. For something sharper alongside it, look at the pineapple with tamarind and curry leaves."
+      },
+      {
+        "id": "RR-058",
+        "item": "RR-058-I-35BDBBC96",
+        "text": "Pick the paneer from the vegetarian list. A plate of corn and pea cakes gives the table something crisp before the goat biryani arrives."
+      },
+      {
+        "id": "RR-059",
+        "item": "RR-059-I-ADAE2B1D9",
+        "text": "Pair the okra with paneer tikka. If someone wants the goat neck biryani, give it a serving spoon of its own."
+      }
+    ],
+    "closing": "Before the food arrives, agree on which plates can be passed around. If cross-contact is a concern, ask the kitchen about the grill, fryer and serving utensils."
+  },
+  {
+    "slug": "cocktails-and-their-alcohol-free-counterparts",
+    "approved": true,
+    "title": "A round for everyone",
+    "section": "At the bar",
+    "description": "Three New York drinks lists where the second order can be alcohol-free.",
+    "date": "2026-12-15",
+    "updated": "2026-12-15",
+    "intro": "Start with the flavor you want. Here are three ways to order a round for friends who disagree on the alcohol but like many of the same things.",
+    "minimum": 3,
+    "entries": [
+      {
+        "id": "RR-038",
+        "item": "RR-038-I-64941B313",
+        "text": "For something savory, try the Cold Pizza. Its companion across the table could be a Japanese Cold Noodle. Specify the mocktail since the original contains rum."
+      },
+      {
+        "id": "RR-009",
+        "item": "RR-009-I-4CCAE2FE5",
+        "text": "Green apple and curry leaf take the lead here. For a cocktail with the same coconut-water base, ask for the gin and hibiscus Alappuzha."
+      },
+      {
+        "id": "RR-007",
+        "item": "RR-007-I-B9D2794CE",
+        "text": "Ginger, green chili and lime put this in much the same company as the Masala Margarita. Order one of each if you want to compare the two."
+      }
+    ],
+    "closing": "If you need a drink with absolutely no alcohol, ask the bartender to check bitters, infusions and any dealcoholized ingredients before mixing."
+  },
+  {
+    "slug": "dinner-for-two-in-the-west-village",
+    "approved": true,
+    "title": "What to split in the West Village",
+    "section": "Dinner for two",
+    "description": "Three ways to build dinner around one dish, from a crisp dosa to lasagna made for two.",
+    "date": "2026-12-15",
+    "updated": "2026-12-15",
+    "intro": "Choose the dish you came for first. Then decide what to leave out. A small table fills up quickly at all three of these restaurants.",
+    "minimum": 3,
+    "entries": [
+      {
+        "id": "RR-009",
+        "item": "RR-009-I-2E04BA839",
+        "text": "Let the dosa arrive first and eat it straight away. Follow with the short rib and eggplant. If you’d prefer a vegetable curry, look at the kurma."
+      },
+      {
+        "id": "RR-004",
+        "item": "RR-004-I-94E9B11F2",
+        "text": "One rolled lasagna covers two diners. Start with the flatbread and leave room for a spoon each of black cocoa tiramisu. The lasagna contains meat."
+      },
+      {
+        "id": "RR-001",
+        "item": "RR-001-I-39DA02A5F",
+        "text": "Order the burger to split. Choose the corn and truffle mac alongside it, then decide whether the table still needs prime rib."
+      }
+    ],
+    "closing": "Open each restaurant guide for the individual prices we could confirm. You can change the quantities there, including dessert and drinks."
+  },
+  {
+    "slug": "a-table-in-the-west-village",
+    "approved": true,
+    "title": "A table in the West Village",
+    "section": "Neighborhoods",
+    "description": "Three ways to plan a West Village dinner, from an advance reservation to a walk-in.",
+    "date": "2026-12-14",
+    "updated": "2026-12-14",
+    "intro": "Start with the one thing you can’t move. If it’s the restaurant, plan around the booking window. If it’s the date, keep a walk-in option nearby.",
+    "entries": [
+      {
+        "id": "RR-001",
+        "text": "For a particular night at 4 Charles, start with the restaurant’s reservation policy. Its morning release means the relevant date is the day reservations open, well before the dinner itself."
+      },
+      {
+        "id": "RR-009",
+        "text": "For Semma, check the size of the group first. Larger parties take a different route. Open the guide to save a reminder in your own time zone."
+      },
+      {
+        "id": "RR-022",
+        "text": "Via Carota leaves room for spontaneity. Go in person to ask for the current wait before committing the rest of your evening."
+      }
+    ],
+    "closing": "If you’re working around a show or a last train, make a reservation. A wait can be part of a neighborhood evening when there’s nowhere else you need to be."
+  },
+  {
+    "slug": "vegetarian-tasting-menus",
+    "approved": true,
+    "title": "A vegetarian at the tasting counter",
+    "section": "At the table",
+    "description": "Where a full vegetarian meal is possible, what needs a call and which kitchens rule it out.",
+    "date": "2026-12-14",
+    "updated": "2026-12-14",
+    "intro": "A vegetable course tells you very little about the rest of a tasting menu. Before paying a deposit, find out whether the kitchen can serve a complete meal for each diner at your table.",
+    "entries": [
+      {
+        "id": "RR-080",
+        "text": "Start here if eggs and dairy are fine. Flag the request before dinner. A vegetarian adaptation and a vegan menu are very different commitments."
+      },
+      {
+        "id": "RR-030",
+        "text": "Per Se lists a separate vegetable tasting. If you avoid animal stock, gelatin or rennet, ask about the full sequence, including sauces and dessert."
+      },
+      {
+        "id": "RR-008",
+        "text": "Switching seats won’t solve the dietary restriction here. Read both the counter and upstairs bar policies before making plans."
+      }
+    ],
+    "closing": "Ask one precise question when booking. Can the kitchen serve the full menu without meat, fish, shellfish or their stocks on the date you want? Include eggs and dairy in the question if you avoid them."
+  },
+  {
+    "slug": "what-a-tasting-menu-costs",
+    "approved": true,
+    "title": "How to compare tasting menus",
+    "section": "The dinner bill",
+    "description": "Three questions to ask before committing to the counter.",
+    "date": "2026-12-14",
+    "updated": "2026-12-14",
+    "intro": "The menu price is a starting point. Decide on the meal first, then decide separately whether a pairing or a supplement adds something you want. All prices here are in US dollars per diner.",
+    "entries": [
+      {
+        "id": "RR-083",
+        "text": "Jua lists several ways to drink alongside the same menu. Compare the number of pours and the nonalcoholic option before choosing a pairing."
+      },
+      {
+        "id": "RR-067",
+        "text": "At Atera, compare the full pairing with a glass or two. The choice can change the bill considerably without changing a single course."
+      },
+      {
+        "id": "RR-010",
+        "text": "At COTE, check which experience you’re pricing. The shared set and the steak omakase are different orders at the same address."
+      }
+    ],
+    "closing": "Check what the restaurant charges in advance and what’s due at the table. Leave room for tax, service or gratuity, drinks and any extras you elect to add."
+  }
+]
