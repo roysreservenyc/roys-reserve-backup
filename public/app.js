@@ -19,10 +19,16 @@ function toggle(number){
 }
 
 const $$=q=>[...document.querySelectorAll(q)]
-for(const r of all)if(expirePricing(r)){
- for(const i of r.items)document.getElementById('dish-'+i.id)?.querySelector('.item-tools span,.unit-price')?.remove()
- for(const el of $$('[data-price="'+r.key+'"]'))el.remove()
+function checkPriceDates(){
+ let expired=false
+ for(const r of all)if(expirePricing(r)){
+  expired=true
+  for(const i of r.items)document.getElementById('dish-'+i.id)?.querySelector('.item-tools span,.unit-price')?.remove()
+  for(const el of $$('[data-price="'+r.key+'"]'))el.remove()
+ }
+ if(expired)dispatchEvent(new Event('price-expiry'))
 }
+checkPriceDates()
 const params=new URLSearchParams(location.search)
 const oldRoutes={restaurants:'/restaurants',collections:'/guides',contact:'/contact',search:'/restaurants?search=1',drops:'/restaurants',planner:'/restaurants',saved:'/saved'}
 const old=location.hash.slice(1).split('/')
@@ -132,6 +138,7 @@ const edition=$('meta[name=edition]').content
 let checking=false,pending=false
 const editing=()=>!!$('textarea')?.value||!!$('input[type=email]')?.value||!!$('input:focus')||!!$('input[type=date]')?.value
 async function checkEdition(){
+  checkPriceDates()
   checkBooking()
   if(checking||document.hidden||!navigator.onLine)return
   checking=true
@@ -248,6 +255,7 @@ function renderDirectory(sync=false){
   history.replaceState(null,'',u)
  }
 }
+window.addEventListener('price-expiry',()=>{if(directory)renderDirectory()})
 if(directory){
  query.value=params.get('q')||''
  amount=Math.max(12,Math.min(amount,all.length))

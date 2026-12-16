@@ -41,12 +41,15 @@ after=baseline(public);before=baseline(old) if old else {}
 counts=[{'Metric':f,'V3':before.get(f),'V4':x,'Difference':x-before[f] if before else None}for f,x in after.items()]
 cats={'meat_seafood':7,'vegetarian':7,'cocktail':3,'mocktail':3,'dessert':2}
 meals=[];ledger=[];diets=[];policies=[];prices=[];fresh=[];exception=[];approvals=[];testrows=[];inventory=[]
-qaPass=all(str(n)+' px passed' in log('browser') for n in (320,375,390,430,768,1440))
+expectedRounds=sum(3 if any(i['category']in ('cocktail','mocktail') and i['id'] in o['lines'] for i in r['items']) else 1 for r in data for o in r['orders'])
+qaPass=all(f'{n} px passed {expectedRounds} meal/round combinations' in log('browser') for n in (320,375,390,430,768,1440))
 profilePass=log('profiles').count('100 profiles passed')==2
 engines=sum(len(re.findall('^'+e+r' \d+ pass ',log('engines'),re.M))for e in ('chromium','webkit','firefox'))
 site=load(P/'deployment.json',{})
 for x in checks:
  inventory.append({'Destination':x['url'],'Review':x.get('result'),'Response':x.get('status'),'Redirect':x.get('final'),'Title':x.get('title'),'Used by':joined(' '.join(v)for v in x.get('used',[])),'Reviewed':x.get('checked')})
+ inventory[-1]['Matching PDF text']=joined(x.get('documentEvidence',{}).get('selections',[]))
+ inventory[-1]['Document SHA256']=x.get('documentEvidence',{}).get('sha256')
 for r in data:
  k=r['key'];n=r['number'];head={'ID':k,'Restaurant':r['name']}
  g=norm.get('editorial',{}).get(k,{})
@@ -71,6 +74,10 @@ for r in data:
  if not r.get('dietType'):issues.append('Diet not assessed')
  if not active(g.get('Menu verified')):issues.append('Menu check due')
  if len(ids)!=len(food):issues.append('Duplicate ID')
+ if len(set((i['category'],i['rank'])for i in food))!=len(food):issues.append('Duplicate category rank')
+ if not all(raw.get(i['id'],{}).get('publicationStatus')=='Approved' and not raw[i['id']]['blockedBy'] for i in food):issues.append('Publication evidence missing')
+ if any(i['vegetarian'] in ('as_served','modified') and not raw.get(i['id'],{}).get('dietSource') for i in food):issues.append('Dietary evidence missing')
+ if any(i['id'] not in raw or not raw[i['id']].get('independentEvidence') for i in food if not i.get('listing')):issues.append('Cross-check independent evidence for selections')
  dup=[i['record']for i in validation.get('diagnostics',[]) if 'duplicate' in i['reason'].lower()and i['record']in ids]
  if dup:issues.append('Check menu variant duplicate')
  cc={c:category(r,c)for c in cats}
@@ -107,6 +114,7 @@ for r in data:
     req.append(name)
     (avail if o else missing).append(name)
    check=next((t for t in tests.get('scenarios',[])if (t['size'],t['veg'])==(size,v)),{})
+   if bool(o)!=check.get('present') or o and not check.get('rounds'):issues.append('Missing or outdated order test '+name)
    meals.append({**head,'Guests':size,'Vegetarians':v,'Standard':std,'Required':required,'Available':bool(o),'Decision':'Reviewed menu combination' if o else 'Missing'if required else 'Optional custom'if not std else reason or dtype,'Rounds tested':check.get('rounds'),'Order lines':len(o['lines'])if o else 0,'Browser':('Passed' if qaPass else 'Pending')if o else 'Unavailable','Rationale':o.get('note')if o else ''})
  if missing:issues.append('Missing '+str(len(missing))+' standard orders')
  if r.get('mixed') and not mains:issues.append('Mixed without substantial main')
@@ -128,6 +136,8 @@ for r in data:
  prices.append({**head,'Active price rows':activeprices,'Total items':len(food),'Price set enabled':bool(r.get('priced')),'Complete today':bool(r.get('priced')and activeprices==len(food)),'Order cost':bool(r.get('priced')and r['orders']and activeprices==len(food)),'Budget band':tests.get('budget'),'Earliest expiry':str(now+dt.timedelta(days=exp))if exp!=None else None,'Within 7 days':sum(0<d<=7 for d in due),'Within 14 days':sum(0<d<=14 for d in due),'Already expired':sum(d<=0 for d in due),'Estimate at risk within 14 days':bool(r.get('priced')and r['orders']and exp!=None and exp<=14),'Outstanding unpriced rows':len(food)-len(due)})
  s=r['schedule'];vdate=r.get('bookingVerified')
  exact=active(vdate)and s.get('hour')!=None and (s['type']in('rolling','matching_month')or s['type']=='monthly_batch'and s.get('monthOffset')!=None)
+ if active(vdate) and s.get('hour')!=None and s['type']=='weekly':
+  exact=s.get('weekday') in range(7) and isinstance(s.get('days'),int) and s['days']>0
  if not exact and s['type']!='walk_in':issues.append('No calculable release')
  cmp=g.get('Booking comparison') or ''
  if cmp.startswith(('Disagreement','Different')):issues.append('Resolve secondary mismatch')

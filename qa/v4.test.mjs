@@ -6,6 +6,25 @@ import {checkCost,releaseInstant,budgetBand,pricingCurrent} from '../public/logi
 const {restaurants:all,rates,refresh}=JSON.parse(readFileSync('data/edition.json'))
 const asOf=Date.parse(refresh)
 const results=[]
+test('dinner preparations, substantial mixed meals and published booking rules',()=>{
+ const venue=n=>all.find(r=>r.number===n)
+ const nakazawa=venue(63)
+ assert.equal(nakazawa.schedule.days,14)
+ assert.equal(nakazawa.schedule.hour,12)
+ assert.equal(releaseInstant('2027-07-20',nakazawa.schedule).toISOString(),'2027-07-06T16:00:00.000Z')
+ assert.equal(venue(90).items.find(i=>i.name==='Baba au rhum').vegetarian,'as_served')
+ assert(!venue(90).items.some(i=>i.name.includes('Aubergine')))
+ assert(venue(34).items.some(i=>i.vegan==='modified'))
+ assert.equal(venue(60).orders.length,15)
+ for(const n of [16,60])for(const order of venue(n).orders){
+  const capacity=venue(n).items.filter(i=>i.main&&compatible(i)).reduce((sum,i)=>sum+(order.lines[i.id]||0),0)
+  assert.equal(capacity,order.veg)
+  if(order.veg===order.size)assert(venue(n).items.filter(i=>order.lines[i.id]).every(compatible))
+ }
+ assert.equal(venue(16).items.filter(i=>i.name==='Moqueca').length,2)
+ assert(!venue(16).priced)
+ assert.deepEqual(venue(3).orders.map(o=>o.deposit.amount),[100,200,300])
+})
 test('full edition, literal and punctuation-normalized search, diets and scenario integrity',()=>{
  assert.equal(all.length,100)
  assert.equal(new Set(all.map(r=>r.slug)).size,all.length)

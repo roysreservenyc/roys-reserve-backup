@@ -82,7 +82,9 @@ if($('#table')){
    const haveDrinks=restaurant.items.some(i=>allowed(i)&&drink(i)&&order.lines[i.id])
    $('[data-rounds]').parentElement.hidden=!haveDrinks
    $('#meal-list').innerHTML=food.map(quantity).join('')||'<p>Add a dish or reset your order.</p>'
-   $('#drink-list').innerHTML=lines.filter(drink).map(quantity).join('')||(haveDrinks?'<p class="fine">No drinks selected.</p>':'<p class="fine">Drinks are left out of this meal. See the drinks list for other options.</p>')
+   const drinkChoices=restaurant.items.filter(i=>allowed(i)&&drink(i))
+   const explanation=haveDrinks?'No drinks selected.':drinkChoices.length?'Choose a drink below.':vegCount===size?'This order includes only items with a verified vegetarian preparation.':'This order covers food only.'
+   $('#drink-list').innerHTML=lines.filter(drink).map(quantity).join('')||'<p class="fine">'+explanation+'</p>'
    for(const button of $$('[data-rounds]'))button.setAttribute('aria-pressed',+button.dataset.rounds===rounds)
    const groups=restaurant.items.filter(allowed).reduce((groups,i)=>{(groups[i.course||categoryNames[i.category]]??=[]).push(i);return groups},Object.create(null))
    $('#adjust').innerHTML=Object.entries(groups).map(([name,list])=>`<h4>${escape(name)}</h4>${list.map(quantity).join('')}`).join('')
@@ -145,6 +147,7 @@ if($('#table')){
    if(qty)($(list+' [data-item="'+item+'"][data-qty="'+qty+'"]:enabled')||$(list+' [data-item="'+item+'"]:enabled')||$('#custom summary')).focus({preventScroll:true})
  })
  window.addEventListener('preference',()=>followPreference(true))
+ window.addEventListener('price-expiry',draw)
  followPreference()
  if(location.hash==='#table')$('#table').scrollIntoView()
 }
