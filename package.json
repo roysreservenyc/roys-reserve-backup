@@ -16,6 +16,7 @@
     "test:profiles": "node qa/all-links.cjs",
     "backup": "python scripts/backup.py",
     "test:engines": "node qa/browsers.cjs",
+    "test:sharing": "node qa/sharing.cjs",
     "test:upgrade": "node qa/upgrade.cjs",
     "test:routes": "python scripts/routes.py",
     "scorecard": "python scripts/scorecard.py",

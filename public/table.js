@@ -1,7 +1,13 @@
+if(current&&!$('#table')&&location.hash.startsWith('#table/')){
+ const notice=document.createElement('p')
+ notice.textContent='This shared order is no longer available. See the current menu below.'
+ $('#order').prepend(notice)
+ notice.scrollIntoView()
+}
 if($('#table')){
  const restaurant=current
  const drink=i=>beverages.includes(i.category)
- let changing=null,size=2, vegCount=0, order, draft={},rounds=1
+ let desserts={},changing=null,size=2, vegCount=0, order, draft={},rounds=1
  const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',minimumFractionDigits:n%100?2:0}).format(n/100)
  const label=i=>[i.name,i.variant&&!i.name.includes(i.variant)?i.variant:''].filter(Boolean).join(' · ')
  const allowed=i=>vegCount!==size||compatible(i)
@@ -9,7 +15,7 @@ if($('#table')){
    const n=draft[i.id]||0
    return `<div class="quantity"><span>${escape(label(i))}${i.byRequest&&vegCount>0?' <small>· request '+(i.vegan==='modified'?'vegan':'vegetarian')+'</small>':''}${restaurant.priced&&i.price!=null?' <small>'+dollars(i.price)+'</small>':''}</span><div>
    <button data-item="${i.id}" data-qty="-1" aria-label="Remove one ${escape(label(i))}" ${n?'':'disabled'}>−</button>
-   <span>${n}</span><button data-item="${i.id}" data-qty="1" aria-label="Add one ${escape(label(i))}" ${n>=99?'disabled':''}>+</button></div></div>`
+   <span>${n}</span><button data-item="${i.id}" data-qty="1" aria-label="Add one ${escape(label(i))}" ${n>=(i.basis==='Per person'?1:99)?'disabled':''}>+</button></div></div>`
  }
  function setDrinks(n){
    rounds=n
@@ -17,6 +23,8 @@ if($('#table')){
  }
  function selectOrder(count,keepDrinks=false){
    const prior=order&&order.size===size&&keepDrinks?draft:null
+   desserts={}
+   $('#link-feedback').hidden=true
    vegCount=count
    order=restaurant.orders.find(o=>o.size===size&&o.veg===count)
    draft=order?{...order.lines}:{}
@@ -51,7 +59,7 @@ if($('#table')){
    for(const b of $$('[data-add]')){
      const i=restaurant.items.find(i=>i.id===b.dataset.add)
      b.hidden=!order||!allowed(i)
-     b.disabled=draft[i.id]>=99
+     b.disabled=draft[i.id]>=(i.basis==='Per person'?1:99)
    }
    const composition=$('#composition')
    composition.innerHTML=''
@@ -73,10 +81,27 @@ if($('#table')){
      return
    }
    if(options.length===1)$('#meal-note').textContent+=vegCount===size?' Only the vegetarian order is listed.':' Only the meat and seafood order has been verified.'
-   if(restaurant.maxParty<6)$('#meal-note').textContent+=' Dinner parties are limited to '+restaurant.maxParty+'.'
+   if(restaurant.maxParty<6)$('#meal-note').textContent+=' Parties are limited to '+restaurant.maxParty+'.'
    const lines=restaurant.items.filter(i=>draft[i.id]>0)
    const food=lines.filter(i=>!drink(i)&&i.category!=='dessert')
    const sweets=lines.filter(i=>i.category==='dessert')
+   const toggle=$('#sweet-toggle')
+   const eligible=restaurant.items.filter(i=>allowed(i)&&i.category==='dessert')
+   toggle.hidden=!eligible.length
+   toggle.textContent=sweets.length?'Skip dessert':Object.keys(desserts).length?'Restore dessert':'Include dessert'
+   toggle.onclick=()=>{
+     if(sweets.length){
+       desserts=Object.fromEntries(sweets.map(i=>[i.id,draft[i.id]]))
+       for(const i of sweets)draft[i.id]=0
+     }else{
+       const suggested=eligible.filter(i=>order.lines[i.id])
+       if(Object.keys(desserts).length)Object.assign(draft,desserts)
+       else if(suggested.length)for(const i of suggested)draft[i.id]=order.lines[i.id]
+       else draft[eligible[0].id]=1
+       desserts={}
+     }
+     draw()
+   }
    $('#dessert-list').innerHTML=sweets.length?'<h3>Dessert</h3>'+sweets.map(quantity).join(''):''
    $('#share-order').disabled=!lines.length
    const haveDrinks=restaurant.items.some(i=>allowed(i)&&drink(i)&&order.lines[i.id])
@@ -96,8 +121,9 @@ if($('#table')){
      return
    }
    $('#bill').innerHTML=`<h3>Estimated dining cost</h3><p>${money(cost.subtotal)} for ${['','','two','','four','','six'][size]} · ${money(cost.perPerson)} per guest</p><span class="fine">Before tax, gratuity and fees.${cost.unused?' The deposit exceeds the estimated bill. See the breakdown.':''}</span>`
-   const rows=[['Food',cost.food],['Dessert',cost.dessert],['Drinks',cost.drinks],['Subtotal',cost.subtotal],[order.included?'Included gratuity':'Mandatory service',cost.service],['Mandatory fees',cost.fees],['Estimated tax · '+rates.tax*100+'%',cost.tax],['Suggested gratuity · '+rates.tip*100+'%',cost.tip],['Unspent nonrefundable deposit',cost.unused],['Estimated total',cost.total],['Per guest',cost.perGuest],['Deposit or prepayment credit',cost.credit],['Balance',cost.credit?cost.due:0]]
-   $('#breakdown div').innerHTML=rows.filter(([label,n])=>n||label==='Balance'&&cost.credit).map(([name,n])=>`<div class="line"><span>${escape(name)}</span><span>${money(n)}</span></div>`).join('')
+   const rows=[['Food',cost.food],['Dessert',cost.dessert],['Drinks',cost.drinks],['Subtotal',cost.subtotal],[order.included?'Included gratuity':'Mandatory service',cost.service],['Booking fees',Math.round(order.booking*100)*size],['Other mandatory fees',cost.fees-Math.round(order.booking*100)*size],['Estimated tax · '+rates.tax*100+'%',cost.tax],['Suggested gratuity · '+rates.tip*100+'%',cost.tip],['Unspent nonrefundable deposit',cost.unused],['Estimated total',cost.total],['Per guest',cost.perGuest],['Deposit or prepayment credit',cost.credit],['Balance',cost.credit?cost.due:0]]
+   const checked=[...new Set(lines.map(i=>i.verifiedAt))].sort()
+   $('#breakdown div').innerHTML=rows.filter(([label,n])=>n||label==='Balance'&&cost.credit).map(([name,n])=>`<div class="line"><span>${escape(name)}</span><span>${money(n)}</span></div>`).join('')+`<p class="fine">Menu prices checked ${date(checked[0])}${checked.length>1?' – '+date(checked.at(-1)):''}.</p>`
  }
  $('#share-order').onclick=async()=>{
    const lines=restaurant.items.filter(i=>draft[i.id]>0&&allowed(i))
@@ -108,7 +134,7 @@ if($('#table')){
    }
    const cost=pricingCurrent(restaurant)&&lines.some(i=>!drink(i))&&checkCost(restaurant.items,draft,size,rates,order)
    if(cost)parts.push('Before tax, tip and fees · '+money(cost.subtotal),'Estimated total · '+money(cost.total)+' · '+money(cost.perGuest)+' per guest')
-   const url=location.origin+path(restaurant)+'#table'
+   const url=location.origin+path(restaurant)+orderFragment(restaurant,order,draft,rates)
    const text=parts.join('\n'),status=$('#shared-order')
    if(navigator.share){
      try{await navigator.share({title:restaurant.name,text,url});return}
@@ -138,7 +164,7 @@ if($('#table')){
      const key=add||item
      const selected=restaurant.items.find(i=>i.id===key)
      if(!selected||!allowed(selected))return
-     draft[key]=Math.max(0,Math.min(99,(draft[key]||0)+Number(qty||1)))
+     draft[key]=Math.max(0,Math.min(selected.basis==='Per person'?1:99,(draft[key]||0)+Number(qty||1)))
      if(drink(selected))rounds=[0,1,2].find(n=>restaurant.items.filter(drink).every(i=>(draft[i.id]||0)===(order.lines[i.id]||0)*n))??-1
      if(add)$('#add-status').innerHTML=`${escape(label(selected))} · ${draft[key]} <a href="#table">View order ↓</a>`
    }else return
@@ -148,6 +174,29 @@ if($('#table')){
  })
  window.addEventListener('preference',()=>followPreference(true))
  window.addEventListener('price-expiry',draw)
- followPreference()
- if(location.hash==='#table')$('#table').scrollIntoView()
+ function restoreLink(){
+   const shared=readOrder(location.hash,restaurant,rates)
+   if(!shared)return false
+   if(shared.order){
+     const o=shared.order
+     localMeal=true
+     pref.value=!o.veg?'Meat & seafood':o.veg===o.size?'Vegetarian':'Mixed dining'
+     applyPreference()
+     size=o.size
+     selectOrder(o.veg)
+     draft=shared.draft
+     rounds=[0,1,2].find(n=>restaurant.items.filter(drink).every(i=>(draft[i.id]||0)===(o.lines[i.id]||0)*n))??-1
+     draw()
+   }else followPreference()
+   const message=$('#link-feedback')
+   message.textContent=shared.issue||shared.message
+   message.hidden=false
+   $('#table').scrollIntoView()
+   return true
+ }
+ if(!restoreLink()){
+   followPreference()
+   if(location.hash==='#table')$('#table').scrollIntoView()
+ }
+ window.addEventListener('hashchange',restoreLink)
 }

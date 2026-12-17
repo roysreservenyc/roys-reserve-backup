@@ -66,7 +66,7 @@ const {restaurants}=require('../data/edition.json')
       $('#restore').click()
       window.shared=null
       $('#share-order').click()
-      ok(window.shared?.text.includes(r.name)&&window.shared.text.includes(o.veg+' vegetarian')&&window.shared.url.endsWith('/'+r.slug+'#table'),'share detail')
+      ok(window.shared?.text.includes(r.name)&&window.shared.text.includes(o.veg+' vegetarian')&&window.shared.url.includes('/'+r.slug+'#table/v1/'+r.key+'/'),'share detail')
       for(const id of Object.keys(o.lines))ok(window.shared.text.includes(r.items.find(i=>i.id===id).name),'missing shared item')
       ok(!!r.priced===window.shared.text.includes('Estimated total'),'share price')
       for(const rounds of (Object.keys(o.lines).some(id=>['cocktail','mocktail'].includes(r.items.find(i=>i.id===id).category))?[0,1,2]:[0])){

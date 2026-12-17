@@ -81,6 +81,7 @@ export PATH=/tmp/rr-qa/node_modules/.bin:$PATH
 npm run test:browser
 npm run test:profiles
 npm run test:engines
+npm run test:sharing
 ```
 
 ## Dietary and order checks
@@ -90,7 +91,7 @@ Keep the 15 worksheets and use the V4 columns on the private canonical copy. Nev
 * Each item needs independent Vegetarian suitability and Vegan suitability values. Use `as_served`, `modified`, `no` or `unknown`. Verify every course, including drinks, desserts and garnishes. An affirmative record needs a matching assessment and Diet source. Record the Modification when needed. Set Substantial main only for a plate that can anchor a meal. Sharing, Serves and Service period describe the actual variant. Independent evidence is required for Essential. Menu options may appear as listings without implying endorsement.
 * Use Dining format V4, Maximum party, Operating status and Mixed suitable on Editorial Guide. Diet type accepts Exceptional, Excellent, Good, Limited, Not accommodated or Not assessed. The last is internal. Missing evidence is never a negative verdict. Mixed suitability requires review of the actual full meal.
 * Review each composition on its own. All-vegetarian orders exclude any unknown, including the drink example. A balanced mixed order requires a substantial vegetarian main. The standard options have zero, half or all guests vegetarian. Add distinct approved orders for other counts. No generic scaling or substitutions. Use one per-person unit for a full-table tasting. The billing engine applies the guest count once.
-* Party size changes load the selected diet’s standard composition. Changing composition keeps compatible custom drinks for the same size. Switching restaurants clears the draft. Reset restores the reviewed order. Sharing copies text and a guide link. The link opens the guide with the receiving device’s preferences.
+* Party size changes load the selected diet’s standard composition. Changing composition keeps compatible custom drinks for the same size. Switching restaurants clears the draft. Reset restores the reviewed order. The dessert control restores previously selected portions within the same order. Share order creates a text summary and a restaurant link. Its fragment carries the table composition, public item IDs, quantities and change fingerprints. Anyone with the link can see the order. The browser validates those values, recalculates totals from the current edition, reports changes and keeps the recipient’s stored preference intact. Reset loads the restaurant’s original order for that composition. Share again after making changes.
 * Use the matching date one calendar month ahead for The Polo Bar. Suppress the reminder when that date does not exist. For closures or corrections, record evidence and the prior value in Change Log, withdraw affected approvals, audit all dependent orders, then review the new revision. Remove a closed venue from the release through editorial review before promotion.
 
 ## Bill and price review
@@ -99,7 +100,11 @@ All displayed prices for one restaurant require a complete compatible set, with 
 
 Enter Mandatory service rate as a decimal. Record Taxable service, Fixed fee, Booking fee per guest, Fee taxable, Gratuity included, Additional gratuity and Tip basis. Deposit and Prepayment each have treatment, amount and nonrefundable fields. Use Credited, Additional or None. Amounts are for the whole party. Verify tax treatment on the individual policy. The example estimate uses 8.875% sales tax and 20% pretax gratuity unless already included. A mandatory service fee alone does not cancel the suggested tip. Recorded mandatory gratuities use a conservative taxable assumption when the distribution terms are unknown. Check the actual bill. Credited deposits reduce the balance. Nonrefundable payments can set a floor on the amount spent. The workbook’s legacy formulas are comparisons only. The website uses integer cents and a separate reference test.
 
-Budget bands compare the approved meat and seafood dinner for two, with one example drink each, tax, applicable mandatory fees and tip. Dessert is always excluded. No price, no comparable meal or no compatible example round means exclusion from the budget bands.
+Budget bands use a comparable meal for two, excluding dessert and including estimated tax, applicable mandatory fees and tip. Vegetarian and mixed preferences use two or one vegetarian guests respectively. Other preferences use the meat and seafood order. Select zero, one or two drinks per guest. Only verified meals and matching drink rounds qualify. The same comparison supports searches such as `under $150`. A query like `4 guests` finds restaurants with a reviewed four-person order. Searching for `4` still only matches a displayed name.
+
+## Preview checkpoints
+
+Keep the working ledger and workbook in the private workspace. Record the baseline, new evidence and outstanding reviews before each handoff. After validation, use `npm run backup -- --github --preview` for the allowlisted candidate. This command verifies the remote branch after pushing. The backup tool targets only `v4-preview`. Restore a checkpoint with `git clone -b v4-preview Roys-Reserve-V4.bundle restored`. The GitHub production branch needs a separate release decision.
 
 ## Release and monthly maintenance
 

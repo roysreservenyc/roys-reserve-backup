@@ -5,6 +5,7 @@ export function matches(q,...values){
  return words(q).every(w=>names.some(name=>name.includes(w)))
 }
 export const dishMatches=(q,i,r)=>matches(q,i.name,r.cuisine,r.area,r.name)&&words(q).some(w=>fold(i.name).includes(w))
+const aliases={'wv':'west village','w village':'west village','west vlg':'west village','ev':'east village','e village':'east village','les':'lower east side','lic':'long island city','bk':'brooklyn','veg':'vegetarian','veggie':'vegetarian','veggie friendly':'vegetarian','mixed group':'mixed dining','zero proof':'mocktail','non alcoholic':'mocktail','nonalcoholic':'mocktail','open table':'opentable','seven rooms':'sevenrooms','4charles':'4 charles','four charles':'4 charles','pollo bar':'polo bar','a la carte':'a la carte'}
 export function matchResult(q,r){
  if(!String(q).trim())return {rank:0}
  if(!fold(q))return
@@ -13,6 +14,21 @@ export function matchResult(q,r){
  if(!number&&matches(q,r.name,r.area,r.cuisine))return {rank:2}
  const item=r.items.find(i=>fold(i.name)===fold(q))||r.items.find(i=>dishMatches(q,i,r))
  if(item)return {rank:3,item}
+ if(number)return
+ const term=fold(q)
+ const group=/^(?:party of |table for |group of |)([246])(?: guests| people| diners)?$/.exec(term)
+ if(group)return r.orders.some(o=>o.size===+group[1])?{rank:2,reason:'Table for '+group[1]}:undefined
+ if(Object.hasOwn(aliases,term)&&aliases[term]!==term)return matchResult(aliases[term],r)
+ const dietary=veg(r)?['vegetarian',r.dietType,r.mixed?'mixed dining':'']:[]
+ const fields=[r.name,r.area,r.cuisine,r.format,r.platform,...dietary,...(r.occasions||[])]
+ if(!/\d/.test(term)&&matches(term,fields))return {rank:2,reason:[...dietary,r.format,r.platform,...(r.occasions||[])].filter(x=>x&&words(q).some(w=>fold(x).includes(w))).join(' · ')}
+ const type=/\b(mocktails?|cocktails?|desserts?|vegetarian|veg)\b/.exec(term)?.[1]
+ if(type){
+   const key=type==='veg'?'vegetarian':type.replace(/s$/,'')
+   const rest=term.replace(type,'')
+   const choice=r.items.find(i=>i.category===key&&matches(rest,i.name,r.area,r.cuisine,r.name))
+   if(choice)return {rank:3,item:choice}
+ }
 }
 export const relatedQuery=(q,r)=>!!matchResult(q,r)
 export const compatible=i=>['as_served','modified'].includes(i?.vegetarian)

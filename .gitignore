@@ -19,3 +19,5 @@ scratch/
 .agents/
 .codex/
 *.bundle
+AGENTS.md
+PROJECT_STATUS.md

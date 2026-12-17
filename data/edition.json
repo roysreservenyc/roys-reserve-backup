@@ -3,7 +3,7 @@
     "tax": 0.08875,
     "tip": 0.2
   },
-  "refresh": "2026-12-16",
+  "refresh": "2026-12-17",
   "restaurants": [
     {
       "area": "West Village",
@@ -4176,69 +4176,274 @@
     {
       "area": "SoHo",
       "book": "https://www.sevenrooms.com/explore/450wbroadway/reservations/create/search/",
+      "bookingVerified": "2026-12-17",
       "cuisine": "Mediterranean",
-      "description": "Live-fire cooking brings a Mediterranean menu to SoHo.",
+      "description": "A coal-fired Mediterranean kitchen on West Broadway. Start with raw fish, then move to the lamb or the layered strip steak.",
       "format": "À la carte",
+      "how": "Use Alert Me on the SevenRooms page if your preferred time is missing.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
           "id": "RR-012-I-8BAEEF968",
           "main": false,
           "name": "18 Layer Wagyu New York Strip",
+          "price": 89.95,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
           "category": "cocktail",
           "description": "Vodka and grilled olive brine, washed with olive oil.",
           "id": "RR-012-I-4D21A12E9",
           "main": false,
           "name": "Grilled Olive Dirty Martini",
+          "price": 23,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
           "category": "mocktail",
           "description": "An agave alternative with verjus and charred peppers.",
           "id": "RR-012-I-7816C04F7",
           "main": false,
           "name": "Charred Pepper Margarita",
+          "price": 16,
           "rank": 1,
+          "variant": "Non-alcoholic",
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Caramelized kataifi, honey, lemon zest and olive oil.",
+          "id": "RR-012-I-6271EAA0D",
+          "main": false,
+          "name": "Cardamom Soft Serve",
+          "price": 19.95,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
           "category": "meat_seafood",
           "id": "RR-012-I-2395DC5AC",
           "main": false,
           "name": "Lamb Kebab",
+          "price": 39.95,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
           "category": "mocktail",
           "description": "Cucumber, dill and verjus.",
           "id": "RR-012-I-3D79F33B4",
           "main": false,
           "name": "Dill Cucumber Spritz",
+          "price": 16,
           "rank": 2,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Tahini caramel, sesame praline and milk crunch.",
+          "id": "RR-012-I-27328AA1C",
+          "listing": true,
+          "main": false,
+          "name": "Chocolate Tahini Cake",
+          "price": 21.95,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Vodka, gin, Cocchi Americano, vermouth and preserved lemon.",
+          "id": "RR-012-I-B2E9FA670",
+          "listing": true,
+          "main": false,
+          "name": "Preserved Lemon Vesper",
+          "price": 21,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Blood orange vinaigrette, cubanelle peppers and red onion.",
+          "id": "RR-012-I-FD35A25F8",
+          "listing": true,
+          "main": false,
+          "name": "Raw Hamachi",
+          "price": 24.95,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Mezcal, za’atar leaf, sesame, green apple and maple verjus.",
+          "id": "RR-012-I-1FECF0803",
+          "listing": true,
+          "main": false,
+          "name": "Za’tar Highball",
+          "price": 21,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Chickpeas and lentils with an ajwain glaze.",
+          "id": "RR-012-I-2EA42D606",
+          "listing": true,
+          "main": false,
+          "name": "Dry-Aged Duck Breast",
+          "price": 68.95,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         }
       ],
       "key": "RR-012",
       "menu": "https://www.oresh.com/menus/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-17",
       "mixed": false,
       "name": "Or'esh",
       "number": 12,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-012-I-2395DC5AC": 1,
+            "RR-012-I-3D79F33B4": 1,
+            "RR-012-I-4D21A12E9": 1,
+            "RR-012-I-6271EAA0D": 1,
+            "RR-012-I-8BAEEF968": 1,
+            "RR-012-I-FD35A25F8": 1
+          },
+          "note": "Split the hamachi first. Share the strip and lamb, then finish with a single soft serve.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-012-I-2395DC5AC": 2,
+            "RR-012-I-27328AA1C": 1,
+            "RR-012-I-2EA42D606": 1,
+            "RR-012-I-3D79F33B4": 1,
+            "RR-012-I-4D21A12E9": 1,
+            "RR-012-I-6271EAA0D": 1,
+            "RR-012-I-7816C04F7": 1,
+            "RR-012-I-8BAEEF968": 1,
+            "RR-012-I-B2E9FA670": 1,
+            "RR-012-I-FD35A25F8": 2
+          },
+          "note": "One raw plate for each pair. Pass the duck and strip down the middle, with two kebabs and both desserts.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-012-I-1FECF0803": 1,
+            "RR-012-I-2395DC5AC": 2,
+            "RR-012-I-27328AA1C": 1,
+            "RR-012-I-2EA42D606": 2,
+            "RR-012-I-3D79F33B4": 2,
+            "RR-012-I-4D21A12E9": 2,
+            "RR-012-I-6271EAA0D": 2,
+            "RR-012-I-7816C04F7": 1,
+            "RR-012-I-8BAEEF968": 2,
+            "RR-012-I-FD35A25F8": 3
+          },
+          "note": "Give each end a strip, a kebab and a duck breast after the hamachi. Split three desserts.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
+      "phone": "tel:+12122928999",
       "platform": "SevenRooms",
-      "priced": false,
+      "policy": "https://www.sevenrooms.com/explore/450wbroadway/reservations/create/search/",
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": null,
@@ -4317,9 +4522,11 @@
     {
       "area": "SoHo",
       "book": "https://resy.com/cities/new-york-ny/venues/strakers-nyc",
+      "bookingVerified": "2026-12-17",
       "cuisine": "Modern European",
       "description": "Modern European cooking on Grand Street in SoHo.",
       "format": "À la carte",
+      "how": "On Resy, set lunch and dinner alerts separately. Holiday events use their own listings.",
       "items": [
         {
           "category": "meat_seafood",
@@ -4350,6 +4557,7 @@
       "ordered": false,
       "orders": [],
       "platform": "Resy",
+      "policy": "https://resy.com/cities/new-york-ny/venues/strakers-nyc",
       "priced": false,
       "schedule": {
         "batch": null,
@@ -5714,73 +5922,179 @@
       "book": "https://resy.com/cities/new-york-ny/venues/via-carota",
       "bookingVerified": "2026-12-15",
       "cuisine": "Italian",
-      "description": "A West Village Italian restaurant that keeps room for walk-ins.",
+      "description": "The Greenwich Avenue trattoria has an unusually long vegetable list. The boar ragù and chopped steak anchor this order.",
       "family": "Italian",
       "format": "À la carte",
       "how": "The restaurant also keeps tables for walk-ins.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
           "description": "Hand-chopped grass-fed steak.",
           "id": "RR-022-I-CB0E063B2",
           "main": false,
           "name": "Via Carota Svizzerina",
+          "price": 30,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
           "category": "cocktail",
           "description": "Aperol and white vermouth.",
           "id": "RR-022-I-98323127F",
           "main": false,
           "name": "Negroni Rosa",
+          "price": 20,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
           "category": "mocktail",
           "id": "RR-022-I-1B9CC924B",
           "main": false,
           "name": "Negroni Zero",
+          "price": 16,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per item",
           "category": "meat_seafood",
           "description": "Pappardelle with wild boar.",
           "id": "RR-022-I-447F852CF",
           "main": false,
           "name": "Pappardelle, Wild Boar Ragu",
+          "price": 28,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per item",
           "category": "meat_seafood",
           "description": "Sicilian meatballs with pine nuts and raisins.",
           "id": "RR-022-I-46568CFCB",
           "main": false,
           "name": "Polpette",
+          "price": 29,
           "rank": 3,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         }
       ],
       "key": "RR-022",
       "legacy": "carota",
-      "menu": "https://www.viacarota.com/#menu",
-      "menuChecked": "2026-12-15",
+      "menu": "https://www.viacarota.com/text",
+      "menuChecked": "2026-12-17",
       "mixed": false,
       "name": "Via Carota",
       "number": 22,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-022-I-1B9CC924B": 1,
+            "RR-022-I-447F852CF": 1,
+            "RR-022-I-46568CFCB": 1,
+            "RR-022-I-98323127F": 1,
+            "RR-022-I-CB0E063B2": 1
+          },
+          "note": "Split the meatballs, then trade a forkful of wild boar pappardelle for a bite of the chopped steak.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-022-I-1B9CC924B": 2,
+            "RR-022-I-447F852CF": 2,
+            "RR-022-I-46568CFCB": 1,
+            "RR-022-I-98323127F": 2,
+            "RR-022-I-CB0E063B2": 2
+          },
+          "note": "Share the meatballs before the pasta. Two orders each of the pasta and steak give everyone half of both.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-022-I-1B9CC924B": 3,
+            "RR-022-I-447F852CF": 3,
+            "RR-022-I-46568CFCB": 2,
+            "RR-022-I-98323127F": 3,
+            "RR-022-I-CB0E063B2": 3
+          },
+          "note": "Share a plate of meatballs among three. Follow with pasta and steak for each pair.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "Resy",
       "policy": "https://resy.com/cities/new-york-ny/venues/via-carota",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": 14,
@@ -5883,76 +6197,242 @@
     {
       "area": "West Village",
       "book": "https://www.sevenrooms.com/explore/cafecharmant/reservations/create/search/",
+      "bookingVerified": "2026-12-17",
       "cuisine": "French",
-      "description": "A West Village brasserie with a coastal take on French cooking.",
+      "description": "A French brasserie on Bleecker Street. The steak frites comes in two cuts. The order below uses the 12 oz strip.",
       "format": "À la carte",
+      "how": "Set an alert on the booking page for the date and party size you want.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
           "id": "RR-026-I-55812E2DC",
           "main": false,
           "name": "Steak Frites",
+          "price": 67.95,
           "rank": 1,
+          "variant": "12 oz New York strip",
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
           "category": "cocktail",
           "id": "RR-026-I-771B98226",
           "main": false,
           "name": "Provençal Dirty Martini",
+          "price": 19,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
           "category": "mocktail",
           "description": "Mint, cucumber, green chili and pineapple.",
           "id": "RR-026-I-ACD093A84",
           "main": false,
           "name": "Non-Alcoholic Margarita",
+          "price": 15,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per item",
           "category": "dessert",
           "id": "RR-026-I-3F638C322",
           "main": false,
           "name": "Tableside Chocolate Mousse",
+          "price": 19.95,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per item",
           "category": "meat_seafood",
           "id": "RR-026-I-67F727DF1",
           "main": false,
           "name": "Iberico Milanese",
+          "price": 47.95,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
           "category": "cocktail",
           "id": "RR-026-I-87BFC0368",
           "main": false,
           "name": "Cucumber Sour",
+          "price": 18,
           "rank": 2,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Lemon curd, toasted meringue and lemon cookie crumbs.",
+          "id": "RR-026-I-BC7D6BD66",
+          "listing": true,
+          "main": false,
+          "name": "Lemon Meringue Posset",
+          "price": 19.95,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Rose vinegar mignonette.",
+          "id": "RR-026-I-1AB1F8D43",
+          "listing": true,
+          "main": false,
+          "name": "Raw Oysters",
+          "price": 24.95,
+          "rank": 3,
+          "variant": "Six oysters",
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Sauce verte, avocado, capers and frisée.",
+          "id": "RR-026-I-479D0E9E7",
+          "listing": true,
+          "main": false,
+          "name": "Chicken Paillard",
+          "price": 29.95,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         }
       ],
       "key": "RR-026",
       "menu": "https://www.cafecharmantnyc.com/menus/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-17",
       "mixed": false,
       "name": "Cafe Charmant",
       "number": 26,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-026-I-1AB1F8D43": 1,
+            "RR-026-I-3F638C322": 1,
+            "RR-026-I-55812E2DC": 1,
+            "RR-026-I-67F727DF1": 1,
+            "RR-026-I-771B98226": 1,
+            "RR-026-I-ACD093A84": 1
+          },
+          "note": "Three oysters each, then steak frites and Milanese. Share the tableside mousse.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-026-I-1AB1F8D43": 1,
+            "RR-026-I-3F638C322": 1,
+            "RR-026-I-479D0E9E7": 2,
+            "RR-026-I-55812E2DC": 1,
+            "RR-026-I-67F727DF1": 1,
+            "RR-026-I-771B98226": 1,
+            "RR-026-I-87BFC0368": 1,
+            "RR-026-I-ACD093A84": 2,
+            "RR-026-I-BC7D6BD66": 1
+          },
+          "note": "Start with a half dozen for the table. Two lighter paillards balance the steak and Milanese. Pass the lemon and chocolate desserts.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-026-I-1AB1F8D43": 2,
+            "RR-026-I-3F638C322": 2,
+            "RR-026-I-479D0E9E7": 2,
+            "RR-026-I-55812E2DC": 2,
+            "RR-026-I-67F727DF1": 2,
+            "RR-026-I-771B98226": 2,
+            "RR-026-I-87BFC0368": 1,
+            "RR-026-I-ACD093A84": 3,
+            "RR-026-I-BC7D6BD66": 1
+          },
+          "note": "Two oysters per guest, then two of each main. Set a mousse at either end and the posset between them.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
+      "phone": "tel:+12123083408",
       "platform": "SevenRooms",
-      "priced": false,
+      "policy": "https://www.sevenrooms.com/explore/cafecharmant/reservations/create/search/",
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": null,
@@ -5970,61 +6450,208 @@
       "book": "https://www.sevenrooms.com/explore/wildcherry/reservations",
       "bookingVerified": "2026-12-15",
       "cuisine": "American",
-      "description": "A bar and dining room tucked behind the Cherry Lane Theatre.",
+      "description": "Supper on Commerce Street. The cheeseburger and chicken are individual choices. The steak dinner for two already includes dessert.",
       "family": "American",
       "format": "À la carte",
       "how": "Book on SevenRooms. The largest table seats eight.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
           "id": "RR-027-I-8BAEF0F86",
           "main": false,
           "name": "Cheeseburger",
+          "price": 28,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
           "category": "cocktail",
           "description": "Vodka or gin, celery and olive. Contains oyster shell.",
           "id": "RR-027-I-BBA29D7D4",
           "main": false,
           "name": "Dirty Martini",
+          "price": 22,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
           "category": "mocktail",
           "description": "Roasted green tea with coconut and pineapple.",
           "id": "RR-027-I-797786719",
           "main": false,
           "name": "Hojicha Piña Colada",
+          "price": 16,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per item",
+          "category": "dessert",
+          "id": "RR-027-I-F89087CB6",
+          "listing": true,
+          "main": false,
+          "name": "Coconut Cake",
+          "price": 16,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
           "category": "meat_seafood",
           "id": "RR-027-I-31832E706",
           "main": false,
           "name": "BBQ Chicken Thighs",
+          "price": 38,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Chocolate, vanilla or Black Forest twist.",
+          "id": "RR-027-I-F3EE8FE29",
+          "listing": true,
+          "main": false,
+          "name": "Frozen Custard",
+          "price": 16,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "id": "RR-027-I-CCA561123",
+          "listing": true,
+          "main": false,
+          "name": "Steak Tartare",
+          "price": 28,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         }
       ],
       "key": "RR-027",
       "menu": "https://www.wildcherrynyc.com/menus/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-17",
       "mixed": false,
       "name": "Wild Cherry",
       "number": 27,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-027-I-31832E706": 1,
+            "RR-027-I-797786719": 1,
+            "RR-027-I-8BAEF0F86": 1,
+            "RR-027-I-BBA29D7D4": 1,
+            "RR-027-I-F3EE8FE29": 1
+          },
+          "note": "One main each, with cheesy grits alongside the chicken. Finish with a shared custard.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-027-I-31832E706": 2,
+            "RR-027-I-797786719": 2,
+            "RR-027-I-8BAEF0F86": 2,
+            "RR-027-I-BBA29D7D4": 2,
+            "RR-027-I-CCA561123": 1,
+            "RR-027-I-F3EE8FE29": 1,
+            "RR-027-I-F89087CB6": 1
+          },
+          "note": "Pass a tartare before the burgers and chicken. Try both the cake and the custard.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-027-I-31832E706": 3,
+            "RR-027-I-797786719": 3,
+            "RR-027-I-8BAEF0F86": 3,
+            "RR-027-I-BBA29D7D4": 3,
+            "RR-027-I-CCA561123": 2,
+            "RR-027-I-F3EE8FE29": 2,
+            "RR-027-I-F89087CB6": 1
+          },
+          "note": "Share the tartare in threes. Allow a main per guest, then compare two custard flavors with a slice of cake.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "SevenRooms",
       "policy": "https://www.wildcherrynyc.com/faqs/",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": 14,
@@ -6372,11 +6999,13 @@
     {
       "area": "Koreatown",
       "book": "https://www.sevenrooms.com/explore/joook/reservations/create/search/",
+      "bookingVerified": "2026-12-17",
       "cuisine": "Korean tasting",
       "description": "Chef Chang-ho Shin’s Korean tasting menu draws on the traditions of fermentation.",
       "diet": "Joo Ok lists vegetarian and vegan diets among the restrictions it cannot accommodate.",
       "dietType": "Not accommodated",
       "format": "Tasting menu",
+      "how": "For seven or more, contact Joo Ok directly. Check the tasting menu and dietary restrictions before booking.",
       "items": [
         {
           "basis": "Per person",
@@ -6392,6 +7021,7 @@
         }
       ],
       "key": "RR-033",
+      "maxParty": 6,
       "menu": "https://www.joo-ok.com/",
       "menuChecked": "2026-12-15",
       "mixed": false,
@@ -6399,7 +7029,9 @@
       "number": 33,
       "ordered": false,
       "orders": [],
+      "phone": "tel:+13327333841",
       "platform": "SevenRooms",
+      "policy": "https://www.joo-ok.com/",
       "price": 295,
       "priceLabel": "Starting menu per person",
       "priced": true,
@@ -8074,78 +8706,237 @@
       "book": "https://www.opentable.com/r/red-hook-tavern-brooklyn",
       "bookingVerified": "2026-12-15",
       "cuisine": "American",
-      "description": "A Red Hook tavern with separate lunch, dinner and drinks lists.",
+      "description": "A Red Hook tavern built around dry-aged beef. The burger comes with frites, so leave the extra side off the first order.",
       "family": "American",
       "format": "À la carte",
       "how": "Use OpenTable for parties up to eight. Walk-ins are seated in order of arrival.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
           "id": "RR-041-I-318CF1A46",
           "main": false,
           "name": "Dry-Aged Red Hook Tavern Burger",
+          "price": 34,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per item",
           "category": "dessert",
           "id": "RR-041-I-B2CD57EE8",
           "main": false,
           "name": "Rainbow Cookies",
+          "price": 14,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
           "category": "cocktail",
           "id": "RR-041-I-615506EAE",
           "main": false,
           "name": "Pre-Prohibition Julep",
+          "price": 18,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per item",
           "category": "meat_seafood",
           "id": "RR-041-I-2883C0B92",
           "main": false,
           "name": "Smoked Pork Chop",
+          "price": 35,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per item",
           "category": "dessert",
           "id": "RR-041-I-C1C6CF3D7",
           "main": false,
           "name": "Fior di Latte Gelato",
+          "price": 12,
           "rank": 2,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
           "category": "cocktail",
           "id": "RR-041-I-4BB244797",
           "main": false,
           "name": "Dukes Martini",
+          "price": 23,
           "rank": 2,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Aged cheddar and ham in rye crumbs, with dijonnaise.",
+          "id": "RR-041-I-2BA12E072",
+          "listing": true,
+          "main": false,
+          "name": "Country Ham Croquettes",
+          "price": 16,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Blanco tequila, fire-roasted poblanos, ginger, lime and pineapple.",
+          "id": "RR-041-I-C759C79DA",
+          "listing": true,
+          "main": false,
+          "name": "Jungle Buck",
+          "price": 18,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Yukon Gold mash, chicken gravy and thyme.",
+          "id": "RR-041-I-59C2785D9",
+          "listing": true,
+          "main": false,
+          "name": "Roasted Chicken",
+          "price": 38,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         }
       ],
       "key": "RR-041",
+      "maxParty": 8,
       "menu": "https://www.redhooktavern.com/menu/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-17",
       "menuLabel": "All menus",
       "mixed": false,
       "name": "Red Hook Tavern",
       "number": 41,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-041-I-318CF1A46": 2,
+            "RR-041-I-4BB244797": 1,
+            "RR-041-I-615506EAE": 1,
+            "RR-041-I-C1C6CF3D7": 1
+          },
+          "note": "A burger with frites for each diner. Split the gelato with hot fudge.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-041-I-2883C0B92": 1,
+            "RR-041-I-2BA12E072": 1,
+            "RR-041-I-318CF1A46": 2,
+            "RR-041-I-4BB244797": 2,
+            "RR-041-I-59C2785D9": 1,
+            "RR-041-I-615506EAE": 1,
+            "RR-041-I-B2CD57EE8": 1,
+            "RR-041-I-C1C6CF3D7": 1,
+            "RR-041-I-C759C79DA": 1
+          },
+          "note": "Start with croquettes. Keep two burgers intact and divide the chop and chicken between the other two diners.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-041-I-2883C0B92": 1,
+            "RR-041-I-2BA12E072": 2,
+            "RR-041-I-318CF1A46": 4,
+            "RR-041-I-4BB244797": 2,
+            "RR-041-I-59C2785D9": 1,
+            "RR-041-I-615506EAE": 2,
+            "RR-041-I-B2CD57EE8": 2,
+            "RR-041-I-C1C6CF3D7": 1,
+            "RR-041-I-C759C79DA": 2
+          },
+          "note": "A plate of croquettes for each end, then four burgers, a chop and chicken. Finish with cookies and a bowl of gelato.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "OpenTable",
       "policy": "https://www.redhooktavern.com/reserve",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": 14,
@@ -8319,18 +9110,178 @@
       "book": "https://resy.com/link?venue_id=79848",
       "bookingVerified": "2026-12-15",
       "cuisine": "Ramen",
-      "description": "A ramen shop on East First Street with reservations through Resy.",
+      "description": "Breakfast ramen in the East Village. The chef’s counter seats parties of two from Friday to Sunday. Choose the bowls when you book.",
+      "diet": "Everything Egg Drop makes a full breakfast. Select vegetarian sesame-shoyu when preordering. The separate broth cup contains schmaltz.",
+      "dietType": "Limited",
       "format": "À la carte",
       "how": "Two-person reservations open on the 1st and 15th of each month at 9 am ET.",
-      "items": [],
+      "items": [
+        {
+          "basis": "Per item",
+          "byRequest": true,
+          "category": "vegetarian",
+          "description": "Fluffed egg, sesame-shoyu, crisp shallots, everything crunch and chili threads. Select the vegetarian broth.",
+          "essential": true,
+          "id": "RR-044-I-EF6381AF0",
+          "main": true,
+          "name": "Everything Egg Drop",
+          "price": 24,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "modified",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Ribeye in chimichurri-shoyu with leeks, sesame and crispy shallots.",
+          "essential": true,
+          "id": "RR-044-I-D1DD35E8E",
+          "main": false,
+          "name": "Steak",
+          "price": 35,
+          "rank": 1,
+          "variant": "With soy egg",
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Tomato-shoyu, applewood-smoked bacon, black pepper mayo and watercress.",
+          "essential": true,
+          "id": "RR-044-I-57F5175FA",
+          "main": false,
+          "name": "Bacon Roasted Tomato",
+          "price": 30,
+          "rank": 2,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Salmon, nori cream cheese, pickled red onion, fried capers and dill.",
+          "essential": true,
+          "id": "RR-044-I-1F81FBEBE",
+          "main": false,
+          "name": "Lox Bao",
+          "price": 12,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Pork sausage and a soy-cured yolk in maple-shoyu.",
+          "id": "RR-044-I-B890ABBDC",
+          "listing": true,
+          "main": false,
+          "name": "Maple Sausage & Soy Yolk",
+          "price": 28,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
+        }
+      ],
       "key": "RR-044",
       "maxParty": 2,
-      "mixed": false,
+      "menu": "https://www.ramenbyra.com/ramen-by-ra",
+      "menuChecked": "2026-12-17",
+      "mixed": true,
       "name": "Ramen By Ra",
       "number": 44,
-      "orders": [],
+      "ordered": false,
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-044-I-57F5175FA": 1,
+            "RR-044-I-D1DD35E8E": 1
+          },
+          "note": "Take one bowl each. The ribeye bowl comes with a soy egg, so save the bao for a lighter visit.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-044-I-D1DD35E8E": 1,
+            "RR-044-I-EF6381AF0": 1
+          },
+          "note": "Choose vegetarian sesame-shoyu for the egg drop and the soy egg with the steak. Both guests get a full bowl.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 1
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-044-I-EF6381AF0": 2
+          },
+          "note": "Order two separate bowls with vegetarian sesame-shoyu. Skip the schmaltz broth cup.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 2
+        }
+      ],
       "platform": "Resy",
       "policy": "https://resy.com/link?venue_id=79848",
+      "priced": true,
       "schedule": {
         "batch": "1,15",
         "days": null,
@@ -8342,6 +9293,7 @@
       },
       "site": "https://www.ramenbyra.com/",
       "slug": "ramen-by-ra",
+      "tip": "The counter requires a preorder through Resy. Window service has a different menu.",
       "website": "https://www.ramenbyra.com/"
     },
     {
@@ -8729,10 +9681,12 @@
     {
       "area": "Williamsburg",
       "book": "https://resy.com/cities/new-york-ny/venues/misi",
+      "bookingVerified": "2026-12-17",
       "cuisine": "Italian",
-      "description": "Handmade pasta and vegetables share the focus in South Williamsburg.",
+      "description": "At this Williamsburg pasta restaurant, the filling tells only part of the story. The ricotta occhi come with bottarga, and the linguine with anchovy and colatura.",
       "family": "Italian",
       "format": "À la carte",
+      "how": "Look for a kitchen counter seating on Resy or set a dinner notification.",
       "items": [
         {
           "category": "cocktail",
@@ -8761,17 +9715,157 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Pork sausage sugo and saffron.",
+          "id": "RR-051-I-37D217463",
+          "listing": true,
+          "main": false,
+          "name": "Gnocchi Sardi",
+          "rank": 2,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Braised lamb and pepperoncini.",
+          "id": "RR-051-I-BBC110B94",
+          "listing": true,
+          "main": false,
+          "name": "Chitarra",
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Anchovy, garlic, parsley and colatura.",
+          "id": "RR-051-I-26D301C43",
+          "listing": true,
+          "main": false,
+          "name": "Linguine",
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Anchovy, parsley and pistachios.",
+          "id": "RR-051-I-2221EC2B0",
+          "listing": true,
+          "main": false,
+          "name": "Marinated Leeks",
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no"
         }
       ],
       "key": "RR-051",
       "menu": "https://www.misinewyork.com/menus/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-17",
       "mixed": false,
       "name": "Misi",
       "number": 51,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-051-I-2221EC2B0": 1,
+            "RR-051-I-2B6E89BB7": 1,
+            "RR-051-I-37D217463": 1,
+            "RR-051-I-52A051D88": 1,
+            "RR-051-I-9C9B73868": 1
+          },
+          "note": "Share the leeks before two pastas. Taste the lemon and bottarga on the occhi before the sausage sugo.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-051-I-2221EC2B0": 2,
+            "RR-051-I-26D301C43": 1,
+            "RR-051-I-2B6E89BB7": 2,
+            "RR-051-I-37D217463": 1,
+            "RR-051-I-52A051D88": 1,
+            "RR-051-I-9C9B73868": 2,
+            "RR-051-I-BBC110B94": 1
+          },
+          "note": "Give each pair a plate of leeks. Divide the four pasta shapes around the table, starting with the seafood.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-051-I-2221EC2B0": 3,
+            "RR-051-I-26D301C43": 1,
+            "RR-051-I-2B6E89BB7": 3,
+            "RR-051-I-37D217463": 2,
+            "RR-051-I-52A051D88": 2,
+            "RR-051-I-9C9B73868": 3,
+            "RR-051-I-BBC110B94": 1
+          },
+          "note": "Share the leeks in pairs. Put the occhi and gnocchi at both ends, with the chitarra and linguine in the middle.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "Resy",
+      "policy": "https://resy.com/cities/new-york-ny/venues/misi",
       "priced": false,
       "schedule": {
         "batch": null,
@@ -8790,69 +9884,255 @@
       "book": "https://www.opentable.com/r/san-sabino-reservations-new-york",
       "bookingVerified": "2026-12-15",
       "cuisine": "Italian seafood",
-      "description": "An Italian American seafood restaurant from the chefs behind Don Angie.",
+      "description": "West Village Italian American cooking, with seafood on the cold side of the menu and an anchovy-spiked steak among the mains.",
       "family": "Italian",
       "format": "À la carte",
       "how": "The restaurant releases tables exclusively on OpenTable.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
           "id": "RR-052-I-BA17340EE",
           "main": false,
           "name": "Shrimp Parm",
+          "price": 45,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
           "category": "cocktail",
           "id": "RR-052-I-E58CE9099",
           "main": false,
           "name": "The Benny",
+          "price": 23,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
           "category": "mocktail",
           "description": "Falso Amaro, pineapple, blood orange and lemon soda.",
           "id": "RR-052-I-526B79B6C",
           "main": false,
           "name": "Falso Spritz",
+          "price": 17,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Italian crepes with key lime and burnt rum sugar.",
+          "id": "RR-052-I-4FBEE00D0",
+          "listing": true,
+          "main": false,
+          "name": "Caramelized Crespelle",
+          "price": 15,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
           "category": "meat_seafood",
           "id": "RR-052-I-84642F241",
           "main": false,
           "name": "Belmont Chicken Savoy",
+          "price": 35,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
           "category": "cocktail",
           "id": "RR-052-I-5C4DE65F1",
           "main": false,
           "name": "Scottie's Martini",
+          "price": 23,
           "rank": 2,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Chocolate torta, espresso and hazelnut caramel.",
+          "id": "RR-052-I-FA35D0288",
+          "listing": true,
+          "main": false,
+          "name": "Gelato Viennese",
+          "price": 16,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Pine nuts and anchovy chili crisp.",
+          "essential": true,
+          "id": "RR-052-I-71E9CE2A9",
+          "main": false,
+          "name": "Steak \"Magazzino\"",
+          "price": 46,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Almond granita and rosemary pignoli cookies.",
+          "id": "RR-052-I-BE1A6000D",
+          "listing": true,
+          "main": false,
+          "name": "Pineapple Sorbetto",
+          "price": 12,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Kumquat, hazelnut and Castelfranco radicchio.",
+          "id": "RR-052-I-7A51D307B",
+          "listing": true,
+          "main": false,
+          "name": "Amberjack Crudo",
+          "price": 24,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         }
       ],
       "key": "RR-052",
       "menu": "https://www.sansabinonyc.com/menus/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-17",
       "mixed": false,
       "name": "San Sabino",
       "number": 52,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-052-I-526B79B6C": 1,
+            "RR-052-I-71E9CE2A9": 1,
+            "RR-052-I-7A51D307B": 1,
+            "RR-052-I-84642F241": 1,
+            "RR-052-I-BE1A6000D": 1,
+            "RR-052-I-E58CE9099": 1
+          },
+          "note": "Open with the bright crudo before splitting the steak and chicken. Pineapple sorbetto keeps the finish light.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-052-I-526B79B6C": 2,
+            "RR-052-I-5C4DE65F1": 1,
+            "RR-052-I-71E9CE2A9": 2,
+            "RR-052-I-7A51D307B": 2,
+            "RR-052-I-84642F241": 1,
+            "RR-052-I-BA17340EE": 1,
+            "RR-052-I-BE1A6000D": 1,
+            "RR-052-I-E58CE9099": 1,
+            "RR-052-I-FA35D0288": 1
+          },
+          "note": "Share one crudo per pair. Follow with two steaks, a chicken and the shrimp, then a cold dessert at each end.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-052-I-4FBEE00D0": 1,
+            "RR-052-I-526B79B6C": 3,
+            "RR-052-I-5C4DE65F1": 1,
+            "RR-052-I-71E9CE2A9": 2,
+            "RR-052-I-7A51D307B": 3,
+            "RR-052-I-84642F241": 2,
+            "RR-052-I-BA17340EE": 2,
+            "RR-052-I-BE1A6000D": 1,
+            "RR-052-I-E58CE9099": 2,
+            "RR-052-I-FA35D0288": 1
+          },
+          "note": "A crudo per pair makes an easy start. Order two of each main, then try one of each dessert.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "OpenTable",
       "policy": "https://www.sansabinonyc.com/",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": 30,
@@ -9226,10 +10506,12 @@
     {
       "area": "Tribeca",
       "book": "https://www.auchevaldiner.com/nyc/home#lightbox_nyc/res",
+      "bookingVerified": "2026-12-17",
       "cuisine": "American burger",
       "description": "The New York location of Au Cheval. Check the Tribeca menu before visiting.",
       "family": "American",
       "format": "À la carte",
+      "how": "Use the New York reservations link. The bar also takes walk-ins for the full menu.",
       "items": [
         {
           "category": "meat_seafood",
@@ -9349,6 +10631,7 @@
       "ordered": false,
       "orders": [],
       "platform": "Restaurant",
+      "policy": "https://www.auchevaldiner.com/nyc/about",
       "priced": false,
       "schedule": {
         "batch": null,
@@ -11843,19 +13126,66 @@
       "book": "https://resy.com/cities/new-york-ny/venues/clemente-bar",
       "bookingVerified": "2026-12-15",
       "cuisine": "Cocktail bar",
-      "description": "The lounge and the tasting counter have separate bookings. This link goes to the lounge.",
+      "description": "The lounge serves à la carte cocktails and bar snacks. These drinks come from its sample list and can change. The Studio is a separate tasting experience.",
       "format": "Cocktail bar",
       "how": "Choose between the lounge and the tasting studio before booking. Use the Resy waitlist if your date is full.",
-      "items": [],
+      "items": [
+        {
+          "category": "cocktail",
+          "description": "Toki Japanese whisky with masa, fig leaf and Bitter Bianco.",
+          "id": "RR-072-I-B6143B1BD",
+          "listing": true,
+          "main": false,
+          "name": "Restricted Vision",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "cocktail",
+          "description": "Blanco tequila, passion fruit, bell pepper and coconut water.",
+          "id": "RR-072-I-7C9FA26CA",
+          "listing": true,
+          "main": false,
+          "name": "Break Night",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "cocktail",
+          "description": "Gin and clairin, with basil, pepita orgeat and rhubarb.",
+          "id": "RR-072-I-EC7F89E0D",
+          "listing": true,
+          "main": false,
+          "name": "Still Life",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "cocktail",
+          "description": "Vodka, white peach and chamomile.",
+          "id": "RR-072-I-95840AD9A",
+          "listing": true,
+          "main": false,
+          "name": "Momo Gari",
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        }
+      ],
       "key": "RR-072",
       "menu": "https://www.clementebar.com/bar",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-17",
       "mixed": false,
       "name": "Clemente Bar",
       "number": 72,
+      "ordered": false,
       "orders": [],
       "platform": "Resy",
       "policy": "https://www.clementebar.com/faqs",
+      "priced": false,
       "schedule": {
         "batch": null,
         "days": 21,
@@ -11986,9 +13316,11 @@
     {
       "area": "Lower East Side",
       "book": "https://www.barcontra.com/reservations",
+      "bookingVerified": "2026-12-17",
       "cuisine": "Cocktail bar",
       "description": "A Lower East Side cocktail bar with a short food menu.",
       "format": "Cocktail bar",
+      "how": "Use the reservation form on Bar Contra’s website. Choose a date, time and party size.",
       "items": [
         {
           "category": "meat_seafood",
@@ -12046,6 +13378,7 @@
       "ordered": false,
       "orders": [],
       "platform": "Restaurant",
+      "policy": "https://www.barcontra.com/reservations",
       "priced": false,
       "schedule": {
         "batch": null,
@@ -12795,63 +14128,276 @@
       "book": "https://www.gramercytavern.com/reservations/",
       "bookingVerified": "2026-12-14",
       "cuisine": "American",
-      "description": "Choose between the Tavern and the Dining Room. The seasonal menu is served in the Dining Room.",
+      "description": "The Tavern is Gramercy Tavern’s à la carte room. The orders here use its regular menu. The Dining Room and holiday menus are separate.",
       "family": "American",
       "format": "Choice of menus",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
           "description": "Served in the Tavern with duck-fat potato chips and smoked onion aioli.",
           "id": "RR-088-I-269E2D8DB",
           "main": false,
           "name": "The Tavern Burger",
+          "price": 36,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
           "category": "mocktail",
           "description": "Pear, buckwheat, nonalcoholic gin and lemon.",
           "id": "RR-088-I-BB90FEC05",
           "main": false,
           "name": "Greenmarket Sour",
+          "price": 17,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
           "category": "cocktail",
           "id": "RR-088-I-16B5723D8",
           "main": false,
           "name": "NY Old Fashioned",
+          "price": 24,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Mascarpone, fudge and coffee crunch.",
+          "id": "RR-088-I-A22A1340C",
+          "listing": true,
+          "main": false,
+          "name": "Chocolate Bread Pudding",
+          "price": 18,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
           "category": "meat_seafood",
           "description": "Cauliflower and pickled peppers.",
           "id": "RR-088-I-61C4A8B84",
           "main": false,
           "name": "Grilled Blade Steak",
+          "price": 42,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Served with malted chocolate milk.",
+          "id": "RR-088-I-117F8B148",
+          "listing": true,
+          "main": false,
+          "name": "Chocolate Chunk Cookie",
+          "price": 14,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Cider, anise, orange and hojicha tea.",
+          "id": "RR-088-I-970B1ECF6",
+          "listing": true,
+          "main": false,
+          "name": "Orchard Glow",
+          "price": 17,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Served with chive butter.",
+          "id": "RR-088-I-E24FF480A",
+          "listing": true,
+          "main": false,
+          "name": "Bacon & Cheddar Biscuits",
+          "price": 12,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Kabocha squash, cider and molasses.",
+          "id": "RR-088-I-FDBB97DD4",
+          "listing": true,
+          "main": false,
+          "name": "Squash Sundae",
+          "price": 18,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Smoked paprika, garlic breadcrumbs and lemon.",
+          "id": "RR-088-I-DDB4242E7",
+          "listing": true,
+          "main": false,
+          "name": "Roasted Oysters",
+          "price": 27,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Duck ragù, butternut squash and Swiss chard.",
+          "id": "RR-088-I-95FB94486",
+          "listing": true,
+          "main": false,
+          "name": "Pappardelle",
+          "price": 34,
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         }
       ],
       "key": "RR-088",
       "legacy": "gramercy",
       "menu": "https://www.gramercytavern.com/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-17",
       "menuLabel": "All menus",
       "mixed": false,
       "name": "Gramercy Tavern",
       "number": 88,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-088-I-16B5723D8": 1,
+            "RR-088-I-269E2D8DB": 1,
+            "RR-088-I-61C4A8B84": 1,
+            "RR-088-I-A22A1340C": 1,
+            "RR-088-I-BB90FEC05": 1,
+            "RR-088-I-DDB4242E7": 1
+          },
+          "note": "Split oysters first. Follow with a burger and blade steak, then one bread pudding with two spoons.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-088-I-16B5723D8": 2,
+            "RR-088-I-269E2D8DB": 2,
+            "RR-088-I-61C4A8B84": 1,
+            "RR-088-I-95FB94486": 1,
+            "RR-088-I-970B1ECF6": 1,
+            "RR-088-I-A22A1340C": 1,
+            "RR-088-I-BB90FEC05": 1,
+            "RR-088-I-DDB4242E7": 1,
+            "RR-088-I-E24FF480A": 1,
+            "RR-088-I-FDBB97DD4": 1
+          },
+          "note": "Start with biscuits and oysters. Allow a main each, including one pasta. Try the squash sundae alongside the chocolate.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-088-I-117F8B148": 1,
+            "RR-088-I-16B5723D8": 3,
+            "RR-088-I-269E2D8DB": 2,
+            "RR-088-I-61C4A8B84": 2,
+            "RR-088-I-95FB94486": 2,
+            "RR-088-I-970B1ECF6": 1,
+            "RR-088-I-A22A1340C": 1,
+            "RR-088-I-BB90FEC05": 2,
+            "RR-088-I-DDB4242E7": 2,
+            "RR-088-I-E24FF480A": 1,
+            "RR-088-I-FDBB97DD4": 1
+          },
+          "note": "Pass the biscuits between the oyster plates. Pair up for the three different mains and finish with all three desserts.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "Restaurant",
       "policy": "https://www.gramercytavern.com/reservations/",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": 28,
@@ -12867,12 +14413,14 @@
     {
       "area": "Flatiron",
       "book": "https://www.sevenrooms.com/explore/rezdora/reservations/create/search/",
+      "bookingVerified": "2026-12-17",
       "cuisine": "Italian",
       "description": "Handmade pasta and the cooking of Emilia-Romagna on East 20th Street.",
-      "diet": "A vegetarian pasta tasting is available. The entire table must participate.",
+      "diet": "A vegetarian version of the regional pasta tasting is available. Allow two hours. The entire table must take the tasting.",
       "dietType": "Good",
       "family": "Italian",
       "format": "Choice of menus",
+      "how": "Check Reservations and Experiences separately on SevenRooms. The pasta tasting requires the entire table.",
       "items": [
         {
           "category": "meat_seafood",
@@ -12914,17 +14462,30 @@
           "rank": 2,
           "vegan": "no",
           "vegetarian": "no"
+        },
+        {
+          "category": "dessert",
+          "description": "Brown butter, Parmigiano and balsamic vinegar.",
+          "id": "RR-089-I-DFBE1662F",
+          "listing": true,
+          "main": false,
+          "name": "Gelato al Parmigiano",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
         }
       ],
       "key": "RR-089",
       "menu": "https://www.rezdora.nyc/menus/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-17",
       "mixed": false,
       "name": "Rezdôra",
       "number": 89,
       "ordered": false,
       "orders": [],
+      "phone": "tel:+16466929090",
       "platform": "SevenRooms",
+      "policy": "https://www.sevenrooms.com/explore/rezdora/reservations/create/search/",
       "priced": false,
       "schedule": {
         "batch": null,
@@ -13489,77 +15050,215 @@
       "book": "https://resy.com/cities/new-york-ny/venues/zimmis",
       "bookingVerified": "2026-12-14",
       "cuisine": "French",
-      "description": "A West Village restaurant with a separate family-style format for larger parties.",
+      "description": "Provençal cooking on Bedford Street. The à la carte orders below are for two or four. Groups of five to eight have a separate family-style menu.",
       "format": "À la carte",
       "how": "Tables and bar seats are bookable for one to four. Parties of five to eight have a separate family-style prix fixe.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
           "description": "Fish soup with rouille and a crouton.",
           "id": "RR-094-I-6C3599E0D",
           "listing": true,
           "main": false,
           "name": "Soupe de Poisson",
+          "price": 26,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per item",
           "category": "dessert",
           "description": "Banana French toast with brandy cream.",
           "id": "RR-094-I-1D6C272F9",
           "listing": true,
           "main": false,
           "name": "Pain Perdu aux Bananes",
+          "price": 19,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Tequila, lime, lavender and herbs.",
+          "id": "RR-094-I-25D64AD94",
+          "listing": true,
+          "main": false,
+          "name": "La Corniche",
+          "price": 22,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "White or red.",
+          "id": "RR-094-I-2C2749ECD",
+          "listing": true,
+          "main": false,
+          "name": "Phony Negroni",
+          "price": 16,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
           "category": "meat_seafood",
           "description": "Black cod with chanterelles, farro and corn.",
           "id": "RR-094-I-4CA2F7B7C",
           "listing": true,
           "main": false,
           "name": "Cabillaud",
+          "price": 52,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per item",
           "category": "dessert",
           "description": "Pumpkin seed, chocolate mousse and pumpkin ice cream.",
           "id": "RR-094-I-9011ADA6C",
           "listing": true,
           "main": false,
           "name": "Financier",
+          "price": 19,
           "rank": 2,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
         },
         {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Light and dark rums with apricot, lime and alpine herbs.",
+          "id": "RR-094-I-50B2FDED0",
+          "listing": true,
+          "main": false,
+          "name": "Zouzou",
+          "price": 22,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Pomegranate and ginger with bitters.",
+          "id": "RR-094-I-098B6092C",
+          "listing": true,
+          "main": false,
+          "name": "L'Amer Richard",
+          "price": 16,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-17"
+        },
+        {
+          "basis": "Per item",
           "category": "meat_seafood",
           "description": "Chicken with lentils, mustard sauce and cabbage.",
           "id": "RR-094-I-FBFEEE19D",
           "listing": true,
           "main": false,
           "name": "Poulet",
+          "price": 42,
           "rank": 3,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-17"
         }
       ],
       "key": "RR-094",
+      "maxParty": 4,
       "menu": "https://zimmisnyc.com/p/menu/",
-      "menuChecked": "2026-12-14",
+      "menuChecked": "2026-12-17",
       "mixed": false,
       "name": "Zimmi's",
       "number": 94,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-094-I-1D6C272F9": 1,
+            "RR-094-I-25D64AD94": 1,
+            "RR-094-I-2C2749ECD": 1,
+            "RR-094-I-4CA2F7B7C": 1,
+            "RR-094-I-6C3599E0D": 1,
+            "RR-094-I-FBFEEE19D": 1
+          },
+          "note": "Share the soup with rouille, then have the cod and chicken. Order one banana pain perdu to finish.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-094-I-098B6092C": 1,
+            "RR-094-I-1D6C272F9": 1,
+            "RR-094-I-25D64AD94": 1,
+            "RR-094-I-2C2749ECD": 1,
+            "RR-094-I-4CA2F7B7C": 2,
+            "RR-094-I-50B2FDED0": 1,
+            "RR-094-I-6C3599E0D": 2,
+            "RR-094-I-9011ADA6C": 1,
+            "RR-094-I-FBFEEE19D": 2
+          },
+          "note": "Start with a soup per pair. Two cod and two chicken plates leave room to try the financier and the pain perdu.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "Resy",
       "policy": "https://zimmisnyc.com/p/reserve/",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": 14,

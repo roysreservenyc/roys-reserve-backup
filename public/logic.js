@@ -39,20 +39,27 @@ export function checkCost(items,counts,size,rates,policy={},now=Date.now()){
  if(!Number.isSafeInteger(total))return null
  return {...money,subtotal,perPerson:Math.round(subtotal/size),tax,tip,service,fees,credit,unused:total-bill,due:Math.max(0,total-credit),total,perGuest:Math.round(total/size)}
 }
-export function budgetBand(r,rates,now=Date.now()){
- if(!pricingCurrent(r,now))return ''
- const o=r.orders.find(o=>o.size===2&&!o.veg)
- if(!o)return ''
+// One consistent comparison meal, excluding dessert. A missing drink or
+// incompatible table never falls back to a different diet or to food alone.
+export function compareMeal(r,rates,now=Date.now(),vegetarians=0,rounds=1){
+ if(!pricingCurrent(r,now)||![0,1,2].includes(rounds))return null
+ const o=r.orders.find(o=>o.size===2&&o.veg===vegetarians)
+ if(!o)return null
  const basket={}
  let drinks=0
  for(const [id,n] of Object.entries(o.lines)){
   const item=r.items.find(i=>i.id===id)
-  if(!item)return ''
+  if(!item)return null
   if(item.category==='dessert')continue
-  if(['cocktail','mocktail'].includes(item.category))drinks+=n
-  basket[id]=n
+  const beverage=['cocktail','mocktail','sake','wine','champagne','beverage_pairing'].includes(item.category)
+  if(beverage)drinks+=n
+  basket[id]=beverage?n*rounds:n
  }
- const value=drinks===2&&checkCost(r.items,basket,2,rates,o,now)?.perGuest
+ if(rounds&&drinks!==2)return null
+ return checkCost(r.items,basket,2,rates,o,now)
+}
+export function budgetBand(r,rates,now=Date.now(),vegetarians=0,rounds=1){
+ const value=compareMeal(r,rates,now,vegetarians,rounds)?.perGuest
  return !value?'':value<10000?'Under $100':value<15000?'$100–149':value<20000?'$150–199':'$200+'
 }
 export function releaseInstant(iso,s){
@@ -87,4 +94,51 @@ export function expirePricing(r){
  delete r.priceLabel
  for(const item of r.items)delete item.price
  return true
+}
+
+// Only public identifiers and quantities travel in the fragment. Hashes are
+// change notices, never price inputs or proof that a sender is trusted.
+function mealDigest(input){
+ let hash=2166136261
+ for(const c of JSON.stringify(input))hash=Math.imul(hash^c.charCodeAt(0),16777619)
+ return (hash>>>0).toString(36)
+}
+function mealStamp(r,o,draft,rates,now){
+ const rows=r.items.filter(i=>draft[i.id]).sort((a,b)=>a.id.localeCompare(b.id))
+ const cost=pricingCurrent(r,now)&&checkCost(r.items,draft,o.size,rates,o,now)
+ return [mealDigest(rows.map(i=>[i.id,i.name,i.variant,i.basis,i.byRequest,i.vegetarian,i.category])),
+  cost?mealDigest([rows.map(i=>[i.id,i.price]),cost]):'na']
+}
+export function orderFragment(r,o,draft,rates,now=Date.now()){
+ const entries=Object.keys(draft).filter(id=>draft[id]).sort().map(id=>id+'~'+draft[id])
+ return ['#table','v1',r.key,o.size,o.veg,...mealStamp(r,o,draft,rates,now),entries.join('.')].join('/')
+}
+export function readOrder(hash,r,rates,now=Date.now()){
+ if(!hash.startsWith('#table/'))return null
+ const bad={issue:'This link doesn’t match a current order here. Showing the regular guide.'}
+ if(hash.length>2400)return bad
+ const fields=hash.split('/')
+ const [,v,key,size,count,menu,bill,items]=fields
+ if(fields.length!==8||v!=='v1'||key!==r.key||!(/^[246]$/.test(size)&&/^[0-6]$/.test(count))||![menu,bill].every(x=>/^[0-9a-z]{1,7}$/.test(x)))return bad
+ const o=r.orders.find(o=>o.size===+size&&o.veg===+count)
+ if(!o)return {issue:'That table combination is no longer listed. Choose another order below.'}
+ const draft={},seen=new Set()
+ let removed=false
+ for(const row of items.split('.')){
+  const match=/^(RR-\d{3}-I-[A-Z0-9]{1,32})~([1-9]\d?)$/.exec(row)
+  if(!match||!match[1].startsWith(key+'-I-')||seen.has(match[1]))return bad
+  const [,id,n]=match
+  seen.add(id)
+  const i=r.items.find(i=>i.id===id)
+  if(!i||o.size===o.veg&&!['as_served','modified'].includes(i.vegetarian)){removed=true;continue}
+  if(i.basis==='Per person'&&+n!==1)return bad
+  draft[id]=+n
+ }
+ if(!Object.keys(draft).length)return {issue:'Those choices are no longer available. Showing the regular guide.'}
+ const [m,b]=mealStamp(r,o,draft,rates,now)
+ const notes=['Shared order for '+size+'. You can adjust it here.']
+ if(removed)notes.push('Unavailable or incompatible items were left out. Review the remaining quantities.')
+ else if(m!==menu)notes.push('Menu details have changed. Check the dishes and portions.')
+ if(b!==bill)notes.push(b==='na'?'A current estimate is unavailable.':'The estimate has changed. Amounts use current prices and fees.')
+ return {order:o,draft,message:notes.join(' ')}
 }

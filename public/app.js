@@ -49,7 +49,9 @@ function showChoice(box,name){
 
 const current=all.find(r=>r.key===$('.profile')?.dataset.id)
 const menuBox=$('#order [data-tabs]')
+let localMeal=false
 function changePreference(value){
+ localMeal=false
  pref.value=value
  try{localStorage.setItem('dining-preference',value)}catch{}
  applyPreference()
@@ -90,6 +92,7 @@ pref.onchange=()=>changePreference(pref.value)
 applyPreference()
 window.addEventListener('pageshow',()=>{
  try{
+  if(localMeal)return
   const value=localStorage.getItem('dining-preference')||'Everything'
   if(pref.value!==value&&[...pref.options].some(o=>o.value===value))changePreference(value)
  }catch{}
@@ -206,18 +209,28 @@ const suggest=$('#suggestions')
 const directory=$('#results')
 let amount=Math.floor(Number(params.get('show')))||12
 const cuisine=r=>[r.cuisine,family(r)]
+const budgetVeg=()=>pref.value==='Vegetarian'?2:pref.value==='Mixed dining'?1:0
+let comparisonRounds=['0','1','2'].includes(params.get('drinks'))?Number(params.get('drinks')):budgetVeg()===2?0:1
+const bandFor=r=>budgetBand(r,rates,Date.now(),budgetVeg(),comparisonRounds)
+function directoryMatch(q,r){
+ const cap=/^under \$(\d{1,4})$/i.exec(q.trim())
+ if(!cap)return matchResult(q,r)
+ const estimate=compareMeal(r,rates,Date.now(),budgetVeg(),comparisonRounds)
+ if(estimate&&estimate.perGuest<Number(cap[1])*100)return {rank:2,reason:dollars(estimate.perGuest/100)+' per guest'}
+}
 const filterMap={
  area:['Neighborhood',r=>r.area],
  cuisine:['Cuisine',cuisine],
  diet:['Vegetarian experience',dietFilters],
- cost:['Dinner per guest',r=>budgetBand(r,rates)],
+ cost:['Meal per guest',bandFor],
+ party:['Suggested order',r=>r.orders.map(o=>o.size+' guests')],
  format:['Dining format',r=>r.format],
  platform:['Booking platform',r=>r.platform],
  occasion:['Occasion',r=>r.occasions]
 }
 function filterMarkup([key,[title,fn]]){
  const choices=[...new Set(all.flatMap(fn).filter(Boolean))].sort()
- if(!choices.length)return ''
+ if(!choices.length&&key!=='cost')return ''
  return `<label>${escape(title)}<select name="${key}"><option value="">All</option>${choices.map(val=>`<option ${params.get(key)===val?'selected':''}>${escape(val)}</option>`).join('')}</select></label>`
 }
 function activeFilters(r){
@@ -229,14 +242,26 @@ function activeFilters(r){
 function renderDirectory(sync=false){
  const selectors=$$('#filters select')
  const q=query.value.trim()
- const restaurants=orderByPreference(all.filter(r=>relatedQuery(q,r)&&activeFilters(r)),pref.value,q)
+ const budget=$('#filters [name=cost]')
+ const label=['meat & seafood','mixed dining','vegetarian'][budgetVeg()]
+ $('#basis').textContent='For two · '+label+' · '+(comparisonRounds?comparisonRounds+' drink'+(comparisonRounds>1?'s':'')+' each':'food only')+'. Includes tax, tip and known fees. Excludes dessert.'
+ const last=budget.value
+ const available=[...new Set(all.map(bandFor).filter(Boolean))]
+ if(last&&!available.includes(last))available.push(last)
+ budget.innerHTML='<option value="">All</option>'+available.sort((a,b)=>['Under $100','$100–149','$150–199','$200+'].indexOf(a)-['Under $100','$100–149','$150–199','$200+'].indexOf(b)).map(v=>`<option ${v===last?'selected':''}>${escape(v)}</option>`).join('')
+ for(const b of $$('[data-compare]'))b.setAttribute('aria-pressed',Number(b.dataset.compare)===comparisonRounds)
+ const restaurants=orderByPreference(all.filter(r=>directoryMatch(q,r)&&activeFilters(r)),pref.value,q)
  const active=selectors.some(el=>el.value)||q
  const limit=Math.min(amount,restaurants.length)
  const resultCount=restaurants.length+' restaurant'+(restaurants.length===1?'':'s')
  $('#total').textContent=resultCount
  $('#clear').hidden=!active
  $('#additional').textContent='More filters'+(selectors.slice(2).some(el=>el.value)?' · active':'')
- directory.innerHTML=(restaurants.length?`<div class="grid">${restaurants.slice(0,limit).map(r=>card(r,pref.value,matchResult(q,r)?.item)).join('')}</div>${limit<restaurants.length?'<button class="cta" id="more">Show more restaurants</button>':''}`:'<p>No results found.</p>')
+ directory.innerHTML=(restaurants.length?`<div class="grid">${restaurants.slice(0,limit).map(r=>{
+   const found=directoryMatch(q,r)
+   const estimate=(budget.value||/^under \$\d+$/i.test(q))&&compareMeal(r,rates,Date.now(),budgetVeg(),comparisonRounds)
+   return card(r,pref.value,found?.item,estimate?dollars(estimate.perGuest/100)+' per guest':found?.reason)
+ }).join('')}</div>${limit<restaurants.length?'<button class="cta" id="more">Show more restaurants</button>':''}`:'<p>No results found.</p>')
  if($('#more'))$('#more').onclick=()=>{
    const y=scrollY
    amount+=12
@@ -247,7 +272,7 @@ function renderDirectory(sync=false){
  syncSaved()
  if(sync){
   const u=new URL(location.href)
-  for(const [k,v] of [['q',q],['show',amount>12?String(amount):''],...selectors.map(el=>[el.name,el.value])]){
+  for(const [k,v] of [['q',q],['drinks',String(comparisonRounds)],['show',amount>12?String(amount):''],...selectors.map(el=>[el.name,el.value])]){
    if(v)u.searchParams.set(k,v)
    else u.searchParams.delete(k)
   }
@@ -260,7 +285,8 @@ if(directory){
  query.value=params.get('q')||''
  amount=Math.max(12,Math.min(amount,all.length))
  const fields=Object.entries(filterMap)
- $('#filters').innerHTML=`<div class="filter-head">${fields.slice(0,2).map(filterMarkup).join('')}</div><details ${fields.slice(2).some(([k])=>params.has(k))?'open':''}><summary id="additional">More filters</summary><div class="more-filters">${fields.slice(2).map(filterMarkup).join('')}</div><p class="fine">Dinner per guest uses the meat &amp; seafood order for two with one drink each, tax and gratuity. Dessert is excluded. Only fully priced menus qualify.</p></details><div class="result-count"><span id="total" role="status"></span><button class="text-link" id="clear">Clear filters</button></div>`
+ $('#filters').innerHTML=`<div class="filter-head">${fields.slice(0,2).map(filterMarkup).join('')}</div><details ${fields.slice(2).some(([k])=>params.has(k))?'open':''}><summary id="additional">More filters</summary><div class="more-filters">${fields.slice(2).map(filterMarkup).join('')}</div><div class="choices" role="group" aria-label="Compare drinks per guest">${['Food only','One drink','Two drinks'].map((l,n)=>`<button type="button" data-compare="${n}">${l}</button>`).join('')}</div><p id="basis" class="fine"></p></details><div class="result-count"><span id="total" role="status"></span><button class="text-link" id="clear">Clear filters</button></div>`
+ for(const b of $$('[data-compare]'))b.onclick=()=>{comparisonRounds=Number(b.dataset.compare);amount=12;renderDirectory(true)}
  $('#filters').onchange=()=>{amount=12;renderDirectory(true)}
  $('#clear').onclick=()=>{
    query.value=''
@@ -272,7 +298,7 @@ if(directory){
  }
  renderDirectory()
  if(params.has('search'))query.focus()
- window.addEventListener('preference',()=>renderDirectory())
+ window.addEventListener('preference',()=>{comparisonRounds=budgetVeg()===2?0:1;renderDirectory(true)})
 }
 if($('#edit')){
  const update=()=>{
@@ -300,10 +326,10 @@ if(query){
    const ranked=orderByPreference(directory?all.filter(activeFilters):all,pref.value,q)
    const groups={'Restaurants':[],'Dishes':[],'Drinks':[],}
    for(const r of ranked){
-     const match=matchResult(q,r)
+     const match=directoryMatch(q,r)
      if(!match)continue
-     if(match.rank<3)groups.Restaurants.push([path(r),r.name+' · '+r.area])
-     for(const item of r.items)if(fold(q)&&dishMatches(q,item,r)){
+     if(match.rank<3)groups.Restaurants.push([path(r),r.name+' · '+(match.reason||r.area)])
+     for(const item of r.items)if(fold(q)&&(match.item===item||dishMatches(q,item,r))){
        groups[beverages.includes(item.category)?'Drinks':'Dishes'].push([path(r)+'#dish-'+item.id,[item.name,item.variant,r.name].filter(Boolean).join(' · ')])
      }
    }

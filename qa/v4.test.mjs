@@ -120,3 +120,70 @@ test('every priced experience uses one per-person multiplier, including pairings
   }
  }
 })
+
+import {orderFragment,readOrder,compareMeal} from '../public/logic.js'
+test('shared drafts round-trip all approved combinations and reprice from the receiver’s menu',()=>{
+ let count=0
+ for(const r of all)for(const o of r.orders){
+  const draft={...o.lines}
+  const id=Object.keys(draft)[0]
+  draft[id]++
+  const link=orderFragment(r,o,draft,rates,asOf)
+  assert(link.length<=2400)
+  const result=readOrder(link,r,rates,asOf)
+  assert.equal(result.order,o)
+  assert.deepEqual(result.draft,draft)
+  assert(!readOrder(link,all.find(t=>t.key!==r.key),rates,asOf).order)
+  const parts=link.split('/')
+  const first=parts.at(-1).split('.')[0]
+  for(const value of ['RR-999-I-INVALID~1','__proto__~1',id+'~0',id+'~100',id+'~-1',id+'~1.25',first+'.'+first,'a'.repeat(2500)]){
+   const bad=parts.slice(0,-1).concat(value).join('/')
+   assert(readOrder(bad,r,rates,asOf).issue)
+  }
+  if(o.veg===o.size){
+   const bad=r.items.find(i=>!compatible(i))
+   if(bad){
+    const result=readOrder(link+'.'+bad.id+'~1',r,rates,asOf)
+    assert(!result.draft[bad.id])
+    assert.match(result.message,/left out/)
+   }
+  }
+  const updated=structuredClone(r)
+  updated.items=updated.items.filter(i=>i.id!==id)
+  const removed=readOrder(link,updated,rates,asOf)
+  assert(removed.issue||removed.message.includes('left out'))
+  if(pricingCurrent(r,asOf)){
+   const menu=structuredClone(r)
+   menu.items.find(i=>i.id===id).price+=1
+   assert.match(readOrder(link,menu,rates,asOf).message,/estimate has changed/)
+   assert.match(readOrder(link,r,rates,asOf+32*86400000).message,/unavailable/)
+  }
+  count++
+ }
+ assert(count>0)
+ console.log('Shared order checks',count)
+})
+test('budget comparisons respect diet, time, and the actual number of drinks',()=>{
+ const venue=n=>all.find(x=>x.number===n)
+ for(const r of all)for(const diners of [0,1,2])for(const rounds of [0,1,2]){
+  const o=r.orders.find(o=>o.size===2&&o.veg===diners)
+  const actual=compareMeal(r,rates,asOf,diners,rounds)
+  if(!o||!pricingCurrent(r,asOf)){assert.equal(actual,null);continue}
+  let drinks=0,food=0,items=0
+  for(const [id,n]of Object.entries(o.lines)){
+    const item=r.items.find(x=>x.id===id)
+    const price=Math.round(item.price*100)*n
+    if(['cocktail','mocktail'].includes(item.category)){items+=n;drinks+=price*rounds}
+    else if(item.category!=='dessert')food+=price
+  }
+  if(rounds&&items!==2)assert.equal(actual,null)
+  else assert.deepEqual([actual.food,actual.dessert,actual.drinks,actual.subtotal],[food,0,drinks,food+drinks])
+ }
+ for(const q of ['4charles','Four Charles'])assert(matchResult(q,venue(1)))
+ assert.equal(matchResult('6 guests',venue(44)),undefined)
+ assert(matchResult('2 guests',venue(44)))
+ assert(matchResult('vegetarian',venue(44)))
+ assert(!matchResult('vegetarian',venue(8)))
+ assert(matchResult('Open Table',venue(4)))
+ assert(matchResult('zero proof',venue(9)))
+})
