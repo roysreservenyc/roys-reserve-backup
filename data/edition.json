@@ -3,7 +3,7 @@
     "tax": 0.08875,
     "tip": 0.2
   },
-  "refresh": "2026-12-17",
+  "refresh": "2026-12-18",
   "restaurants": [
     {
       "area": "West Village",
@@ -9441,9 +9441,11 @@
       "book": "https://resy.com/cities/new-york-ny/venues/bistrot-ha",
       "bookingVerified": "2026-12-15",
       "cuisine": "Vietnamese / French",
-      "description": "French bistro cooking with Vietnamese influences on the Lower East Side.",
+      "description": "Anthony Ha and Sadie Mae Burns bring Vietnamese flavors to a French bistro at 137 Eldridge Street. The chalkboard changes often.",
+      "diet": "The kitchen says it uses fish sauce throughout the menu and makes very few changes. Don’t count on a vegetarian meal here.",
+      "dietType": "Not accommodated",
       "format": "À la carte",
-      "how": "Choose a sitting with your schedule in mind. A table for two or three is reserved for two hours.",
+      "how": "The walk-in list opens at 5:15 pm. The bar serves the full menu. Allow two hours for two or three guests, 2¼ hours for four or five and 2½ hours for six or more. Cancellations after noon on the day cost $40 per guest.",
       "items": [],
       "key": "RR-045",
       "mixed": false,
@@ -9461,7 +9463,8 @@
         "type": "irregular",
         "weekday": null
       },
-      "slug": "bistrot-ha"
+      "slug": "bistrot-ha",
+      "tip": "Check the board for steak frites when you sit down. If the flambéed ice cream bombe is on, leave room to share it."
     },
     {
       "area": "Flatiron",
@@ -14201,55 +14204,240 @@
       "book": "https://resy.com/cities/new-york-ny/venues/minetta-tavern",
       "bookingVerified": "2026-12-15",
       "cuisine": "French / steakhouse",
-      "description": "A French steakhouse on MacDougal Street in Greenwich Village.",
+      "description": "Two ways to eat dry-aged beef on MacDougal Street. The Black Label Burger comes with fries, while the côte de boeuf for two includes marrow bones and a gem lettuce salad.",
       "format": "À la carte",
-      "how": "The restaurant accepts calls at (212) 475-3850. It does not take reservations by email.",
+      "how": "Try Resy or call (212) 475-3850, especially for larger tables. The tavern does not accept reservations by email.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
           "description": "Dry-aged beef and caramelized onions.",
           "id": "RR-087-I-AB87139BE",
           "main": false,
           "name": "Black Label Burger",
+          "price": 38,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-15"
         },
         {
+          "basis": "Per shared order",
           "category": "dessert",
           "description": "Choose Grand Marnier or chocolate.",
           "id": "RR-087-I-DCDCC0942",
           "main": false,
           "name": "Souffle for Two",
+          "price": 26,
           "rank": 1,
           "serves": 2,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-15"
         },
         {
+          "basis": "Per shared order",
           "category": "meat_seafood",
           "description": "Served with marrow bones and gem lettuce. One order for two.",
           "id": "RR-087-I-7EFECAF98",
           "main": false,
           "name": "Dry-Aged Cote de Boeuf",
+          "price": 189,
           "rank": 2,
           "serves": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-15"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Baked to order and served with vanilla ice cream.",
+          "id": "RR-087-I-CCE98E0CB",
+          "listing": true,
+          "main": false,
+          "name": "Apple Tart",
+          "price": 22,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-18"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Shallot confit and narrow strips of baguette for the marrow.",
+          "essential": true,
+          "id": "RR-087-I-C5D05F4FE",
+          "main": false,
+          "name": "Roasted Bone Marrow",
+          "price": 34,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-18"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Orange butter, toasted almonds and vanilla ice cream.",
+          "id": "RR-087-I-94A8F85AA",
+          "listing": true,
+          "main": false,
+          "name": "Crêpes Suzette",
+          "price": 22,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-18"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Asian pear, radish and Thai chili with a ginger-soy consommé.",
+          "id": "RR-087-I-24344140E",
+          "listing": true,
+          "main": false,
+          "name": "Yellowfin Tuna Crudo",
+          "price": 27,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-18"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Choose maître d’hôtel butter or béarnaise.",
+          "id": "RR-087-I-55812E2DC",
+          "listing": true,
+          "main": false,
+          "name": "Steak Frites",
+          "price": 49,
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-18"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Meyer lemon butter, confit shallots and garlic, grape tomatoes, herb jus and fries.",
+          "id": "RR-087-I-14425496A",
+          "listing": true,
+          "main": false,
+          "name": "Roasted Provençal Half Chicken",
+          "price": 41,
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-18"
         }
       ],
       "key": "RR-087",
       "menu": "https://minettatavernny.com/menus/dinner",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-18",
       "menuLabel": "All menus",
       "mixed": false,
       "name": "Minetta Tavern",
       "number": 87,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-087-I-AB87139BE": 2,
+            "RR-087-I-C5D05F4FE": 1,
+            "RR-087-I-DCDCC0942": 1
+          },
+          "note": "Share the marrow on toast before a burger each. Both come with fries. One soufflé is enough for two.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-087-I-24344140E": 1,
+            "RR-087-I-7EFECAF98": 1,
+            "RR-087-I-AB87139BE": 2,
+            "RR-087-I-CCE98E0CB": 1,
+            "RR-087-I-DCDCC0942": 1
+          },
+          "note": "Start with a few bites of tuna. Divide the côte de boeuf between two and give the other pair burgers. Pass the tart and soufflé around the table.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-087-I-14425496A": 1,
+            "RR-087-I-24344140E": 2,
+            "RR-087-I-55812E2DC": 1,
+            "RR-087-I-7EFECAF98": 1,
+            "RR-087-I-94A8F85AA": 1,
+            "RR-087-I-AB87139BE": 2,
+            "RR-087-I-CCE98E0CB": 1,
+            "RR-087-I-DCDCC0942": 1
+          },
+          "note": "Set tuna at both ends. Two share the côte de boeuf, two get burgers, and the last pair have chicken and steak frites. Split three desserts, starting with the hot soufflé.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "Resy",
       "policy": "https://minettatavernny.com/reservations",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": null,
@@ -14261,6 +14449,7 @@
       },
       "site": "https://minettatavernny.com/",
       "slug": "minetta-tavern",
+      "tip": "Skip the extra marrow if you’re sharing the côte de boeuf. Drinks are separate from the estimates. The Rhubarb Sophie pairs vodka and cucumber with rhubarb bitters, and the Maple Old Fashioned uses bourbon and Vermont maple syrup.",
       "website": "https://minettatavernny.com/"
     },
     {
