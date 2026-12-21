@@ -3,7 +3,7 @@
     "tax": 0.08875,
     "tip": 0.2
   },
-  "refresh": "2026-12-18",
+  "refresh": "2026-12-21",
   "restaurants": [
     {
       "area": "West Village",
@@ -7057,11 +7057,11 @@
     {
       "area": "Tribeca",
       "book": "https://www.exploretock.com/jungsik",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-21",
       "cuisine": "Korean tasting",
       "description": "A Korean tasting menu in Tribeca. The booking link goes to the New York restaurant.",
       "format": "Tasting menu",
-      "how": "Select the main dining room for the tasting or the bar for individual dishes. The amount charged at booking is a deposit.",
+      "how": "The main dining room takes up to five, with a $200 deposit per guest for the signature menu. For à la carte, book up to four at the bar with a $50 deposit each. Holiday menus have separate terms.",
       "items": [
         {
           "basis": "Per person",
@@ -7118,6 +7118,7 @@
         }
       ],
       "key": "RR-032",
+      "maxParty": 5,
       "mixed": false,
       "name": "Jungsik",
       "number": 32,
@@ -9282,7 +9283,7 @@
     {
       "area": "Lower East Side",
       "book": "https://www.opentable.com/booking/restref/availability?rid=1283803",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-21",
       "cuisine": "Pizza",
       "description": "The Orchard Street pizzeria from Anthony Mangieri.",
       "diet": "The Marinara is vegan. Each dinner guest gets one pie.",
@@ -9414,7 +9415,7 @@
           "rank": 1,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per glass",
@@ -9428,7 +9429,7 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per glass",
@@ -9443,7 +9444,7 @@
           "variant": "Nonalcoholic",
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per item",
@@ -9452,12 +9453,12 @@
           "essential": true,
           "id": "RR-043-I-C061D70E1",
           "main": false,
-          "name": "Grilled pork, sunchoke, anchovy and grumolo",
+          "name": "Grilled pork, sunchoke, anchovy and puntarelle",
           "price": 59,
           "rank": 2,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per glass",
@@ -9471,7 +9472,7 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per item",
@@ -9499,7 +9500,7 @@
           "rank": 3,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per glass",
@@ -9513,7 +9514,7 @@
           "rank": 3,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per item",
@@ -9541,7 +9542,7 @@
           "rank": 4,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per glass",
@@ -9555,7 +9556,7 @@
           "rank": 4,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per item",
@@ -9583,7 +9584,7 @@
           "rank": 5,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per item",
@@ -9597,26 +9598,12 @@
           "rank": 6,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-18"
-        },
-        {
-          "basis": "Per item",
-          "category": "meat_seafood",
-          "description": "Pistachios and prunes run through the duck terrine.",
-          "id": "RR-043-I-C0A40C328",
-          "listing": true,
-          "main": false,
-          "name": "Duck terrine with pistachio and prunes",
-          "price": 28,
-          "rank": 7,
-          "vegan": "no",
-          "vegetarian": "no",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         }
       ],
       "key": "RR-043",
       "menu": "https://www.bridges-nyc.com/menu",
-      "menuChecked": "2026-12-18",
+      "menuChecked": "2026-12-21",
       "mixed": false,
       "name": "Bridges",
       "number": 43,
@@ -9701,7 +9688,7 @@
           "included": false,
           "lines": {
             "RR-043-I-017446C6F": 2,
-            "RR-043-I-59CF0C0A4": 2,
+            "RR-043-I-59CF0C0A4": 3,
             "RR-043-I-5D1098088": 2,
             "RR-043-I-6E82F7BB0": 1,
             "RR-043-I-81F1208C4": 2,
@@ -9709,12 +9696,11 @@
             "RR-043-I-A53FE74A7": 1,
             "RR-043-I-BEDC87285": 1,
             "RR-043-I-C061D70E1": 1,
-            "RR-043-I-C0A40C328": 1,
             "RR-043-I-D23C01901": 1,
             "RR-043-I-D4134A55E": 1,
             "RR-043-I-F16C3F637": 3
           },
-          "note": "Set the starters at both ends with terrine in the middle. Give each end a lobster rice and pass the pork and madai, then share three sweets.",
+          "note": "Give each pair a sardine toast. Set tuna, dumplings and lobster rice at both ends of the table. Pass the pork and madai, then share three desserts.",
           "prepayment": {
             "amount": 0,
             "nonrefundable": false,
@@ -11147,13 +11133,13 @@
     },
     {
       "area": "Tribeca",
-      "book": "https://www.auchevaldiner.com/nyc/home#lightbox_nyc/res",
-      "bookingVerified": "2026-12-17",
+      "book": "https://resy.com/cities/new-york-ny/venues/au-cheval-nyc",
+      "bookingVerified": "2026-12-21",
       "cuisine": "American burger",
       "description": "The New York location of Au Cheval. Check the Tribeca menu before visiting.",
       "family": "American",
       "format": "À la carte",
-      "how": "Use the New York reservations link. The bar also takes walk-ins for the full menu.",
+      "how": "Book for up to six. Online reservations carry a $2.50 fee per guest, which may vary on holidays. Walk in for the full menu at the bar without a booking fee.",
       "items": [
         {
           "category": "meat_seafood",
@@ -11265,6 +11251,7 @@
         }
       ],
       "key": "RR-056",
+      "maxParty": 6,
       "menu": "https://www.auchevaldiner.com/nyc/menus",
       "menuChecked": "2026-12-14",
       "mixed": false,
@@ -11272,16 +11259,16 @@
       "number": 56,
       "ordered": false,
       "orders": [],
-      "platform": "Restaurant",
-      "policy": "https://www.auchevaldiner.com/nyc/about",
+      "platform": "Resy",
+      "policy": "https://www.auchevaldiner.com/nyc/res",
       "priced": false,
       "schedule": {
         "batch": null,
-        "days": null,
-        "hour": null,
+        "days": 21,
+        "hour": 9,
         "monthOffset": null,
         "timezone": "America/New_York",
-        "type": "unknown",
+        "type": "rolling",
         "weekday": null
       },
       "site": "https://www.auchevaldiner.com/nyc/home",
@@ -13328,10 +13315,12 @@
     },
     {
       "area": "West Village",
-      "book": "https://www.sushinakazawa.com/new-york/reservation",
-      "bookingVerified": "2026-12-16",
+      "book": "https://resy.com/cities/new-york-ny/venues/sushi-nakazawa",
+      "bookingVerified": "2026-12-21",
       "cuisine": "Omakase",
       "description": "At either counter the chef hands you each piece. The dining room serves the same omakase in roughly seven courses.",
+      "diet": "The same omakase is served at both counters and in the dining room. The restaurant does not offer a vegetarian menu.",
+      "dietType": "Not accommodated",
       "format": "Omakase",
       "how": "The sushi counter seats parties of up to four, the lounge counter up to three. For five or six, choose the dining room at dinner.",
       "items": [
@@ -13342,8 +13331,8 @@
           "main": false,
           "name": "Omakase Menu",
           "rank": 1,
-          "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegan": "no",
+          "vegetarian": "no"
         }
       ],
       "key": "RR-063",
@@ -13354,8 +13343,8 @@
       "number": 63,
       "ordered": false,
       "orders": [],
-      "platform": "Restaurant",
-      "policy": "https://www.sushinakazawa.com/new-york/reservation",
+      "platform": "Resy",
+      "policy": "https://resy.com/cities/new-york-ny/venues/sushi-nakazawa",
       "priced": false,
       "schedule": {
         "batch": null,
@@ -13366,7 +13355,7 @@
         "type": "rolling",
         "weekday": null
       },
-      "site": "https://www.sushinakazawa.com/new-york/reservation",
+      "site": "https://www.sushinakazawa.com/new-york",
       "slug": "sushi-nakazawa",
       "tip": "Lunch is served at the two counters only."
     },
@@ -16142,7 +16131,7 @@
           "rank": 1,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per glass",
@@ -16168,7 +16157,7 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per glass",
@@ -16209,20 +16198,21 @@
           "rank": 2,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per item",
           "category": "dessert",
-          "description": "With vanilla cream.",
-          "id": "RR-095-I-C6C03873A",
+          "description": "With hazelnut.",
+          "id": "RR-095-I-CA7CAE423",
+          "listing": true,
           "main": false,
-          "name": "Ginger Cake",
-          "price": 14,
+          "name": "Chocolate Cake",
+          "price": 15,
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per glass",
@@ -16249,21 +16239,7 @@
           "rank": 3,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-18"
-        },
-        {
-          "basis": "Per item",
-          "category": "dessert",
-          "description": "With hazelnut.",
-          "id": "RR-095-I-CA7CAE423",
-          "listing": true,
-          "main": false,
-          "name": "Chocolate Cake",
-          "price": 15,
-          "rank": 3,
-          "vegan": "unknown",
-          "vegetarian": "unknown",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per glass",
@@ -16304,7 +16280,7 @@
           "rank": 4,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per glass",
@@ -16332,7 +16308,7 @@
           "rank": 5,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per item",
@@ -16346,7 +16322,7 @@
           "rank": 6,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         },
         {
           "basis": "Per item",
@@ -16360,13 +16336,13 @@
           "rank": 7,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-18"
+          "verifiedAt": "2026-12-21"
         }
       ],
       "key": "RR-095",
       "maxParty": 5,
       "menu": "https://www.sailor.nyc/",
-      "menuChecked": "2026-12-18",
+      "menuChecked": "2026-12-21",
       "menuLabel": "All menus",
       "mixed": false,
       "name": "Sailor",
@@ -16425,11 +16401,11 @@
             "RR-095-I-9787E0575": 1,
             "RR-095-I-9B4827A3E": 1,
             "RR-095-I-A2938836B": 1,
-            "RR-095-I-C6C03873A": 1,
+            "RR-095-I-CA7CAE423": 1,
             "RR-095-I-CBB94DBC3": 1,
             "RR-095-I-DA96C9AEE": 1
           },
-          "note": "Pass the toast and anchovies around the table. Take one main each, with potatoes, beans and fries already on the plates. Share the cake and profiteroles in pairs.",
+          "note": "Pass the toast and anchovies around the table. Take one main each, with potatoes, beans and fries already on the plates. Split the chocolate cake and profiteroles in pairs.",
           "prepayment": {
             "amount": 0,
             "nonrefundable": false,
