@@ -17,8 +17,8 @@ for key,fields in {
  'Research Dashboard':"ROY'S RESERVE | RESEARCH & EDITORIAL TRACKER",
  'How to use & sources':"Roy's Reserve — recommendations (Google Sheet version)"
 }.items():SHEETS[key]=fields.split('|') if key!='Research Dashboard' else [fields]
-CATS={'meat & seafood':'meat_seafood','meat':'meat_seafood','meat_seafood':'meat_seafood','vegetarian':'vegetarian','cocktail':'cocktail','mocktail':'mocktail','dessert':'dessert','wine':'wine','sake':'sake','champagne':'champagne','tasting menu / policy':'tasting_menu','tasting menu':'tasting_menu','beverage pairing':'beverage_pairing','other beverage — review':'other','insider / special':'other','other':'other'}
-DRINKS={'cocktail','mocktail','wine','sake','champagne','beverage_pairing'}
+CATS={'meat & seafood':'meat_seafood','meat':'meat_seafood','meat_seafood':'meat_seafood','vegetarian':'vegetarian','cocktail':'cocktail','mocktail':'mocktail','nonalcoholic beer':'na_beer','dessert':'dessert','wine':'wine','sake':'sake','champagne':'champagne','tasting menu / policy':'tasting_menu','tasting menu':'tasting_menu','beverage pairing':'beverage_pairing','other beverage — review':'other','insider / special':'other','other':'other'}
+DRINKS={'cocktail','mocktail','na_beer','wine','sake','champagne','beverage_pairing'}
 VEG={'Vegetarian as served','Vegan as served','Vegetarian by request','Vegan by request'}
 def norm(v):
  return re.sub('[^a-z0-9]','',unicodedata.normalize('NFKD',str(v or '')).lower())

@@ -12,7 +12,7 @@ export function checkCost(items,counts,size,rates,policy={},now=Date.now()){
   if('verifiedAt' in i&&!validPrice(i,now))return null
   if(!['Per glass','Per item','Per listed item','Per shared order','Per person','Per bottle','Per pizza','Per ounce'].includes(i.basis))return null
   if(i.basis==='Per pizza'&&!i.variant||i.basis==='Per person'&&n!==1)return null
-  const group=['cocktail','mocktail','wine','champagne','sake','beverage_pairing'].includes(i.category)?'drinks':i.category==='dessert'?'dessert':'food'
+  const group=['cocktail','mocktail','na_beer','wine','champagne','sake','beverage_pairing'].includes(i.category)?'drinks':i.category==='dessert'?'dessert':'food'
   money[group]+=cents(i.price)*n*(i.basis==='Per person'?size:1)
  }
  const subtotal=money.food+money.dessert+money.drinks
@@ -51,7 +51,7 @@ export function compareMeal(r,rates,now=Date.now(),vegetarians=0,rounds=1){
   const item=r.items.find(i=>i.id===id)
   if(!item)return null
   if(item.category==='dessert')continue
-  const beverage=['cocktail','mocktail','sake','wine','champagne','beverage_pairing'].includes(item.category)
+  const beverage=['cocktail','mocktail','na_beer','sake','wine','champagne','beverage_pairing'].includes(item.category)
   if(beverage)drinks+=n
   basket[id]=beverage?n*rounds:n
  }

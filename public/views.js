@@ -29,7 +29,7 @@ export function summary(r) {
   return 'Contact the restaurant directly about the current menu and seating.'
 }
 export function card(r,pref='',highlight,context){
-  const dish=highlight||r.items.find(i=>preferenceMatch(i,pref))||(!pref||pref==='Everything'?r.items.find(i=>!['cocktail','mocktail'].includes(i.category))||r.items[0]:null)
+  const dish=highlight||r.items.find(i=>preferenceMatch(i,pref))||(!pref||pref==='Everything'?r.items.find(i=>!['cocktail','mocktail','na_beer'].includes(i.category))||r.items[0]:null)
   return `<article class="card">${save(r)}<a class="card-body" href="${path(r)}${highlight?'#dish-'+highlight.id:''}"><small>${tagline(r)}</small><h3>${escape(r.name)}</h3><p>${escape(summary(r))}</p>
   ${dish?`<div class="pick"><i>On the menu</i> · ${escape(dish.name)}${dish.variant&&!dish.name.includes(dish.variant)?' · '+escape(dish.variant):''}</div>`:''}
   ${['Vegetarian','Mixed dining'].includes(pref)&&verdict(r)?`<div class="diet">Vegetarian · ${escape(verdict(r))}</div>`:''}

@@ -13,7 +13,7 @@ if($('#table')){
  const allowed=i=>vegCount!==size||compatible(i)
  function quantity(i){
    const n=draft[i.id]||0
-   return `<div class="quantity"><span>${escape(label(i))}${i.byRequest&&vegCount>0?' <small>· request '+(i.vegan==='modified'?'vegan':'vegetarian')+'</small>':''}${restaurant.priced&&i.price!=null?' <small>'+dollars(i.price)+'</small>':''}</span><div>
+   return `<div class="quantity"><span>${escape(label(i))}${i.byRequest&&vegCount>0?' <small>· request '+(i.vegan==='modified'?'vegan':'vegetarian')+'</small>':''}${restaurant.priced&&i.price!=null?' <small>'+dollars(i.price)+(i.basis==='Per person'?' per guest · '+money(Math.round(i.price*100)*size)+' for the table':'')+'</small>':''}</span><div>
    <button data-item="${i.id}" data-qty="-1" aria-label="Remove one ${escape(label(i))}" ${n?'':'disabled'}>−</button>
    <span>${n}</span><button data-item="${i.id}" data-qty="1" aria-label="Add one ${escape(label(i))}" ${n>=(i.basis==='Per person'?1:99)?'disabled':''}>+</button></div></div>`
  }
@@ -130,7 +130,7 @@ if($('#table')){
    if(!order||!lines.length)return
    const parts=[restaurant.name+' · '+size+' guests',vegCount+' vegetarian · '+(size-vegCount)+' meat & seafood']
    for(const [title,group] of [['Food',lines.filter(i=>!drink(i)&&i.category!=='dessert')],['Dessert',lines.filter(i=>i.category==='dessert')],['Drinks',lines.filter(drink)]]){
-     if(group.length)parts.push(title,...group.map(i=>draft[i.id]+' × '+label(i)+(i.byRequest&&vegCount>0?(i.vegan==='modified'?' (request vegan)':' (request vegetarian)'):'')))
+     if(group.length)parts.push(title,...group.map(i=>(i.basis==='Per person'?size+' guests × ':draft[i.id]+' × ')+label(i)+(i.byRequest&&vegCount>0?(i.vegan==='modified'?' (request vegan)':' (request vegetarian)'):'')))
    }
    const cost=pricingCurrent(restaurant)&&lines.some(i=>!drink(i))&&checkCost(restaurant.items,draft,size,rates,order)
    if(cost)parts.push('Before tax, tip and fees · '+money(cost.subtotal),'Estimated total · '+money(cost.total)+' · '+money(cost.perGuest)+' per guest')

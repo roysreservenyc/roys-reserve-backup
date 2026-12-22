@@ -34,7 +34,26 @@ test('dinner preparations, substantial mixed meals and published booking rules',
  }
  assert.equal(venue(16).items.filter(i=>i.name==='Moqueca').length,2)
  assert(!venue(16).priced)
- assert.deepEqual(venue(3).orders.map(o=>o.deposit.amount),[100,200,300])
+ for(const n of [2,3]){
+  const r=venue(n)
+  const beers=r.items.filter(i=>i.category==='na_beer')
+  assert.equal(beers.length,3)
+  assert(!matchResult('mocktail',r))
+  assert(r.items.filter(i=>i.category==='other').every(i=>!compatible(i)))
+  for(const o of r.orders){
+   const cost=checkCost(r.items,o.lines,o.size,rates,o,asOf)
+   assert.equal(cost.credit,5000*o.size)
+   assert.equal(cost.due,cost.total-cost.credit)
+   const added=checkCost(r.items,{...o.lines,[beers[0].id]:1},o.size,rates,o,asOf)
+   assert.equal(added.drinks-cost.drinks,n===2?1000:900)
+   if(n===2)assert.equal(cost.subtotal,{2:19300,4:44200,6:72900}[o.size])
+  }
+ }
+ const dough=venue(2).items.find(i=>i.name==='Charred Pizza Dough with Clams')
+ assert.equal(dough.basis,'Per person')
+ assert.equal(dough.price,23)
+ assert.equal(checkCost([dough],{[dough.id]:2},4,rates,{},asOf),null)
+ assert.equal(venue(1).items.filter(i=>i.category==='vegetarian'&&compatible(i)).length,7)
 })
 test('full edition, literal and punctuation-normalized search, diets and scenario integrity',()=>{
  assert.equal(all.length,100)
@@ -72,13 +91,13 @@ test('full edition, literal and punctuation-normalized search, diets and scenari
    if(n<size)assert(lines.some(([i])=>i.category==='meat_seafood'))
    if(size>r.maxParty)assert.fail('party limit')
    for(const round of [0,1,2]){
-    if(round&&!lines.some(([i])=>['cocktail','mocktail'].includes(i.category)))continue
-    const counts=Object.fromEntries(lines.map(([i,q])=>[i.id,q*(['cocktail','mocktail'].includes(i.category)?round:1)]))
+    if(round&&!lines.some(([i])=>['cocktail','mocktail','na_beer'].includes(i.category)))continue
+    const counts=Object.fromEntries(lines.map(([i,q])=>[i.id,q*(['cocktail','mocktail','na_beer'].includes(i.category)?round:1)]))
     const result=checkCost(r.items,counts,size,rates,o,asOf)
     row.rounds++
     if(!pricingCurrent(r,asOf)){assert.equal(result,null);continue}
     // Independent reference in hundredths, using integer rational half-up rounding.
-    const base=lines.reduce((s,[i])=>s+Math.round(i.price*100)*counts[i.id],0)
+    const base=lines.reduce((s,[i])=>s+Math.round(i.price*100)*counts[i.id]*(i.basis==='Per person'?size:1),0)
     const service=Math.floor((base*Math.round(o.service*100)+50)/100)
     const fees=Math.round((o.fixed+o.booking*size)*100)
     const tax=Math.floor(((base+(o.serviceTaxable?service:0)+(o.feeTaxable?fees:0))*8875+50000)/100000)
@@ -183,8 +202,8 @@ test('budget comparisons respect diet, time, and the actual number of drinks',()
   let drinks=0,food=0,items=0
   for(const [id,n]of Object.entries(o.lines)){
     const item=r.items.find(x=>x.id===id)
-    const price=Math.round(item.price*100)*n
-    if(['cocktail','mocktail'].includes(item.category)){items+=n;drinks+=price*rounds}
+    const price=Math.round(item.price*100)*n*(item.basis==='Per person'?2:1)
+    if(['cocktail','mocktail','na_beer'].includes(item.category)){items+=n;drinks+=price*rounds}
     else if(item.category!=='dessert')food+=price
   }
   if(rounds&&items!==2)assert.equal(actual,null)

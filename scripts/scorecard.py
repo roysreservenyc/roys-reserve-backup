@@ -36,12 +36,12 @@ def category(r,c):
  return sum(i['category']==c for i in r['items'])
 def baseline(d):
  rs=d['restaurants']
- return {'Restaurants':len(rs),'Selections including sizes':sum(len(r['items'])for r in rs),'With selections':sum(bool(r['items'])for r in rs),'Without selections':sum(not r['items']for r in rs),**{c:sum(category(r,c)>0 for r in rs)for c in ('meat_seafood','vegetarian','cocktail','mocktail','dessert')},'Price sets enabled':sum(bool(r.get('priced'))for r in rs),'Table estimates enabled':sum(bool(r.get('priced') and r['orders'])for r in rs),'Reviewed policies':sum(bool(r.get('bookingVerified'))for r in rs),'With orders':sum(bool(r['orders'])for r in rs),'All nine standard':sum(bool(r.get('ordered'))for r in rs),'Total orders':sum(len(r['orders'])for r in rs),'Standard orders':sum(o['veg'] in (0,o['size']//2,o['size'])for r in rs for o in r['orders']),'Custom orders':sum(o['veg']not in (0,o['size']//2,o['size'])for r in rs for o in r['orders'])}
+ return {'Restaurants':len(rs),'Selections including sizes':sum(len(r['items'])for r in rs),'With selections':sum(bool(r['items'])for r in rs),'Without selections':sum(not r['items']for r in rs),**{c:sum(category(r,c)>0 for r in rs)for c in ('meat_seafood','vegetarian','cocktail','mocktail','na_beer','dessert')},'Price sets enabled':sum(bool(r.get('priced'))for r in rs),'Table estimates enabled':sum(bool(r.get('priced') and r['orders'])for r in rs),'Reviewed policies':sum(bool(r.get('bookingVerified'))for r in rs),'With orders':sum(bool(r['orders'])for r in rs),'All nine standard':sum(bool(r.get('ordered'))for r in rs),'Total orders':sum(len(r['orders'])for r in rs),'Standard orders':sum(o['veg'] in (0,o['size']//2,o['size'])for r in rs for o in r['orders']),'Custom orders':sum(o['veg']not in (0,o['size']//2,o['size'])for r in rs for o in r['orders'])}
 after=baseline(public);before=baseline(old) if old else {}
 counts=[{'Metric':f,'V3':before.get(f),'V4':x,'Difference':x-before[f] if before else None}for f,x in after.items()]
 cats={'meat_seafood':7,'vegetarian':7,'cocktail':3,'mocktail':3,'dessert':2}
 meals=[];ledger=[];diets=[];policies=[];prices=[];fresh=[];exception=[];approvals=[];testrows=[];inventory=[]
-expectedRounds=sum(3 if any(i['category']in ('cocktail','mocktail') and i['id'] in o['lines'] for i in r['items']) else 1 for r in data for o in r['orders'])
+expectedRounds=sum(3 if any(i['category']in ('cocktail','mocktail','na_beer') and i['id'] in o['lines'] for i in r['items']) else 1 for r in data for o in r['orders'])
 qaPass=all(f'{n} px passed {expectedRounds} meal/round combinations' in log('browser') for n in (320,375,390,430,768,1440))
 profilePass=log('profiles').count('100 profiles passed')==2
 engines=sum(len(re.findall('^'+e+r' \d+ pass ',log('engines'),re.M))for e in ('chromium','webkit','firefox'))
@@ -88,9 +88,9 @@ for r in data:
  if any(i['id'] not in raw or not raw[i['id']].get('independentEvidence') for i in food if not i.get('listing')):issues.append('Cross-check independent evidence for selections')
  dup=[i['record']for i in validation.get('diagnostics',[]) if 'duplicate' in i['reason'].lower()and i['record']in ids]
  if dup:issues.append('Check menu variant duplicate')
- cc={c:category(r,c)for c in cats}
- if food and sum(cc[c]for c in ['cocktail','mocktail']) and not any(i['category']in('meat_seafood','vegetarian','other','dessert','tasting_menu')for i in food):issues.append('Drinks only')
- if food and not any(i['category']in('cocktail','mocktail','wine','sake','champagne','beverage_pairing') for i in food):issues.append('No beverages')
+ cc={c:category(r,c)for c in [*cats,'na_beer']}
+ if food and sum(cc[c]for c in ['cocktail','mocktail','na_beer']) and not any(i['category']in('meat_seafood','vegetarian','other','dessert','tasting_menu')for i in food):issues.append('Drinks only')
+ if food and not any(i['category']in('cocktail','mocktail','na_beer','wine','sake','champagne','beverage_pairing') for i in food):issues.append('No beverages')
  catstatus={}
  for c,goal in cats.items():
   ct=cc[c];hold=sum(i['category']==c for i in held)

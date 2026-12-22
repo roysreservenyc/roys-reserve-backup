@@ -8,19 +8,19 @@
     {
       "area": "West Village",
       "book": "https://resy.com/cities/new-york-ny/venues/4-charles-prime-rib",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-22",
       "cuisine": "Steakhouse",
       "description": "A West Village supper club built around prime rib. The 4 Charles Cut is limited, and the restaurant takes groups of up to six.",
-      "diet": "The Little Gem Salad, truffle mac and cheese and two vegetable sides work well for sharing. The selection stops short of a full dinner.",
+      "diet": "The plain Little Gem and truffle mac can anchor a spread of sides. No main on the dinner menu carries the restaurant’s vegetarian mark.",
       "dietType": "Limited",
       "family": "American",
       "format": "À la carte",
-      "how": "Book for up to six on Resy. If your date fills, join the Notify list for the times you can actually make. The restaurant lists a $5 online booking fee per diner.",
+      "how": "Reserve for up to six. The $5 online fee per guest stays separate from the bill. Arriving short costs $50 per missing guest. If your date fills, use Resy Notify.",
       "items": [
         {
           "basis": "Per item",
           "category": "meat_seafood",
-          "description": "Start with the double cheeseburger. With prime rib to follow, there’s little reason to order the French dip as well.",
+          "description": "Two Wagyu patties. If you’re also sharing prime rib, split the burger into quarters.",
           "essential": true,
           "id": "RR-001-I-39DA02A5F",
           "main": false,
@@ -29,7 +29,7 @@
           "rank": 1,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -43,7 +43,7 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "as_served",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per glass",
@@ -56,7 +56,7 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per glass",
@@ -69,7 +69,7 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -96,7 +96,7 @@
           "rank": 2,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -110,7 +110,7 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "as_served",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per glass",
@@ -123,11 +123,10 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
-          "byRequest": true,
           "category": "dessert",
           "description": "Dark chocolate and Chantilly cream on an Oreo crust.",
           "id": "RR-001-I-08F64E523",
@@ -137,7 +136,7 @@
           "price": 21.99,
           "rank": 2,
           "vegan": "unknown",
-          "vegetarian": "modified",
+          "vegetarian": "unknown",
           "verifiedAt": "2026-12-15"
         },
         {
@@ -151,7 +150,7 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -164,7 +163,7 @@
           "rank": 3,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -178,7 +177,35 @@
           "rank": 3,
           "vegan": "unknown",
           "vegetarian": "as_served",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "El Dorado rum, grapefruit and lime.",
+          "id": "RR-001-I-C47FCC67C",
+          "listing": true,
+          "main": false,
+          "name": "4 Charles Punch",
+          "price": 21.95,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per bottle",
+          "category": "mocktail",
+          "description": "Bottled by St. Agrestis.",
+          "id": "RR-001-I-D2805AAC4",
+          "listing": true,
+          "main": false,
+          "name": "Phony Negroni",
+          "price": 19.95,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -192,7 +219,7 @@
           "rank": 4,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -206,13 +233,111 @@
           "rank": 4,
           "vegan": "unknown",
           "vegetarian": "as_served",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Haku vodka with Sawada espresso, chocolate and kokuto.",
+          "id": "RR-001-I-771BDD044",
+          "listing": true,
+          "main": false,
+          "name": "\"Espresso\" Martini",
+          "price": 24.95,
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Red onion jam and sourdough toast.",
+          "id": "RR-001-I-C5D05F4FE",
+          "listing": true,
+          "main": false,
+          "name": "Roasted Bone Marrow",
+          "price": 27.99,
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "vegetarian",
+          "description": "Chili, lime, cilantro and Parmesan.",
+          "id": "RR-001-I-0F69D7848",
+          "listing": true,
+          "main": false,
+          "name": "Elote Style Corn",
+          "price": 16.99,
+          "rank": 5,
+          "vegan": "unknown",
+          "vegetarian": "as_served",
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "vegetarian",
+          "description": "Blue cheese and sweet onions.",
+          "id": "RR-001-I-C485B22FB",
+          "listing": true,
+          "main": false,
+          "name": "Creamed Spinach",
+          "price": 16.99,
+          "rank": 6,
+          "vegan": "unknown",
+          "vegetarian": "as_served",
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Garlic bread, chilies and parsley.",
+          "id": "RR-001-I-79E84E817",
+          "listing": true,
+          "main": false,
+          "name": "Sizzling Shrimp Scampi",
+          "price": 29.99,
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "vegetarian",
+          "description": "Honey Dijon, Parmesan and chives.",
+          "id": "RR-001-I-832BAF735",
+          "listing": true,
+          "main": false,
+          "name": "Brussels Sprouts",
+          "price": 16.99,
+          "rank": 7,
+          "vegan": "unknown",
+          "vegetarian": "as_served",
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Aromatic brown butter and lemon.",
+          "id": "RR-001-I-494F69DD1",
+          "listing": true,
+          "main": false,
+          "name": "Honey Peppered Ora King Salmon",
+          "price": 49.99,
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-22"
         }
       ],
       "key": "RR-001",
       "maxParty": 6,
       "menu": "https://www.nycprimerib.com/menus",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-22",
       "mixed": false,
       "name": "4 Charles Prime Rib",
       "number": 1,
@@ -238,7 +363,7 @@
             "RR-001-I-9D8AE498B": 1,
             "RR-001-I-D373EEAC3": 1
           },
-          "note": "Split the crab cake and sandwiches. Leave room for the sides and one slice of pie between two.",
+          "note": "Split the crab cake and sandwiches, then share a slice of pie.",
           "prepayment": {
             "amount": 0,
             "nonrefundable": false,
@@ -274,7 +399,7 @@
             "RR-001-I-A62A14FC0": 1,
             "RR-001-I-D373EEAC3": 1
           },
-          "note": "Split the crab cake and sandwiches. Leave room for the sides and one slice of pie between two.",
+          "note": "Cut the sandwiches into quarters so everyone gets a taste. Pass the sides around the table.",
           "prepayment": {
             "amount": 0,
             "nonrefundable": false,
@@ -311,7 +436,7 @@
             "RR-001-I-A62A14FC0": 2,
             "RR-001-I-D373EEAC3": 1
           },
-          "note": "Split the crab cake and sandwiches. Leave room for the sides and one slice of pie between two.",
+          "note": "Have the kitchen cut the sandwiches for sharing. Serve the sides alongside the beef and split the pies.",
           "prepayment": {
             "amount": 0,
             "nonrefundable": false,
@@ -343,12 +468,12 @@
     {
       "area": "Nolita",
       "book": "https://resy.com/cities/new-york-ny/venues/torrisi",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-22",
       "cuisine": "Italian",
       "description": "Italian cooking in the Puck Building. The dinner menu runs from cucumbers and pizza dough with clams to duck alla Mulberry.",
       "family": "Italian",
       "format": "À la carte",
-      "how": "Choose the dining room for parties of up to six. The bar counter takes walk-ins.",
+      "how": "The deposit goes toward the bill. Allow $50 per guest at dinner or $25 at lunch, plus tax. For a refund, cancel dinner by noon that day or lunch at least 12 hours ahead.",
       "items": [
         {
           "basis": "Per item",
@@ -358,15 +483,30 @@
           "id": "RR-002-I-6B76E4AF9",
           "main": false,
           "name": "Duck Alla Mulberry",
-          "price": 59,
+          "price": 61,
           "rank": 1,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Pasta & sides",
+          "id": "RR-002-I-21AFF83CB",
+          "listing": true,
+          "main": false,
+          "name": "Tortellini Pomodoro",
+          "price": 34,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
           "category": "dessert",
+          "description": "A sundae-style affogato in an oversized martini glass.",
           "id": "RR-002-I-3D5F32B4D",
           "listing": true,
           "main": false,
@@ -375,7 +515,7 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per glass",
@@ -389,7 +529,21 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "na_beer",
+          "description": "Athletic Brewing, USA.",
+          "id": "RR-002-I-36481A672",
+          "listing": true,
+          "main": false,
+          "name": "IPA N/A",
+          "price": 10,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -399,11 +553,11 @@
           "listing": true,
           "main": false,
           "name": "Cavatelli with Jamaican Beef Ragu",
-          "price": 32,
+          "price": 33,
           "rank": 2,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -416,7 +570,7 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per glass",
@@ -430,7 +584,35 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "na_beer",
+          "description": "Bero, USA.",
+          "id": "RR-002-I-0552947C7",
+          "listing": true,
+          "main": false,
+          "name": "Kingston Golden Pils N/A",
+          "price": 10,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Pasta & sides",
+          "id": "RR-002-I-88135E8EE",
+          "listing": true,
+          "main": false,
+          "name": "Orecchiette with Italian Broccoli",
+          "price": 28,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -439,11 +621,25 @@
           "listing": true,
           "main": false,
           "name": "Chicken Alla Griglia",
-          "price": 49,
+          "price": 52,
           "rank": 3,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Pasta & sides",
+          "id": "RR-002-I-F67D75AB7",
+          "listing": true,
+          "main": false,
+          "name": "Cucumbers New Yorkese",
+          "price": 22,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per glass",
@@ -457,7 +653,34 @@
           "rank": 3,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "na_beer",
+          "description": "Denver, Colorado.",
+          "id": "RR-002-I-C98C5317D",
+          "listing": true,
+          "main": false,
+          "name": "Crazy Mountain Original Lager N/A",
+          "price": 10,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "id": "RR-002-I-9B8EA5F43",
+          "listing": true,
+          "main": false,
+          "name": "Almond Cheesecake",
+          "price": 22,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -471,20 +694,62 @@
           "rank": 4,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Irish whiskey, bourbon, Campari and vermouth.",
+          "id": "RR-002-I-73350D829",
+          "listing": true,
+          "main": false,
+          "name": "Dagger John",
+          "price": 25,
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
+          "category": "other",
+          "course": "Pasta & sides",
+          "id": "RR-002-I-24C32E46E",
+          "listing": true,
+          "main": false,
+          "name": "Our Giardiniera",
+          "price": 22,
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "id": "RR-002-I-AD51C5D29",
+          "listing": true,
+          "main": false,
+          "name": "Frozen Yogurt",
+          "price": 20,
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per person",
           "category": "meat_seafood",
+          "description": "The clam-topped dough is priced for each guest at the table.",
           "id": "RR-002-I-2CA5628FC",
           "listing": true,
           "main": false,
           "name": "Charred Pizza Dough with Clams",
-          "price": 22,
+          "price": 23,
           "rank": 5,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -493,11 +758,11 @@
           "listing": true,
           "main": false,
           "name": "Sicilian Tuna",
-          "price": 31,
+          "price": 33,
           "rank": 6,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -506,17 +771,17 @@
           "listing": true,
           "main": false,
           "name": "Dover Sole Francese",
-          "price": 72,
+          "price": 75,
           "rank": 7,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
         }
       ],
       "key": "RR-002",
       "maxParty": 6,
       "menu": "https://torrisinyc.com/#menu",
-      "menuChecked": "2026-12-16",
+      "menuChecked": "2026-12-22",
       "menuLabel": "All menus",
       "mixed": false,
       "name": "Torrisi",
@@ -527,9 +792,9 @@
           "additionalTip": "Customary",
           "booking": 0,
           "deposit": {
-            "amount": 0,
+            "amount": 100,
             "nonrefundable": false,
-            "treatment": "None"
+            "treatment": "Credited"
           },
           "feeTaxable": true,
           "fixed": 0,
@@ -558,9 +823,9 @@
           "additionalTip": "Customary",
           "booking": 0,
           "deposit": {
-            "amount": 0,
+            "amount": 200,
             "nonrefundable": false,
-            "treatment": "None"
+            "treatment": "Credited"
           },
           "feeTaxable": true,
           "fixed": 0,
@@ -577,7 +842,7 @@
             "RR-002-I-F0B3B04E4": 2,
             "RR-002-I-F8C3BFBAA": 1
           },
-          "note": "Share both starters. Split the cavatelli between pairs, then carve up the duck and chicken.",
+          "note": "Share both starters. Split the cavatelli between pairs, then carve up the duck and chicken. The clam dough costs $23 for each guest.",
           "prepayment": {
             "amount": 0,
             "nonrefundable": false,
@@ -593,9 +858,9 @@
           "additionalTip": "Customary",
           "booking": 0,
           "deposit": {
-            "amount": 0,
+            "amount": 300,
             "nonrefundable": false,
-            "treatment": "None"
+            "treatment": "Credited"
           },
           "feeTaxable": true,
           "fixed": 0,
@@ -614,7 +879,7 @@
             "RR-002-I-F0B3B04E4": 2,
             "RR-002-I-F8C3BFBAA": 2
           },
-          "note": "Pass three starters and two bowls of pasta. Divide the four mains across the table.",
+          "note": "Pass three starters and two bowls of pasta. Divide the four mains across the table. The clam dough costs $23 for each guest.",
           "prepayment": {
             "amount": 0,
             "nonrefundable": false,
@@ -639,17 +904,18 @@
         "type": "rolling",
         "weekday": null
       },
-      "slug": "torrisi"
+      "slug": "torrisi",
+      "tip": "The bar counter takes walk-ins. Dinner is for adults only."
     },
     {
       "area": "Greenwich Village",
       "book": "https://resy.com/cities/new-york-ny/venues/carbone",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-22",
       "cuisine": "Italian",
       "description": "The original Greenwich Village dining room. Check the New York menu before booking.",
       "family": "Italian",
       "format": "À la carte",
-      "how": "The deposit is $25 per guest at lunch or $50 at dinner, plus tax. It goes toward the meal.",
+      "how": "The deposit goes toward the bill. Allow $50 per guest at dinner or $25 at lunch, plus tax. For a refund, cancel dinner by noon that day or lunch at least 12 hours ahead.",
       "items": [
         {
           "basis": "Per item",
@@ -662,7 +928,20 @@
           "rank": 1,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Pasta & sides",
+          "id": "RR-003-I-C5BE9C9EE",
+          "main": false,
+          "name": "Spicy Rigatoni Vodka",
+          "price": 34,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per glass",
@@ -676,7 +955,7 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -689,7 +968,20 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "na_beer",
+          "id": "RR-003-I-39AB1E467",
+          "listing": true,
+          "main": false,
+          "name": "Athletic Brewing IPA",
+          "price": 9,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -702,7 +994,21 @@
           "rank": 2,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Pasta & sides",
+          "id": "RR-003-I-62F997BD7",
+          "listing": true,
+          "main": false,
+          "name": "Fettuccine con Funghi",
+          "price": 35,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per glass",
@@ -716,7 +1022,7 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -729,7 +1035,20 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "na_beer",
+          "id": "RR-003-I-96462128D",
+          "listing": true,
+          "main": false,
+          "name": "Bero Kingston Pilsner",
+          "price": 9,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -742,7 +1061,21 @@
           "rank": 3,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Pasta & sides",
+          "id": "RR-003-I-A41C9F946",
+          "listing": true,
+          "main": false,
+          "name": "Eggplant & Zucchini Scapece",
+          "price": 35,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per glass",
@@ -756,7 +1089,46 @@
           "rank": 3,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "na_beer",
+          "id": "RR-003-I-54622ABEE",
+          "listing": true,
+          "main": false,
+          "name": "Crazy Mountain",
+          "price": 9,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "id": "RR-003-I-35D3EBAAF",
+          "main": false,
+          "name": "Chocolate Hazelnut Cake",
+          "price": 25,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Pasta & sides",
+          "id": "RR-003-I-AC1002BA3",
+          "listing": true,
+          "main": false,
+          "name": "Beets Siciliana",
+          "price": 21,
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -770,7 +1142,47 @@
           "rank": 4,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Tequila, grapefruit and Calabrian chili.",
+          "id": "RR-003-I-87EF46CE9",
+          "listing": true,
+          "main": false,
+          "name": "Paloma",
+          "price": 24,
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "id": "RR-003-I-F389CEE4B",
+          "listing": true,
+          "main": false,
+          "name": "Carrot Cake",
+          "price": 25,
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "id": "RR-003-I-B37E17F69",
+          "listing": true,
+          "main": false,
+          "name": "Ribeye Diana",
+          "price": 115,
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per item",
@@ -783,12 +1195,38 @@
           "rank": 5,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-16"
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "id": "RR-003-I-030DDD428",
+          "listing": true,
+          "main": false,
+          "name": "Whole Branzino",
+          "price": 104,
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "id": "RR-003-I-9A03B1EFA",
+          "listing": true,
+          "main": false,
+          "name": "Pork Chop & Vinegar Peppers",
+          "price": 58,
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-22"
         }
       ],
       "key": "RR-003",
       "menu": "https://carbonenewyork.com/#menu",
-      "menuChecked": "2026-12-16",
+      "menuChecked": "2026-12-22",
       "menuLabel": "All menus",
       "mixed": false,
       "name": "Carbone",
@@ -908,7 +1346,8 @@
         "type": "rolling",
         "weekday": null
       },
-      "slug": "carbone"
+      "slug": "carbone",
+      "tip": "Choose the Greenwich Village location when booking the original dining room."
     },
     {
       "area": "West Village",

@@ -146,7 +146,7 @@ def run(file,save_public=True):
   if cat=='other' and row['Course / style'] not in ('Pizza','Pasta & sides'):reason.append('No public food category')
   if not raw['reviewedAt'] or not https(raw['priceSource']):reason.append('Missing dated official evidence')
   if raw['availability']!='Listed by restaurant':reason.append('Listing not verified')
-  if cat=='mocktail' and 'nonalcoholic' not in str(raw['dietaryAssessment']).lower():reason.append('No alcohol-free listing')
+  if cat in ('mocktail','na_beer') and 'nonalcoholic' not in str(raw['dietaryAssessment']).lower():reason.append('No alcohol-free listing')
   if row.get('Public description') and re.search('confirm preparation|research pending|candidate —|price needs|verify current|original source only|ask about the pasta|confirm animal',row['Public description'],re.I):reason.append('Internal wording')
   raw['blockedBy']=reason;normalized.append(raw)
   if reason:
@@ -192,7 +192,10 @@ def run(file,save_public=True):
   if not all(l['Item ID']in approved for l in ls):issue('Curated Orders',oid,'An item was withheld');continue
   names={l['Item ID']:l['Quantity / round'] for l in ls};cats=Counter()
   for l in ls:
-   c=approved[l['Item ID']]['category'];cats[c]+=l['Quantity / round']
+   c=approved[l['Item ID']]['category']
+   # The calculator uses one cost bucket for nonalcoholic drinks.
+   if c=='na_beer':c='mocktail'
+   cats[c]+=l['Quantity / round']
    cost={'dessert':'Dessert','mocktail':'Mocktail','cocktail':'Cocktail'}.get(c,'Food')
    if l['Cost category']!=cost:issue('Order Line Items',oid,'Cost category mismatch',True)
   if (v and not cats['vegetarian']) or (v==guests and (cats['meat_seafood'] or cats['other'])) or (v<guests and not cats['meat_seafood']):issue('Curated Orders',oid,'Unsafe diet composition',True);continue

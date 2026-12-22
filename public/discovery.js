@@ -37,8 +37,8 @@ export function dietFilters(r){
  if(!veg(r))return []
  return ['Any confirmed options',r.dietType,r.items.some(i=>compatible(i)&&i.main)?'Substantial main':'',r.mixed?'Mixed dining':''].filter(Boolean)
 }
-export const beverages=['cocktail','mocktail','wine','sake','champagne','beverage_pairing']
-export const categoryNames={meat_seafood:'Meat & seafood',vegetarian:'Vegetarian',other:'Pasta & sides',cocktail:'Cocktails',mocktail:'Mocktails',dessert:'Desserts',wine:'Wine',sake:'Sake',champagne:'Champagne',beverage_pairing:'Pairings',tasting_menu:'Menu options'}
+export const beverages=['cocktail','mocktail','na_beer','wine','sake','champagne','beverage_pairing']
+export const categoryNames={meat_seafood:'Meat & seafood',vegetarian:'Vegetarian',other:'Pasta & sides',cocktail:'Cocktails',mocktail:'Mocktails',na_beer:'Nonalcoholic beer',dessert:'Desserts',wine:'Wine',sake:'Sake',champagne:'Champagne',beverage_pairing:'Pairings',tasting_menu:'Menu options'}
 export function preferenceMatch(item,pref){
  if(pref==='Vegetarian')return compatible(item)&&['vegetarian','tasting_menu'].includes(item.category)
  if(pref==='Drinks')return beverages.includes(item.category)

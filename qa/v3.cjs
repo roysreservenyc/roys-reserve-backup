@@ -77,19 +77,19 @@ const {restaurants}=require('../data/edition.json')
       ok(window.shared?.text.includes(r.name)&&window.shared.text.includes(o.veg+' vegetarian')&&window.shared.url.includes('/'+r.slug+'#table/v1/'+r.key+'/'),'share detail')
       for(const id of Object.keys(o.lines))ok(window.shared.text.includes(r.items.find(i=>i.id===id).name),'missing shared item')
       ok(!!r.priced===window.shared.text.includes('Estimated total'),'share price')
-      for(const rounds of (Object.keys(o.lines).some(id=>['cocktail','mocktail'].includes(r.items.find(i=>i.id===id).category))?[0,1,2]:[0])){
+      for(const rounds of (Object.keys(o.lines).some(id=>['cocktail','mocktail','na_beer'].includes(r.items.find(i=>i.id===id).category))?[0,1,2]:[0])){
        $('[data-rounds="'+rounds+'"]').click()
        let subtotal=0
        const actual=[...document.querySelectorAll('#meal-list [data-qty="-1"],#dessert-list [data-qty="-1"],#drink-list [data-qty="-1"]')].map(b=>b.dataset.item)
        const expected=[]
        for(const [id,q] of Object.entries(o.lines)){
         const i=r.items.find(i=>i.id===id)
-        const count=['cocktail','mocktail'].includes(i.category)?q*rounds:q
+        const count=['cocktail','mocktail','na_beer'].includes(i.category)?q*rounds:q
         if(!count)continue
         expected.push(id)
         ok(qty(id)===count,'wrong quantity '+id)
         if(o.veg===o.size)ok(['as_served','modified'].includes(i.vegetarian),'diet')
-        if(r.priced)subtotal+=Math.round(i.price*100)*count
+        if(r.priced)subtotal+=Math.round(i.price*100)*count*(i.basis==='Per person'?o.size:1)
        }
        ok(actual.sort().join()===expected.sort().join(),'wrong items')
        const bill=$('#bill').innerText
@@ -107,7 +107,7 @@ const {restaurants}=require('../data/edition.json')
       $('#restore').click()
       ok(qty(id)===o.lines[id]&&old===$('#bill').innerText,'reset')
       $('[data-rounds="0"]').click()
-      for(const cat of ['cocktail','mocktail']){
+      for(const cat of ['cocktail','mocktail','na_beer']){
        const drink=r.items.find(i=>i.category===cat)
        if(!drink)continue
        if(o.veg===o.size&&!['as_served','modified'].includes(drink.vegetarian)){
