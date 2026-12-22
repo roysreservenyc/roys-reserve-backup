@@ -63,6 +63,14 @@ for r in data:
  if n in (29,30,92):reason='Whole-menu experience, evaluate menu options'
  if special and fmt!='Cocktail bar' and not category(r,'tasting_menu'):reason+=' • verify courses'
  if r.get('maxParty',6)<6:reason+=' • party limit '+str(r['maxParty'])
+ # A fixed group dinner can coexist with a smaller à la carte service.
+ fixed_size=cov.get('Mandatory set menu party size')
+ if fixed_size is not None:
+  source=cov.get('Exception URL')
+  supported=any(i['category']=='tasting_menu' and raw.get(i['id'],{}).get('priceSource')==source for i in food)
+  if fixed_size not in (2,4,6) or not source or source!=g.get('Booking policy') or not supported:
+   raise ValueError(f'{k} needs an approved group menu and matching official policy')
+  reason=f'Mandatory set menu for {fixed_size} only. Dietary accommodations require separate review.'
  issues=[]
  status='Directory only' if not food else 'Selected menu options' if not r['orders'] else 'Nine standard meals' if r.get('ordered') else 'Selected meals'
  if not food:issues.append('No public selections')
@@ -102,7 +110,7 @@ for r in data:
   exception.append({**head,'Treatment':reason,'Dessert':cov.get('Category exception'),'Menu source':cov.get('Exception URL')or g.get('Official menu')or r.get('site'),'Vegetarian policy':r.get('diet')if r.get('dietType')=='Not accommodated'else None,'Reservation source':g.get('Booking policy') or r.get('book')})
  dtype=r.get('dietType')or 'Not assessed'
  mains=[i for i in food if i.get('main')and i['vegetarian'] in ('as_served','modified')]
- def applicable(s,v):return not special and s<=r.get('maxParty',6)and (not v or dtype!='Not accommodated')
+ def applicable(s,v):return not special and s!=fixed_size and s<=r.get('maxParty',6)and (not v or dtype!='Not accommodated')
  req=[];missing=[];avail=[]
  for size in [2,4,6]:
   for v in range(size+1):

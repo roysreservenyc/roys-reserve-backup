@@ -3,7 +3,7 @@
     "tax": 0.08875,
     "tip": 0.2
   },
-  "refresh": "2026-12-21",
+  "refresh": "2026-12-22",
   "restaurants": [
     {
       "area": "West Village",
@@ -6280,43 +6280,62 @@
     {
       "area": "Williamsburg",
       "book": "https://resy.com/cities/new-york-ny/venues/the-four-horsemen",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-22",
       "cuisine": "New American / wine",
-      "description": "A Williamsburg wine bar with a kitchen that moves from snacks to larger plates. The food changes week to week. The bottle list has a separate section for skin-contact wines.",
+      "description": "A Williamsburg wine bar with a weekly changing menu. Up to five guests can order à la carte. For six, the kitchen chooses the dishes.",
       "family": "American",
       "format": "À la carte",
-      "how": "Most bar seats are for walk-ins, with the full menu. Arrive together. Resy lists a 15-minute grace period and a $25 per guest fee for dinner cancellations after noon that day.",
-      "items": [],
+      "how": "The Resy release is for parties of up to five. For six, use the group form under Booking policy at least 45 days ahead. Most bar seats are for walk-ins. Arrive together. Late cancellations cost $25 per guest after noon on dinner day or after 8 pm the night before lunch.",
+      "items": [
+        {
+          "basis": "Per person",
+          "category": "tasting_menu",
+          "description": "Required for a party of six. The kitchen chooses seasonal dishes to share, including dessert. Add 20% gratuity and tax. Drinks are separate.",
+          "id": "RR-024-I-43656CE48",
+          "listing": true,
+          "main": false,
+          "name": "Family-style prix fixe for six",
+          "price": 150,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
+        }
+      ],
       "key": "RR-024",
+      "maxParty": 6,
       "menu": "https://www.fourhorsemenbk.com/wine-list",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-22",
+      "menuLabel": "Wine list",
       "mixed": false,
       "name": "The Four Horsemen",
       "number": 24,
+      "ordered": false,
       "orders": [],
       "platform": "Resy",
-      "policy": "https://resy.com/cities/new-york-ny/venues/the-four-horsemen",
+      "policy": "https://www.fourhorsemenbk.com/reservations",
+      "priced": true,
       "schedule": {
         "batch": null,
-        "days": null,
-        "hour": null,
+        "days": 30,
+        "hour": 7,
         "monthOffset": null,
         "timezone": "America/New_York",
-        "type": "irregular",
+        "type": "rolling",
         "weekday": null
       },
       "site": "https://www.fourhorsemenbk.com/",
       "slug": "the-four-horsemen",
-      "tip": "For a skin-contact white, look for Dario Prinčič’s Jak from Friuli or Paolo Bea’s Santa Chiara from Umbria on the November list. Vintages and bottles change."
+      "tip": "For a smaller table, start with the house bread if it’s on. Look beyond the pasta for the kitchen’s own sausages. If you like skin-contact whites, ask about Dario Prinčič’s Jak from Friuli or Paolo Bea’s Santa Chiara from Umbria on the November list."
     },
     {
       "area": "Lower East Side",
       "book": "https://resy.com/cities/new-york-ny/venues/has-snack-bar",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-22",
       "cuisine": "Vietnamese",
-      "description": "A small Vietnamese dining room at 297 Broome Street with a changing chalkboard menu and natural wines. Look for Ha’s Snack Bar when booking, as Bistrot Ha is a separate restaurant.",
+      "description": "At 297 Broome Street, the chalkboard changes often. Start with the smaller Vietnamese plates and ask what’s open by the glass.",
       "format": "À la carte",
-      "how": "Resy’s guide puts the release at noon ET about three weeks ahead. Walk-ins are welcome. Tables get 90 minutes for two or three diners and two hours for larger parties.",
+      "how": "Resy’s guide suggests looking at noon ET roughly three weeks out. Walk-ins are welcome. Allow 90 minutes for two or three diners and two hours for four or more.",
       "items": [],
       "key": "RR-025",
       "mixed": false,
@@ -6335,7 +6354,7 @@
         "weekday": null
       },
       "slug": "has-snack-bar",
-      "tip": "If the snails in tamarind butter are on the board, save some baguette for the pan. For a vegetarian dinner, check which dressings the kitchen can make without fish sauce."
+      "tip": "If the snails are on the board, split them first. Save the baguette for the garlic and tamarind butter. For dessert, look for crème caramel with coffee granita. The grated carrot salad can look like a vegetarian choice, but the dressing matters here."
     },
     {
       "area": "West Village",
@@ -7059,23 +7078,37 @@
       "book": "https://www.exploretock.com/jungsik",
       "bookingVerified": "2026-12-21",
       "cuisine": "Korean tasting",
-      "description": "A Korean tasting menu in Tribeca. The booking link goes to the New York restaurant.",
+      "description": "A Korean tasting menu in Tribeca. Choose the dining room for the full sequence or the bar for individual dishes.",
       "format": "Tasting menu",
       "how": "The main dining room takes up to five, with a $200 deposit per guest for the signature menu. For à la carte, book up to four at the bar with a $50 deposit each. Holiday menus have separate terms.",
       "items": [
         {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Optional supplement to the tasting menu.",
+          "id": "RR-032-I-88DE4C47F",
+          "listing": true,
+          "main": false,
+          "name": "Sea Urchin Bibimbap",
+          "price": 85,
+          "rank": 1,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-22"
+        },
+        {
           "basis": "Per person",
           "category": "tasting_menu",
-          "description": "Octopus, mandoo and galbi feature on this whole-table menu.",
+          "description": "The menu shown opens with striped jack, octopus and mandoo, followed by Arctic char, yellowtail kimbap and galbi. Strawberry, Dolhareubang and Jungsik Garden close the meal. Courses can change.",
           "id": "RR-032-I-404479808",
           "listing": true,
           "main": false,
           "name": "Signature Menu",
           "price": 335,
           "rank": 1,
-          "vegan": "unknown",
-          "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per person",
@@ -7088,7 +7121,7 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per person",
@@ -7101,7 +7134,7 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-22"
         },
         {
           "basis": "Per person",
@@ -7114,11 +7147,25 @@
           "rank": 3,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "basis": "Per person",
+          "category": "beverage_pairing",
+          "id": "RR-032-I-47E550842",
+          "listing": true,
+          "main": false,
+          "name": "Jungsik Premium Wine Pairing",
+          "price": 600,
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-22"
         }
       ],
       "key": "RR-032",
       "maxParty": 5,
+      "menuChecked": "2026-12-22",
       "mixed": false,
       "name": "Jungsik",
       "number": 32,
@@ -7138,7 +7185,8 @@
         "type": "irregular",
         "weekday": null
       },
-      "slug": "jungsik"
+      "slug": "jungsik",
+      "tip": "The signature menu includes yellowtail kimbap. Modeum kimbap is an optional upgrade. Pairings are separate from the menu price."
     },
     {
       "area": "Koreatown",
@@ -9930,7 +9978,7 @@
       "diet": "The kitchen says it uses fish sauce throughout the menu and makes very few changes. Don’t count on a vegetarian meal here.",
       "dietType": "Not accommodated",
       "format": "À la carte",
-      "how": "The walk-in list opens at 5:15 pm. The bar serves the full menu. Allow two hours for two or three guests, 2¼ hours for four or five and 2½ hours for six or more. Cancellations after noon on the day cost $40 per guest.",
+      "how": "Resy’s guide suggests checking at midnight ET about two weeks ahead. The walk-in list opens at 5:15 pm for the full menu at the bar. Tables get two hours for two or three, 2¼ hours for four or five and 2½ hours for six or more. Cancellations after noon that day cost $40 per guest.",
       "items": [],
       "key": "RR-045",
       "mixed": false,
@@ -9949,7 +9997,7 @@
         "weekday": null
       },
       "slug": "bistrot-ha",
-      "tip": "Check the board for steak frites when you sit down. If the flambéed ice cream bombe is on, leave room to share it."
+      "tip": "Read the specials before ordering. If steak frites is on the board, build the meal around it. Look for the cold pork belly with peanut sauce to start and the flambéed ice cream bombe to share. The house martini has been served with fish sauce and a pickled oyster."
     },
     {
       "area": "Flatiron",
@@ -16437,12 +16485,12 @@
     {
       "area": "Williamsburg",
       "book": "https://resy.com/cities/new-york-ny/venues/i-cavallini",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-22",
       "cuisine": "Italian",
-      "description": "An Italian restaurant in Williamsburg from the team behind The Four Horsemen.",
+      "description": "Across Grand Street from The Four Horsemen, its Italian sibling builds dinner around handmade pasta and a changing selection of larger plates.",
       "family": "Italian",
       "format": "À la carte",
-      "how": "The restaurant takes reservations through Resy. Dinner runs from 5 to 10 pm.",
+      "how": "Dinner starts at 5 pm. For a walk-in seat at the bar, Resy suggests arriving around 4:15 pm. There are few seats to spare.",
       "items": [],
       "key": "RR-096",
       "mixed": false,
@@ -16453,14 +16501,15 @@
       "policy": "https://www.icavallinibk.com/",
       "schedule": {
         "batch": null,
-        "days": null,
-        "hour": null,
+        "days": 14,
+        "hour": 8,
         "monthOffset": null,
         "timezone": "America/New_York",
-        "type": "irregular",
+        "type": "rolling",
         "weekday": null
       },
-      "slug": "i-cavallini"
+      "slug": "i-cavallini",
+      "tip": "If the lamb sausage is on, share it after a plate of trofie. Save room for the tiramisu if it’s back. The mascarpone is the draw, and one is generous enough to split. Vegetarians should skip the cucumbers when they come with colatura, an anchovy seasoning."
     },
     {
       "area": "West Village",

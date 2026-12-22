@@ -74,7 +74,8 @@ function applyPreference(){
  if(wanted==='Mixed dining'&&active.length<2||!active.length){
   note.hidden=false
   note.textContent=wanted==='Drinks'?'There’s no drinks selection here yet.':wanted==='Meat & seafood'?'No separate meat or seafood selection is listed.':current.dietType==='Not accommodated'?current.diet||'This menu cannot accommodate vegetarian diners.':current.diet||'For vegetarian choices beyond these highlights, see the restaurant’s current menu.'
-  if(isTasting(current)||choices.includes('Menu options')&&veg(current))active=['Menu options']
+  // Keep the fixed menu visible alongside the dietary limitation.
+  if(choices.includes('Menu options')&&(!active.length||isTasting(current)||veg(current)))active=['Menu options']
   else if(!active.length&&wanted==='Drinks')active=[choices[0]]
  }
  for(const b of menuBox.querySelectorAll('[data-choice]'))b.setAttribute('aria-pressed',active.includes(b.dataset.choice))
