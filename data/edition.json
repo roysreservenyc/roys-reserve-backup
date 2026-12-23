@@ -1352,12 +1352,12 @@
     {
       "area": "West Village",
       "book": "https://www.opentable.com/r/don-angie-reservations-new-york",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-22",
       "cuisine": "Italian American",
       "description": "An Italian American dining room in the West Village. The rolled lasagna is listed for two, and some drinks can be made without alcohol.",
       "family": "Italian",
       "format": "À la carte",
-      "how": "Choose a dining time on OpenTable.",
+      "how": "Choose a dining time on OpenTable. The bar opens half an hour before dinner service.",
       "items": [
         {
           "category": "meat_seafood",
@@ -1483,6 +1483,17 @@
           "vegetarian": "unknown"
         },
         {
+          "category": "dessert",
+          "description": "Spiced Vin Santo, brown butter and whipped crème fraîche.",
+          "id": "RR-004-I-3A656D99B",
+          "listing": true,
+          "main": false,
+          "name": "Green Apple Sorbetto",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
           "category": "other",
           "course": "Pasta & sides",
           "description": "Sumac and creamy Italian dressing.",
@@ -1502,6 +1513,17 @@
           "rank": 4,
           "vegan": "no",
           "vegetarian": "no"
+        },
+        {
+          "category": "cocktail",
+          "description": "Gin, bitter bianco, Cocchi Americano, opal basil and peach bitters.",
+          "id": "RR-004-I-98323127F",
+          "listing": true,
+          "main": false,
+          "name": "Negroni Rosa",
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
         },
         {
           "category": "meat_seafood",
@@ -1533,12 +1555,47 @@
           "rank": 6,
           "vegan": "no",
           "vegetarian": "no"
+        },
+        {
+          "category": "other",
+          "course": "Pasta & sides",
+          "description": "Frank’s Red Hot oreganata.",
+          "id": "RR-004-I-569105B39",
+          "listing": true,
+          "main": false,
+          "name": "Cauliflower Francesco",
+          "rank": 6,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Spicy veal tartare with tuna carpaccio and crisp carta di musica.",
+          "id": "RR-004-I-20ADBBBA5",
+          "listing": true,
+          "main": false,
+          "name": "Tonnato Vitello",
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "other",
+          "course": "Pasta & sides",
+          "description": "Black garlic, pecorino and hazelnuts.",
+          "id": "RR-004-I-7F4284571",
+          "listing": true,
+          "main": false,
+          "name": "Charred Broccolini",
+          "rank": 7,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
         }
       ],
       "key": "RR-004",
       "legacy": "angie",
       "menu": "https://www.donangie.com/menus/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-22",
       "mixed": false,
       "name": "Don Angie",
       "number": 4,
@@ -1562,7 +1619,7 @@
             "RR-004-I-AA9854E2B": 1,
             "RR-004-I-FC6C29B1A": 1
           },
-          "note": "Each lasagna serves two and contains sausage. Share the flatbread before the pasta arrives.",
+          "note": "Split the flatbread, then the sausage lasagna made for two. Finish with one tiramisu.",
           "prepayment": {
             "amount": 0,
             "nonrefundable": false,
@@ -1595,7 +1652,7 @@
             "RR-004-I-AC16D0356": 1,
             "RR-004-I-FC6C29B1A": 2
           },
-          "note": "Each lasagna serves two and contains sausage. Share the flatbread before the pasta arrives.",
+          "note": "Pass the flatbread and salad first. Split the lasagna and steak across the table, then share the mochi and tiramisu.",
           "prepayment": {
             "amount": 0,
             "nonrefundable": false,
@@ -1629,7 +1686,7 @@
             "RR-004-I-DACADB4DF": 1,
             "RR-004-I-FC6C29B1A": 3
           },
-          "note": "Each lasagna serves two and contains sausage. Share the flatbread before the pasta arrives.",
+          "note": "Start with one flatbread per three. The two lasagnas serve four, with chicken and garganelli to round out the meal for six.",
           "prepayment": {
             "amount": 0,
             "nonrefundable": false,
@@ -1654,16 +1711,17 @@
         "type": "rolling",
         "weekday": null
       },
-      "slug": "don-angie"
+      "slug": "don-angie",
+      "tip": "The rolled lasagna serves two and contains Italian sausage. The lobster for two is a dinner-only dish."
     },
     {
       "area": "Lincoln Center",
       "book": "https://resy.com/cities/new-york-ny/venues/tatiana",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-22",
       "cuisine": "Afro-Caribbean",
       "description": "Afro-Caribbean cooking at David Geffen Hall in Lincoln Center.",
       "format": "À la carte",
-      "how": "Book for up to six. Larger groups go through private events.",
+      "how": "Book for up to six. For one or two, try the six-seat bar on a walk-in basis. Resy lists a 15-minute grace period and a $25 fee per guest for no-shows or cancellations within 24 hours.",
       "items": [
         {
           "category": "meat_seafood",
@@ -1765,12 +1823,122 @@
           "rank": 3,
           "vegan": "unknown",
           "vegetarian": "unknown"
+        },
+        {
+          "category": "cocktail",
+          "description": "Vodka, lemon and soursop with strawberry and lychee.",
+          "id": "RR-005-I-B4C72F6CB",
+          "listing": true,
+          "main": false,
+          "name": "Soursop Sour",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Nonalcoholic red vermouth, peach nectar, lemon and soda.",
+          "id": "RR-005-I-EEEEE7DD9",
+          "listing": true,
+          "main": false,
+          "name": "High & Dry",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Rice and peas, cilantro and onion.",
+          "id": "RR-005-I-B29F7BBFA",
+          "listing": true,
+          "main": false,
+          "name": "Fried Branzino",
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "cocktail",
+          "description": "Mezcal, amaretto, cinnamon-grapefruit cordial and jerk bitters.",
+          "id": "RR-005-I-2C4A5F660",
+          "listing": true,
+          "main": false,
+          "name": "Smoke Break",
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Pineapple, pineapple syrup and Seedlip Spice.",
+          "id": "RR-005-I-56F046D3E",
+          "listing": true,
+          "main": false,
+          "name": "Zero Proof Pineapple Daiquiri",
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "dessert",
+          "description": "Tamarind caramel and whipped cream.",
+          "id": "RR-005-I-60EFB5CBB",
+          "listing": true,
+          "main": false,
+          "name": "Icebox Cake",
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Head-on shrimp with Creole butter and brioche.",
+          "id": "RR-005-I-EA11FBC69",
+          "listing": true,
+          "main": false,
+          "name": "Mom Dukes' Shrimp",
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "mocktail",
+          "description": "Pathfinder Amaro, tart grapefruit and elderflower.",
+          "id": "RR-005-I-9DAFE01B7",
+          "listing": true,
+          "main": false,
+          "name": "No Hard Feelings",
+          "rank": 5,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Turmeric lamb rice, white sauce and hot sauce.",
+          "id": "RR-005-I-A6AC77AE2",
+          "listing": true,
+          "main": false,
+          "name": "Shawarma Roasted Chicken",
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Smoked jerk cod, buttermilk soubise and fennel.",
+          "id": "RR-005-I-646119A4E",
+          "listing": true,
+          "main": false,
+          "name": "Cornbread & Cod",
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no"
         }
       ],
       "key": "RR-005",
       "maxParty": 6,
       "menu": "https://www.tatiananyc.com/menus/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-22",
       "mixed": false,
       "name": "Tatiana by Kwame Onwuachi",
       "number": 5,
@@ -1794,7 +1962,7 @@
             "RR-005-I-B80057CFC": 1,
             "RR-005-I-D6231063F": 1
           },
-          "note": "Start with the patties and share the larger plates between pairs. Finish with a dessert per pair.",
+          "note": "Split the goat patties and follow with one large plate of oxtail. Share the brownie and doughnut ice cream.",
           "prepayment": {
             "amount": 0,
             "nonrefundable": false,
@@ -1826,7 +1994,7 @@
             "RR-005-I-D6231063F": 2,
             "RR-005-I-EA79C5FE5": 1
           },
-          "note": "Start with the patties and share the larger plates between pairs. Finish with a dessert per pair.",
+          "note": "Pass the patties, then set the oxtail and short rib in the middle. Split the honey bun and Bodega Special.",
           "prepayment": {
             "amount": 0,
             "nonrefundable": false,
@@ -1859,7 +2027,7 @@
             "RR-005-I-D6231063F": 3,
             "RR-005-I-EA79C5FE5": 1
           },
-          "note": "Start with the patties and share the larger plates between pairs. Finish with a dessert per pair.",
+          "note": "Start with one order of patties per pair. Serve the short rib between the two oxtail plates, then divide three desserts.",
           "prepayment": {
             "amount": 0,
             "nonrefundable": false,
@@ -1884,7 +2052,8 @@
         "type": "rolling",
         "weekday": null
       },
-      "slug": "tatiana-by-kwame-onwuachi"
+      "slug": "tatiana-by-kwame-onwuachi",
+      "tip": "The small and large plates are designed to share. The green Caesar comes with anchovies, and the roasted chicken comes with lamb rice."
     },
     {
       "area": "Midtown East",
@@ -6362,82 +6531,242 @@
     {
       "area": "West Village",
       "book": "https://resy.com/cities/new-york-ny/venues/via-carota",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-22",
       "cuisine": "Italian",
       "description": "The Greenwich Avenue trattoria has an unusually long vegetable list. The boar ragù and chopped steak anchor this order.",
       "family": "Italian",
       "format": "À la carte",
-      "how": "The restaurant also keeps tables for walk-ins.",
+      "how": "Only a few tables go online. The restaurant takes walk-ins every day.",
       "items": [
         {
-          "basis": "Per item",
           "category": "meat_seafood",
           "description": "Hand-chopped grass-fed steak.",
           "id": "RR-022-I-CB0E063B2",
           "main": false,
           "name": "Via Carota Svizzerina",
-          "price": 30,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "vegetarian": "no"
         },
         {
-          "basis": "Per glass",
+          "category": "other",
+          "course": "Pasta & sides",
+          "description": "Leafy greens in sherry vinaigrette.",
+          "id": "RR-022-I-8EE9F0584",
+          "main": false,
+          "name": "Insalata Verde",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
           "category": "cocktail",
           "description": "Aperol and white vermouth.",
           "id": "RR-022-I-98323127F",
           "main": false,
           "name": "Negroni Rosa",
-          "price": 20,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "vegetarian": "unknown"
         },
         {
-          "basis": "Per glass",
           "category": "mocktail",
           "id": "RR-022-I-1B9CC924B",
           "main": false,
           "name": "Negroni Zero",
-          "price": 16,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "vegetarian": "unknown"
         },
         {
-          "basis": "Per item",
+          "category": "dessert",
+          "id": "RR-022-I-C0DAAE586",
+          "listing": true,
+          "main": false,
+          "name": "Tiramisu",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
           "category": "meat_seafood",
           "description": "Pappardelle with wild boar.",
           "id": "RR-022-I-447F852CF",
           "main": false,
           "name": "Pappardelle, Wild Boar Ragu",
-          "price": 28,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "vegetarian": "no"
         },
         {
-          "basis": "Per item",
+          "category": "other",
+          "course": "Pasta & sides",
+          "description": "Grilled artichokes with aioli.",
+          "id": "RR-022-I-240E8D0F8",
+          "main": false,
+          "name": "Carciofi alla Griglia",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "cocktail",
+          "description": "Campari and house vermouth.",
+          "id": "RR-022-I-1FB7EF6CF",
+          "listing": true,
+          "main": false,
+          "name": "Negroni Classico",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "dessert",
+          "id": "RR-022-I-89618DAEC",
+          "listing": true,
+          "main": false,
+          "name": "Affogato",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
           "category": "meat_seafood",
           "description": "Sicilian meatballs with pine nuts and raisins.",
           "id": "RR-022-I-46568CFCB",
           "main": false,
           "name": "Polpette",
-          "price": 29,
           "rank": 3,
           "vegan": "no",
-          "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "vegetarian": "no"
+        },
+        {
+          "category": "other",
+          "course": "Pasta & sides",
+          "description": "Cacio e pepe.",
+          "id": "RR-022-I-E572C27AD",
+          "listing": true,
+          "main": false,
+          "name": "Tonnarelli",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "cocktail",
+          "description": "Luxardo bitter and white vermouth.",
+          "id": "RR-022-I-9998BA7C7",
+          "listing": true,
+          "main": false,
+          "name": "Negroni Bianco",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "dessert",
+          "id": "RR-022-I-702BC8DC0",
+          "listing": true,
+          "main": false,
+          "name": "Cannoli",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Green olives stuffed with pork sausage and fried.",
+          "id": "RR-022-I-12891FA2B",
+          "listing": true,
+          "main": false,
+          "name": "Olive all'Ascolana",
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "other",
+          "course": "Pasta & sides",
+          "description": "Grilled mushrooms with smoked scamorza.",
+          "id": "RR-022-I-3F54D6995",
+          "listing": true,
+          "main": false,
+          "name": "Funghi",
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "cocktail",
+          "description": "Cynar and Turin vermouth.",
+          "id": "RR-022-I-03E624FE0",
+          "listing": true,
+          "main": false,
+          "name": "Negroni Terra",
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "dessert",
+          "id": "RR-022-I-A87344EC2",
+          "listing": true,
+          "main": false,
+          "name": "Crostata",
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Fried rabbit with rosemary and garlic.",
+          "id": "RR-022-I-C24083288",
+          "listing": true,
+          "main": false,
+          "name": "Coniglio Fritto",
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "other",
+          "course": "Pasta & sides",
+          "description": "Broccoli rabe, garlic and chilies.",
+          "id": "RR-022-I-BEDE3418A",
+          "listing": true,
+          "main": false,
+          "name": "Broccoletti",
+          "rank": 5,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Whole sea bass baked in salt.",
+          "id": "RR-022-I-5FDE044FD",
+          "listing": true,
+          "main": false,
+          "name": "Branzino al Sale",
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Grilled octopus with green olive pesto.",
+          "id": "RR-022-I-3BA80529B",
+          "listing": true,
+          "main": false,
+          "name": "Polipo",
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no"
         }
       ],
       "key": "RR-022",
       "legacy": "carota",
       "menu": "https://www.viacarota.com/text",
-      "menuChecked": "2026-12-17",
+      "menuChecked": "2026-12-22",
       "mixed": false,
       "name": "Via Carota",
       "number": 22,
@@ -6461,7 +6790,7 @@
             "RR-022-I-98323127F": 1,
             "RR-022-I-CB0E063B2": 1
           },
-          "note": "Split the meatballs, then trade a forkful of wild boar pappardelle for a bite of the chopped steak.",
+          "note": "Start with the meatballs. Split the wild boar pappardelle before sharing the hand-chopped steak.",
           "prepayment": {
             "amount": 0,
             "nonrefundable": false,
@@ -6491,7 +6820,7 @@
             "RR-022-I-98323127F": 2,
             "RR-022-I-CB0E063B2": 2
           },
-          "note": "Share the meatballs before the pasta. Two orders each of the pasta and steak give everyone half of both.",
+          "note": "Pass the meatballs, then divide the two plates of pasta and two steaks between pairs.",
           "prepayment": {
             "amount": 0,
             "nonrefundable": false,
@@ -6521,7 +6850,7 @@
             "RR-022-I-98323127F": 3,
             "RR-022-I-CB0E063B2": 3
           },
-          "note": "Share a plate of meatballs among three. Follow with pasta and steak for each pair.",
+          "note": "Share the two plates of meatballs among six. Give each pair a bowl of pappardelle and a steak to split.",
           "prepayment": {
             "amount": 0,
             "nonrefundable": false,
@@ -6536,7 +6865,7 @@
       ],
       "platform": "Resy",
       "policy": "https://resy.com/cities/new-york-ny/venues/via-carota",
-      "priced": true,
+      "priced": false,
       "schedule": {
         "batch": null,
         "days": 14,
@@ -6547,7 +6876,8 @@
         "weekday": null
       },
       "site": "https://www.viacarota.com/",
-      "slug": "via-carota"
+      "slug": "via-carota",
+      "tip": "The fried olives are stuffed with pork sausage. The fennel comes with colatura, an anchovy seasoning."
     },
     {
       "area": "West Village",
