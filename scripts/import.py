@@ -143,7 +143,7 @@ def run(file,save_public=True):
   if not reason and row.get('Approval revision')!=raw['revision']:reason.append('Changed selection requires approval')
   if cat=='meat_seafood' and raw['dietaryAssessment']!='Nonvegetarian':reason.append('Unconfirmed meat or fish')
   if cat=='vegetarian' and (raw['dietaryAssessment']not in VEG or profiles[k].get('dietType')=='Not accommodated'):reason.append('No verified vegetarian classification')
-  if cat=='other' and row['Course / style'] not in ('Pizza','Pasta & sides'):reason.append('No public food category')
+  if cat=='other' and row['Course / style'] not in ('Pizza','Pasta & sides','Sides'):reason.append('No public food category')
   if not raw['reviewedAt'] or not https(raw['priceSource']):reason.append('Missing dated official evidence')
   if raw['availability']!='Listed by restaurant':reason.append('Listing not verified')
   if cat in ('mocktail','na_beer') and 'nonalcoholic' not in str(raw['dietaryAssessment']).lower():reason.append('No alcohol-free listing')

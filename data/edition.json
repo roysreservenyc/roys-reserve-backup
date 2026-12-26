@@ -7111,12 +7111,12 @@
     {
       "area": "West Village",
       "book": "https://resy.com/cities/new-york-ny/venues/i-sodi",
-      "bookingVerified": "2026-12-14",
+      "bookingVerified": "2026-12-24",
       "cuisine": "Italian",
       "description": "At Rita Sodi’s Tuscan restaurant, meat sauce is cooked into the paccheri and layered through the lasagna. The choices below come from a sample set menu. The day’s selection can change.",
       "family": "Italian",
       "format": "À la carte",
-      "how": "Walk-ins are welcome. For an advance booking, use Resy.",
+      "how": "Book for the exact number dining. Resy only honors the original party size. Walk-ins are welcome.",
       "items": [
         {
           "category": "meat_seafood",
@@ -7129,6 +7129,18 @@
           "variant": "Sample set menu",
           "vegan": "no",
           "vegetarian": "no"
+        },
+        {
+          "category": "other",
+          "course": "Pasta & sides",
+          "description": "Lemon, pecorino sardo and black pepper.",
+          "id": "RR-023-I-57630DDE5",
+          "listing": true,
+          "main": false,
+          "name": "Pappardelle al Limone",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
         },
         {
           "category": "dessert",
@@ -7153,6 +7165,18 @@
           "variant": "Sample set menu",
           "vegan": "no",
           "vegetarian": "no"
+        },
+        {
+          "category": "other",
+          "course": "Pasta & sides",
+          "description": "Caramelized onion and Parmigiano.",
+          "id": "RR-023-I-72EE478A6",
+          "listing": true,
+          "main": false,
+          "name": "Tagliatelle con Cipolla",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
         },
         {
           "category": "dessert",
@@ -7191,6 +7215,18 @@
           "vegetarian": "unknown"
         },
         {
+          "category": "other",
+          "course": "Pasta & sides",
+          "description": "Spinach and ricotta ravioli with butter and sage.",
+          "id": "RR-023-I-168E16815",
+          "listing": true,
+          "main": false,
+          "name": "Ravioli Burro e Salvia",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
           "category": "meat_seafood",
           "description": "Rabbit roasted with rosemary and garlic.",
           "id": "RR-023-I-F41B0AE02",
@@ -7215,6 +7251,18 @@
           "vegetarian": "unknown"
         },
         {
+          "category": "other",
+          "course": "Pasta & sides",
+          "description": "Nettle and ricotta tortelli with Parmigiano.",
+          "id": "RR-023-I-E9A1BFA97",
+          "listing": true,
+          "main": false,
+          "name": "Tortelli di Ortica",
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
           "category": "meat_seafood",
           "description": "A whole grilled sea bass with capers.",
           "id": "RR-023-I-5387E8BFD",
@@ -7225,6 +7273,18 @@
           "variant": "Sample set menu",
           "vegan": "no",
           "vegetarian": "no"
+        },
+        {
+          "category": "other",
+          "course": "Pasta & sides",
+          "description": "Spinach risotto with Parmigiano.",
+          "id": "RR-023-I-6D2A636D6",
+          "listing": true,
+          "main": false,
+          "name": "Risotto Verde",
+          "rank": 5,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
         },
         {
           "category": "meat_seafood",
@@ -7253,7 +7313,7 @@
       ],
       "key": "RR-023",
       "menu": "https://www.isodinyc.com/aggiornato-2",
-      "menuChecked": "2026-12-17",
+      "menuChecked": "2026-12-24",
       "mixed": false,
       "name": "I Sodi",
       "number": 23,
@@ -7273,7 +7333,7 @@
       },
       "site": "https://www.isodinyc.com/",
       "slug": "i-sodi",
-      "tip": "The bar pours several variations on the Negroni. Book for the exact number coming to dinner."
+      "tip": "For two contrasting pastas, pair the meat lasagna with the lemon pappardelle. The sample menu marks the sliced porterhouse as a supplement."
     },
     {
       "area": "Williamsburg",
@@ -8240,148 +8300,403 @@
     {
       "area": "Fort Greene",
       "book": "https://resy.com/cities/new-york-ny/venues/theodora",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-24",
       "cuisine": "Mediterranean",
       "description": "Mediterranean cooking in Fort Greene, Brooklyn. The kitchen posts a changing menu.",
-      "diet": "Start with the vegan pita and laffa. The mushrooms can also be prepared vegan. The larger plates lean toward fish and meat.",
+      "diet": "The vegan hummus pita and seeded laffa go well with Little Gem. Ask for the vegan versions of the mushrooms and cucumbers. Every large-format dish on the posted menu includes fish or meat.",
       "dietType": "Limited",
       "format": "À la carte",
-      "how": "Check the room and seating type before confirming.",
+      "how": "Resy takes two to six. For a walk-in at the bar, arrive together. For cancellations, parties of two or three have until 4 pm the day before. Four or more need 48 hours’ notice.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
           "description": "Whole fish with rosemary, salmoriglio and market salad.",
           "id": "RR-034-I-6237F8D88",
           "main": false,
           "name": "Whole Bone-In Branzino",
+          "price": 72,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-24"
         },
         {
+          "basis": "Per item",
           "category": "vegetarian",
           "description": "Choose the hummus with tahini and shifka. The other pita comes with monkfish liver.",
           "id": "RR-034-I-78EB2928F",
           "listing": true,
           "main": false,
           "name": "Pita",
+          "price": 12,
           "rank": 1,
           "variant": "Hummus, tahini, shifka",
           "vegan": "as_served",
-          "vegetarian": "as_served"
+          "vegetarian": "as_served",
+          "verifiedAt": "2026-12-24"
         },
         {
+          "basis": "Per glass",
           "category": "cocktail",
           "description": "Gin with tomato, basil and coriander.",
           "id": "RR-034-I-535000B94",
           "listing": true,
           "main": false,
           "name": "Xitomatl",
+          "price": 20,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-24"
         },
         {
+          "basis": "Per glass",
           "category": "mocktail",
           "description": "Hibiscus and lemon with habanero and egg white.",
           "id": "RR-034-I-E7E971E55",
           "listing": true,
           "main": false,
           "name": "Kali",
+          "price": 14,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-24"
         },
         {
+          "basis": "Per glass",
           "category": "cocktail",
           "description": "Gin, strawberry and harissa with lemon and egg white.",
           "id": "RR-034-I-68FF2CD59",
           "listing": true,
           "main": false,
           "name": "Aicha Qandisha No. 2",
+          "price": 20,
           "rank": 2,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-24"
         },
         {
+          "basis": "Per item",
           "category": "vegetarian",
           "description": "Eggplant, parsley, balsamic and sesame.",
           "id": "RR-034-I-C25CEEA1D",
           "listing": true,
           "main": false,
           "name": "Seeded Laffa",
+          "price": 16,
           "rank": 2,
           "vegan": "as_served",
-          "vegetarian": "as_served"
+          "vegetarian": "as_served",
+          "verifiedAt": "2026-12-24"
         },
         {
+          "basis": "Per glass",
           "category": "mocktail",
           "description": "Cucumber and lime with serrano heat.",
           "id": "RR-034-I-34469B4F7",
           "listing": true,
           "main": false,
           "name": "Kappa",
+          "price": 14,
           "rank": 2,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-24"
         },
         {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Pil pil, harissa and chermoula.",
+          "id": "RR-034-I-6C338CE8E",
+          "listing": true,
+          "main": false,
+          "name": "Whole Butterflied Trout",
+          "price": 48,
+          "rank": 2,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-24"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Green garlic, parsley, anchovy and orange.",
+          "id": "RR-034-I-2045648A0",
+          "listing": true,
+          "main": false,
+          "name": "Half Chicken",
+          "price": 42,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-24"
+        },
+        {
+          "basis": "Per item",
           "category": "vegetarian",
           "description": "Lovage, dill, cherries and pistachio dukkah.",
           "id": "RR-034-I-652D2A0AB",
           "listing": true,
           "main": false,
           "name": "Grilled Little Gem",
+          "price": 21,
           "rank": 3,
           "vegan": "as_served",
-          "vegetarian": "as_served"
+          "vegetarian": "as_served",
+          "verifiedAt": "2026-12-24"
         },
         {
+          "basis": "Per glass",
           "category": "cocktail",
           "description": "Mezcal and tequila with cucumber, serrano and chipotle.",
           "id": "RR-034-I-EC42BE1C3",
           "listing": true,
           "main": false,
           "name": "La Cigua",
+          "price": 20,
           "rank": 3,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-24"
         },
         {
+          "basis": "Per glass",
           "category": "mocktail",
           "description": "A house-fermented fruit soda with cherry and shishito pepper.",
           "id": "RR-034-I-74A9DF45A",
           "listing": true,
           "main": false,
           "name": "Cherry & Shishito Pepper Gazoz",
+          "price": 13,
           "rank": 3,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-24"
         },
         {
+          "basis": "Per item",
           "byRequest": true,
           "category": "vegetarian",
-          "description": "Ask for the vegan preparation with habanero and plum mignonette.",
+          "description": "Smoked labne and habanero-plum mignonette. The price is for the standard dish. A vegan version is available by request.",
           "id": "RR-034-I-299054553",
           "listing": true,
           "main": false,
           "name": "Maitake & Yellow Oyster Mushrooms",
+          "price": 28,
           "rank": 4,
           "vegan": "modified",
-          "vegetarian": "modified"
+          "vegetarian": "modified",
+          "verifiedAt": "2026-12-24"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Honey habanero and pineapple pico de gallo.",
+          "id": "RR-034-I-073B1118C",
+          "listing": true,
+          "main": false,
+          "name": "Wood-Fired Prawns",
+          "price": 26,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-24"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Cachaça, mint, coconut, melon, green tea and gentian root.",
+          "id": "RR-034-I-1C261C686",
+          "listing": true,
+          "main": false,
+          "name": "Iara",
+          "price": 20,
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-24"
+        },
+        {
+          "basis": "Per item",
+          "byRequest": true,
+          "category": "vegetarian",
+          "description": "Grilled stone fruit, tomato water, goat cheese and honey croutons. Standard price shown. Request the vegan version.",
+          "id": "RR-034-I-DD801E74A",
+          "listing": true,
+          "main": false,
+          "name": "Cucumbers & Sungolds",
+          "price": 21,
+          "rank": 5,
+          "vegan": "modified",
+          "vegetarian": "modified",
+          "verifiedAt": "2026-12-24"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Smoked shallot, snow peas and freekeh.",
+          "id": "RR-034-I-4286D7675",
+          "listing": true,
+          "main": false,
+          "name": "Octopus",
+          "price": 26,
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-24"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Matbucha, labne and house za’atar.",
+          "id": "RR-034-I-DFCA91C23",
+          "listing": true,
+          "main": false,
+          "name": "Swordfish Belly Skewer",
+          "price": 29,
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-24"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Miso beurre blanc and morel mushrooms.",
+          "id": "RR-034-I-A05ED55A4",
+          "listing": true,
+          "main": false,
+          "name": "Black Cod",
+          "price": 33,
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-24"
         }
       ],
       "key": "RR-034",
+      "maxParty": 6,
       "menu": "https://www.theodoranyc.com/menu2",
-      "menuChecked": "2026-12-16",
+      "menuChecked": "2026-12-24",
       "mixed": false,
       "name": "Theodora",
       "number": 34,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-034-I-073B1118C": 1,
+            "RR-034-I-34469B4F7": 1,
+            "RR-034-I-535000B94": 1,
+            "RR-034-I-652D2A0AB": 1,
+            "RR-034-I-6C338CE8E": 1,
+            "RR-034-I-C25CEEA1D": 1
+          },
+          "note": "Tear the laffa to share. Follow the prawns with one butterflied trout and Little Gem.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-034-I-073B1118C": 1,
+            "RR-034-I-2045648A0": 1,
+            "RR-034-I-34469B4F7": 1,
+            "RR-034-I-4286D7675": 1,
+            "RR-034-I-535000B94": 1,
+            "RR-034-I-6237F8D88": 1,
+            "RR-034-I-652D2A0AB": 1,
+            "RR-034-I-78EB2928F": 1,
+            "RR-034-I-C25CEEA1D": 1,
+            "RR-034-I-E7E971E55": 1,
+            "RR-034-I-EC42BE1C3": 1
+          },
+          "note": "Start with both breads. Pass the octopus and prawns, then split the whole branzino and half chicken with Little Gem.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-034-I-073B1118C": 1,
+            "RR-034-I-2045648A0": 1,
+            "RR-034-I-34469B4F7": 1,
+            "RR-034-I-4286D7675": 1,
+            "RR-034-I-535000B94": 1,
+            "RR-034-I-6237F8D88": 1,
+            "RR-034-I-652D2A0AB": 2,
+            "RR-034-I-68FF2CD59": 1,
+            "RR-034-I-6C338CE8E": 1,
+            "RR-034-I-74A9DF45A": 1,
+            "RR-034-I-78EB2928F": 2,
+            "RR-034-I-C25CEEA1D": 1,
+            "RR-034-I-DFCA91C23": 1,
+            "RR-034-I-E7E971E55": 1,
+            "RR-034-I-EC42BE1C3": 1
+          },
+          "note": "Set hummus at both ends and share the laffa. Pass the three seafood plates before dividing the two whole fish and half chicken.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "Resy",
       "policy": "https://resy.com/cities/new-york-ny/venues/theodora",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": 30,
@@ -8392,7 +8707,8 @@
         "weekday": null
       },
       "site": "https://www.theodoranyc.com/",
-      "slug": "theodora"
+      "slug": "theodora",
+      "tip": "The turnips come with anchovy vinaigrette and the cauliflower with clams. The menu rotates."
     },
     {
       "area": "East Village",
@@ -11000,12 +11316,12 @@
     {
       "area": "Flatiron",
       "book": "https://resy.com/cities/new-york-ny/venues/kidilum",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-24",
       "cuisine": "South Indian",
       "description": "Kerala cooking in Manhattan, with plates of jackfruit, lamb and seafood and a separate list of alcohol-free drinks.",
       "family": "Indian",
       "format": "À la carte",
-      "how": "Walk in for full service at the bar. Seats go in arrival order.",
+      "how": "The full-service bar takes walk-ins in arrival order. Resy lists a 15-minute grace period. Guests must be at least three years old and count toward the booking.",
       "items": [
         {
           "category": "meat_seafood",
@@ -11038,6 +11354,28 @@
           "vegetarian": "unknown"
         },
         {
+          "category": "other",
+          "course": "Sides",
+          "description": "Flaky, laminated flatbread.",
+          "id": "RR-046-I-E4A1B34D8",
+          "main": false,
+          "name": "Malabari Paratha",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "dessert",
+          "description": "Coconut nectar and toasted coconut cream.",
+          "id": "RR-046-I-454DC8F6D",
+          "listing": true,
+          "main": false,
+          "name": "Ilaneer Payasam",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
           "category": "meat_seafood",
           "description": "Beef pepper fry and fried rice cake.",
           "id": "RR-046-I-63466FC34",
@@ -11058,6 +11396,40 @@
           "vegetarian": "unknown"
         },
         {
+          "category": "other",
+          "course": "Sides",
+          "description": "Steamed aged basmati or red matta rice.",
+          "id": "RR-046-I-51A816DA3",
+          "listing": true,
+          "main": false,
+          "name": "Choru",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Litchi, coriander and lemon. Order without the optional gin.",
+          "id": "RR-046-I-1989D494C",
+          "listing": true,
+          "main": false,
+          "name": "Paccha",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "dessert",
+          "description": "Black halwa with vanilla ice cream and praline.",
+          "id": "RR-046-I-E617CF225",
+          "listing": true,
+          "main": false,
+          "name": "Calicut Halwa",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
           "category": "meat_seafood",
           "description": "Village-style chicken curry with potato and crispy shallots.",
           "id": "RR-046-I-D3ADDDA97",
@@ -11066,16 +11438,229 @@
           "rank": 3,
           "vegan": "no",
           "vegetarian": "no"
+        },
+        {
+          "category": "other",
+          "course": "Sides",
+          "description": "Yellow lentils, crushed garlic, red chili and hing.",
+          "id": "RR-046-I-DA9582837",
+          "main": false,
+          "name": "Parippu",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "cocktail",
+          "description": "Irish whiskey, South Indian coffee and salted banana cream.",
+          "id": "RR-046-I-2CA7E7319",
+          "listing": true,
+          "main": false,
+          "name": "Kaapi",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Jasmine tea and orange blossom.",
+          "id": "RR-046-I-C0BB90D0E",
+          "listing": true,
+          "main": false,
+          "name": "Saicho Sparkling Tea",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "dessert",
+          "description": "Lentils and jaggery with salted cashew and pickle jam.",
+          "id": "RR-046-I-C134D8F7C",
+          "listing": true,
+          "main": false,
+          "name": "Pradhaman",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Prawns in a thick coconut curry with ginger and black pepper.",
+          "essential": true,
+          "id": "RR-046-I-678D7CB16",
+          "main": false,
+          "name": "Paal Curry",
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "cocktail",
+          "description": "Dark rum, jasmine, pineapple, coconut and curry leaves.",
+          "id": "RR-046-I-12957F414",
+          "listing": true,
+          "main": false,
+          "name": "Khopra",
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Roast baby goat with fennel and curry leaves.",
+          "essential": true,
+          "id": "RR-046-I-C26CCD1E0",
+          "main": false,
+          "name": "Ularthiyathu",
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Banana-leaf prawns with onion and tomato marmalade.",
+          "essential": true,
+          "id": "RR-046-I-94C4F3B37",
+          "main": false,
+          "name": "Pollichathu",
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Aged kaima rice with goat and raisins.",
+          "id": "RR-046-I-FF45B8E5B",
+          "listing": true,
+          "main": false,
+          "name": "Thalasherry Biriyani",
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no"
         }
       ],
       "key": "RR-046",
       "menu": "https://www.kidilumnyc.com/menus/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-24",
       "mixed": false,
       "name": "Kidilum",
       "number": 46,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-046-I-1989D494C": 1,
+            "RR-046-I-454DC8F6D": 1,
+            "RR-046-I-51A816DA3": 1,
+            "RR-046-I-63466FC34": 1,
+            "RR-046-I-678D7CB16": 1,
+            "RR-046-I-E4A1B34D8": 1,
+            "RR-046-I-E77AC7753": 1
+          },
+          "note": "Start with the beef rice cakes, then share the prawn curry with paratha and rice. Split the coconut payasam.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-046-I-1989D494C": 1,
+            "RR-046-I-2CBFD8B53": 1,
+            "RR-046-I-454DC8F6D": 1,
+            "RR-046-I-4F4DABBEB": 1,
+            "RR-046-I-51A816DA3": 1,
+            "RR-046-I-94C4F3B37": 1,
+            "RR-046-I-C26CCD1E0": 1,
+            "RR-046-I-CF3693E3D": 1,
+            "RR-046-I-D3ADDDA97": 1,
+            "RR-046-I-DA9582837": 1,
+            "RR-046-I-E4A1B34D8": 2,
+            "RR-046-I-E617CF225": 1,
+            "RR-046-I-E77AC7753": 1
+          },
+          "note": "Pass the chops and banana-leaf prawns first. Share the chicken curry, goat and lentils with two parathas and rice, then split two sweets.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-046-I-12957F414": 1,
+            "RR-046-I-1989D494C": 1,
+            "RR-046-I-2CBFD8B53": 1,
+            "RR-046-I-454DC8F6D": 1,
+            "RR-046-I-4F4DABBEB": 1,
+            "RR-046-I-51A816DA3": 1,
+            "RR-046-I-63466FC34": 2,
+            "RR-046-I-678D7CB16": 1,
+            "RR-046-I-94C4F3B37": 1,
+            "RR-046-I-C0BB90D0E": 1,
+            "RR-046-I-C134D8F7C": 1,
+            "RR-046-I-C26CCD1E0": 1,
+            "RR-046-I-CF3693E3D": 1,
+            "RR-046-I-D3ADDDA97": 1,
+            "RR-046-I-E4A1B34D8": 3,
+            "RR-046-I-E617CF225": 1,
+            "RR-046-I-E77AC7753": 1,
+            "RR-046-I-FF45B8E5B": 1
+          },
+          "note": "Set the rice cakes at both ends, with chops and prawns to pass. Share the two curries, roast goat and biriyani. The biriyani already includes rice, so add just one plain rice and a paratha per pair.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "Resy",
       "policy": "https://resy.com/cities/new-york-ny/venues/kidilum",
       "priced": false,
@@ -11089,7 +11674,8 @@
         "weekday": null
       },
       "site": "https://www.kidilumnyc.com/",
-      "slug": "kidilum"
+      "slug": "kidilum",
+      "tip": "The curries are meant to share. Order rice or paratha separately. Chakotra and Paccha start without spirits. Tequila and gin are optional additions."
     },
     {
       "area": "Flatiron",
