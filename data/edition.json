@@ -3,7 +3,7 @@
     "tax": 0.08875,
     "tip": 0.2
   },
-  "refresh": "2026-12-27",
+  "refresh": "2026-12-28",
   "restaurants": [
     {
       "area": "West Village",
@@ -12516,55 +12516,314 @@
     {
       "area": "Flatiron",
       "book": "https://resy.com/cities/new-york-ny/venues/coqodaq",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-28",
       "cuisine": "Korean fried chicken",
-      "description": "A Flatiron dining room built around Korean fried chicken, with a separate beverage list.",
+      "description": "The Bucket List starts with chicken consommé and ends with frozen yogurt. In between come fried chicken, pickles, egg soufflé and cold perilla noodles.",
       "format": "À la carte",
-      "how": "Book for up to six. Allow 100 minutes for dinner.",
+      "how": "Reserve for up to six guests. Tables are booked for 100 minutes. Walk in at the bar for the full menu.",
       "items": [
         {
+          "basis": "Per person",
           "category": "meat_seafood",
-          "description": "The chicken feast is priced per diner. The first course is chicken consommé.",
+          "description": "Fried chicken with original and glazed pieces, banchan, sides and soft-serve frozen yogurt.",
           "id": "RR-047-I-FF4CB4579",
           "main": false,
           "name": "The Bucket List",
+          "price": 52,
           "rank": 1,
           "serves": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
         },
         {
-          "category": "mocktail",
-          "description": "Carrot, ginger, turmeric, apple, maple and sea salt.",
-          "id": "RR-047-I-0673201F5",
+          "basis": "Per item",
+          "category": "other",
+          "course": "Sides",
+          "description": "Fennel and golden caper vinaigrette.",
+          "id": "RR-047-I-D080A70B9",
+          "listing": true,
           "main": false,
-          "name": "Vitamin C.E.O",
+          "name": "House Fennel Salad",
+          "price": 18,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
         },
         {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Vodka, elderflower, cherry, jasmine and lychee.",
+          "id": "RR-047-I-6146E298C",
+          "listing": true,
+          "main": false,
+          "name": "The Egg",
+          "price": 23,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Blood orange, condensed milk and lemon.",
+          "id": "RR-047-I-C7C952E8C",
+          "listing": true,
+          "main": false,
+          "name": "Pink Frost",
+          "price": 14,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
           "category": "meat_seafood",
+          "description": "18 Karat with ocean trout roe. Price is for one piece.",
           "id": "RR-047-I-2820597BB",
           "main": false,
           "name": "The Golden Nugget",
+          "price": 16,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Gin with winter pear, Salers, Cocchi Americano and palo santo.",
+          "id": "RR-047-I-2A6A9550A",
+          "listing": true,
+          "main": false,
+          "name": "Ember",
+          "price": 23,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Aplós Arise with carrot, ginger, citrus and honey.",
+          "id": "RR-047-I-0CC56CEB6",
+          "listing": true,
+          "main": false,
+          "name": "Glow Up",
+          "price": 16,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Coconut crust and passion fruit mustard.",
+          "id": "RR-047-I-3B0E2BCF9",
+          "listing": true,
+          "main": false,
+          "name": "COQONUT Shrimp",
+          "price": 28,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Roku gin, green apple and yuzu.",
+          "id": "RR-047-I-FFD5FFC92",
+          "listing": true,
+          "main": false,
+          "name": "High Voltage",
+          "price": 21,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Earl Grey tea, ginger, allspice and coconut milk.",
+          "id": "RR-047-I-20964D727",
+          "listing": true,
+          "main": false,
+          "name": "Easy Tiger",
+          "price": 14,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Calabrian chili soy sauce.",
+          "id": "RR-047-I-0FABA3C87",
+          "listing": true,
+          "main": false,
+          "name": "Bluefin Tuna Tartare",
+          "price": 28,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Korean chicken noodle soup.",
+          "id": "RR-047-I-D185BDF96",
+          "listing": true,
+          "main": false,
+          "name": "Chicken Guksu",
+          "price": 22,
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Four wings, original or glazed with soy garlic or gochujang.",
+          "id": "RR-047-I-66C497C12",
+          "listing": true,
+          "main": false,
+          "name": "Wing",
+          "price": 14,
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Fish of the day, tartar sauce and fries.",
+          "id": "RR-047-I-5E4C6B545",
+          "listing": true,
+          "main": false,
+          "name": "Fish & Chips",
+          "price": 36,
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
         }
       ],
       "key": "RR-047",
       "maxParty": 6,
       "menu": "https://www.coqodaq.com/menus",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-28",
       "mixed": false,
       "name": "COQODAQ",
       "number": 47,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-047-I-6146E298C": 1,
+            "RR-047-I-C7C952E8C": 1,
+            "RR-047-I-FF4CB4579": 1
+          },
+          "note": "Choose one glaze to go with the original chicken. The feast already includes noodles and dessert for both guests.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-047-I-0CC56CEB6": 1,
+            "RR-047-I-2A6A9550A": 1,
+            "RR-047-I-3B0E2BCF9": 1,
+            "RR-047-I-C7C952E8C": 1,
+            "RR-047-I-FF4CB4579": 1,
+            "RR-047-I-FFD5FFC92": 1
+          },
+          "note": "Pass the shrimp before the chicken. With egg soufflé and noodles included for everyone, skip extra sides.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-047-I-0CC56CEB6": 1,
+            "RR-047-I-0FABA3C87": 1,
+            "RR-047-I-20964D727": 1,
+            "RR-047-I-2A6A9550A": 1,
+            "RR-047-I-6146E298C": 2,
+            "RR-047-I-C7C952E8C": 1,
+            "RR-047-I-D080A70B9": 1,
+            "RR-047-I-FF4CB4579": 1
+          },
+          "note": "Share the tuna and fennel before the feast. Keep the starters light since all six diners get chicken, sides and frozen yogurt.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "Resy",
       "policy": "https://resy.com/cities/new-york-ny/venues/coqodaq",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": 14,
@@ -12575,7 +12834,8 @@
         "weekday": null
       },
       "site": "https://www.coqodaq.com/",
-      "slug": "coqodaq"
+      "slug": "coqodaq",
+      "tip": "One Bucket List entry covers the whole party at the per-person rate. Dessert is included. The fries are cooked in beef tallow."
     },
     {
       "area": "Midtown East",
@@ -17419,51 +17679,388 @@
     {
       "area": "Tribeca",
       "book": "https://www.sevenrooms.com/explore/frenchette/reservations/create/search/",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-28",
       "cuisine": "French",
-      "description": "A contemporary Tribeca bistro with French cooking and natural wines.",
+      "description": "Frenchette’s Tribeca dinner menu changes regularly. Look for the soft scramble with Peconic snails and the duck with fries and béarnaise.",
       "format": "À la carte",
-      "how": "Arrive with your whole party. The restaurant holds tables for 15 minutes.",
+      "how": "Arrive together. Tables are held for 15 minutes. No-shows and cancellations within 24 hours cost $25 per guest.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
+          "description": "Half a roast chicken with pommes purée.",
           "id": "RR-075-I-1ED564C20",
           "main": false,
           "name": "Poulet Rôti",
+          "price": 46,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
         },
         {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Sides",
+          "description": "Shallot vinaigrette.",
+          "id": "RR-075-I-AD9AF0365",
+          "listing": true,
+          "main": false,
+          "name": "Petite Salade",
+          "price": 18,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per glass",
           "category": "cocktail",
+          "description": "Old Raj Blue gin, Bordiga vermouth and preserved lemon.",
           "id": "RR-075-I-11B9FC9B1",
           "main": false,
           "name": "Martini Au Gin",
+          "price": 26,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
         },
         {
-          "category": "meat_seafood",
-          "id": "RR-075-I-ED887310A",
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Seraphim, espresso and blood orange. Under 0.5% ABV.",
+          "id": "RR-075-I-CF199B21E",
+          "listing": true,
           "main": false,
-          "name": "Bavette",
+          "name": "Cherie Amour",
+          "price": 18,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Pistachio Paris-Brest.",
+          "id": "RR-075-I-6BB3A327A",
+          "main": false,
+          "name": "Paris-Brest À La Pistache",
+          "price": 20,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Sides",
+          "description": "Labneh, benne and za’atar.",
+          "id": "RR-075-I-F097D8406",
+          "listing": true,
+          "main": false,
+          "name": "Charred Carrots",
+          "price": 21,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Infused vermouth, Salers, lemon and soda.",
+          "id": "RR-075-I-C2724B556",
+          "listing": true,
+          "main": false,
+          "name": "Market Fresh",
+          "price": 20,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Sliced duck breast with fries and béarnaise.",
+          "essential": true,
+          "id": "RR-075-I-16D4B0B78",
+          "main": false,
+          "name": "Duck Frites",
+          "price": 65,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Coconut water, pear and celery.",
+          "id": "RR-075-I-593040B37",
+          "listing": true,
+          "main": false,
+          "name": "Petite Poire",
+          "price": 16,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Apple, quince and cognac pastry cream.",
+          "id": "RR-075-I-B357F6748",
+          "listing": true,
+          "main": false,
+          "name": "Gâteau Basque",
+          "price": 18,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Soft scrambled eggs with Peconic snails and persillade.",
+          "essential": true,
+          "id": "RR-075-I-875D5E494",
+          "main": false,
+          "name": "Brouillade",
+          "price": 32,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Mezcal, Pineau des Charentes, pear and cucumber.",
+          "id": "RR-075-I-98283B12A",
+          "listing": true,
+          "main": false,
+          "name": "Bisou de Poire",
+          "price": 24,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Sorrel and fresh lemon.",
+          "id": "RR-075-I-6463D8CDC",
+          "listing": true,
+          "main": false,
+          "name": "Remise a Niveau",
+          "price": 16,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Coffee ice cream, praline nougat and meringue.",
+          "id": "RR-075-I-830033475",
+          "listing": true,
+          "main": false,
+          "name": "Coupe Chantecler",
+          "price": 18,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Smoked trout fritters with ranch’ette.",
+          "id": "RR-075-I-90866EDFC",
+          "listing": true,
+          "main": false,
+          "name": "Smoked Trout Beignets",
+          "price": 23,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Spinach, lemon and capers.",
+          "id": "RR-075-I-63B769AAD",
+          "listing": true,
+          "main": false,
+          "name": "Fluke Grenobloise",
+          "price": 48,
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Pepper steak with fries.",
+          "id": "RR-075-I-25B4F569B",
+          "listing": true,
+          "main": false,
+          "name": "Filet Au Poivre",
+          "price": 68,
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Bangs Island mussels with garlic aïoli.",
+          "id": "RR-075-I-6FDD1B595",
+          "listing": true,
+          "main": false,
+          "name": "Moules Escabèche",
+          "price": 18,
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
         }
       ],
       "key": "RR-075",
       "menu": "https://www.frenchettenyc.com/menus/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-28",
       "mixed": false,
       "name": "Frenchette",
       "number": 75,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-075-I-11B9FC9B1": 1,
+            "RR-075-I-16D4B0B78": 1,
+            "RR-075-I-593040B37": 1,
+            "RR-075-I-63B769AAD": 1,
+            "RR-075-I-6BB3A327A": 1,
+            "RR-075-I-875D5E494": 1
+          },
+          "note": "Split the soft scramble. Order duck and fluke so the lemon and capers offset the richness of the béarnaise. Share the Paris-Brest.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-075-I-11B9FC9B1": 1,
+            "RR-075-I-16D4B0B78": 1,
+            "RR-075-I-1ED564C20": 1,
+            "RR-075-I-25B4F569B": 1,
+            "RR-075-I-63B769AAD": 1,
+            "RR-075-I-6463D8CDC": 1,
+            "RR-075-I-6BB3A327A": 1,
+            "RR-075-I-6FDD1B595": 1,
+            "RR-075-I-875D5E494": 1,
+            "RR-075-I-90866EDFC": 1,
+            "RR-075-I-AD9AF0365": 1,
+            "RR-075-I-B357F6748": 1,
+            "RR-075-I-C2724B556": 1,
+            "RR-075-I-CF199B21E": 1
+          },
+          "note": "Pass the trout, mussels and eggs. Choose four different mains and a salad to share, then divide the two pastries.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-075-I-11B9FC9B1": 2,
+            "RR-075-I-16D4B0B78": 2,
+            "RR-075-I-1ED564C20": 1,
+            "RR-075-I-25B4F569B": 1,
+            "RR-075-I-593040B37": 1,
+            "RR-075-I-63B769AAD": 2,
+            "RR-075-I-6463D8CDC": 1,
+            "RR-075-I-6BB3A327A": 1,
+            "RR-075-I-6FDD1B595": 1,
+            "RR-075-I-830033475": 1,
+            "RR-075-I-875D5E494": 2,
+            "RR-075-I-90866EDFC": 2,
+            "RR-075-I-98283B12A": 1,
+            "RR-075-I-AD9AF0365": 1,
+            "RR-075-I-B357F6748": 1,
+            "RR-075-I-CF199B21E": 1,
+            "RR-075-I-F097D8406": 1
+          },
+          "note": "Put trout and eggs at both ends of the table. Six mains already bring fries and potatoes, so add the carrots and salad. Split three desserts.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "SevenRooms",
       "policy": "https://www.sevenrooms.com/explore/frenchette/reservations/create/search/",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": null,
@@ -17475,6 +18072,7 @@
       },
       "site": "https://www.frenchettenyc.com/",
       "slug": "frenchette",
+      "tip": "The chicken here is the half portion with mashed potatoes. Duck and steak already come with fries.",
       "website": "https://www.frenchettenyc.com/"
     },
     {
@@ -20939,11 +21537,11 @@
     {
       "area": "Upper East Side",
       "book": "https://www.sevenrooms.com/explore/chezfifi/reservations/create/search/",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-28",
       "cuisine": "French / Basque",
-      "description": "A French and Basque dining room on the Upper East Side with a seasonal menu.",
+      "description": "This Upper East Side townhouse pairs French bistro dishes with Basque seafood. The restaurant publishes a sample menu, so use these orders as a starting point and check tonight’s dishes.",
       "format": "À la carte",
-      "how": "Book on SevenRooms or ask about walk-in seats in the dining room and upstairs.",
+      "how": "Book for two to six on SevenRooms. Walk-ins can try either the main dining room or the upstairs salon, which also serves the full menu.",
       "items": [
         {
           "category": "meat_seafood",
@@ -20953,6 +21551,17 @@
           "rank": 1,
           "vegan": "no",
           "vegetarian": "no"
+        },
+        {
+          "category": "other",
+          "course": "Sides",
+          "id": "RR-100-I-1BE4E18C8",
+          "listing": true,
+          "main": false,
+          "name": "Salade Verte",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
         },
         {
           "category": "dessert",
@@ -20971,16 +21580,199 @@
           "rank": 2,
           "vegan": "no",
           "vegetarian": "no"
+        },
+        {
+          "category": "other",
+          "course": "Sides",
+          "id": "RR-100-I-5D9B8A964",
+          "listing": true,
+          "main": false,
+          "name": "Wild mushrooms",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "dessert",
+          "id": "RR-100-I-85A29DA81",
+          "listing": true,
+          "main": false,
+          "name": "Crème brûlée",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Basque deviled crab baked in its shell.",
+          "id": "RR-100-I-D9AD3F2FE",
+          "listing": true,
+          "main": false,
+          "name": "Txangurro",
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "dessert",
+          "id": "RR-100-I-8BD6C77EC",
+          "listing": true,
+          "main": false,
+          "name": "Chocolate mousse, chantilly",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Currants, pistachios and violet mustard.",
+          "id": "RR-100-I-033B6C8F5",
+          "listing": true,
+          "main": false,
+          "name": "Duck rillettes",
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Fava beans, Basque peppers and green garlic.",
+          "id": "RR-100-I-B9F5A5722",
+          "listing": true,
+          "main": false,
+          "name": "Bluefin tuna",
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Artichokes à la barigoule and sugar snap peas.",
+          "id": "RR-100-I-CC5C1181E",
+          "listing": true,
+          "main": false,
+          "name": "Steelhead trout",
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Lobster rice with black trumpet mushrooms.",
+          "id": "RR-100-I-5A8A29016",
+          "listing": true,
+          "main": false,
+          "name": "Maine lobster arroz meloso",
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no"
         }
       ],
       "key": "RR-100",
+      "maxParty": 6,
       "menu": "https://www.chezfifinyc.com/menu",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-28",
       "mixed": false,
       "name": "Chez Fifi",
       "number": 100,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-100-I-2C175491E": 1,
+            "RR-100-I-5AA29E8DE": 1,
+            "RR-100-I-CC5C1181E": 1,
+            "RR-100-I-D9AD3F2FE": 1
+          },
+          "note": "If listed tonight, share the crab, then try steak with fries and trout with vegetables. Finish with fromage blanc ice cream between you.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-100-I-033B6C8F5": 1,
+            "RR-100-I-5AA29E8DE": 2,
+            "RR-100-I-5D9B8A964": 1,
+            "RR-100-I-85A29DA81": 1,
+            "RR-100-I-8BD6C77EC": 1,
+            "RR-100-I-B9F5A5722": 1,
+            "RR-100-I-CC5C1181E": 2
+          },
+          "note": "On the sample menu, start with rillettes and tuna. Pair two steaks and two trout with mushrooms. Share the custard and mousse.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-100-I-033B6C8F5": 1,
+            "RR-100-I-1BE4E18C8": 2,
+            "RR-100-I-2C175491E": 1,
+            "RR-100-I-5AA29E8DE": 3,
+            "RR-100-I-85A29DA81": 1,
+            "RR-100-I-8BD6C77EC": 1,
+            "RR-100-I-B9F5A5722": 1,
+            "RR-100-I-CC5C1181E": 3,
+            "RR-100-I-D9AD3F2FE": 2
+          },
+          "note": "If available, pass the crab, rillettes and tuna before three steaks and three trout. Split two salads and share the desserts in pairs.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "SevenRooms",
       "policy": "https://www.chezfifinyc.com/faq",
       "priced": false,
@@ -20995,6 +21787,7 @@
       },
       "site": "https://www.chezfifinyc.com/",
       "slug": "chez-fifi",
+      "tip": "For a dietary request, contact reservations@chezfifinyc.com before booking. The online menu changes with the season.",
       "website": "https://www.chezfifinyc.com/"
     }
   ]
