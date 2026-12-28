@@ -5478,9 +5478,9 @@
     {
       "area": "SoHo",
       "book": "https://resy.com/cities/new-york-ny/venues/strakers-nyc",
-      "bookingVerified": "2026-12-17",
+      "bookingVerified": "2026-12-28",
       "cuisine": "Modern European",
-      "description": "Modern European cooking on Grand Street in SoHo.",
+      "description": "At the SoHo restaurant on Grand Street, the sample dinner menu runs from chilli-butter flatbreads to wood-roasted fish. Check the day’s dishes before settling on an order.",
       "format": "À la carte",
       "how": "On Resy, set lunch and dinner alerts separately. Holiday events use their own listings.",
       "items": [
@@ -5495,6 +5495,29 @@
           "vegetarian": "no"
         },
         {
+          "category": "other",
+          "course": "Sides",
+          "description": "Brown butter.",
+          "id": "RR-014-I-8F5BE4466",
+          "listing": true,
+          "main": false,
+          "name": "Young potatoes",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Sparkling elixir by the glass.",
+          "id": "RR-014-I-55E438C42",
+          "listing": true,
+          "main": false,
+          "name": "House of Waris – “LOVE” Sparkling Elixir",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
           "category": "meat_seafood",
           "id": "RR-014-I-0A4F94483",
           "main": false,
@@ -5502,16 +5525,206 @@
           "rank": 2,
           "vegan": "no",
           "vegetarian": "no"
+        },
+        {
+          "category": "other",
+          "course": "Sides",
+          "description": "House dressing.",
+          "id": "RR-014-I-F42E9884B",
+          "listing": true,
+          "main": false,
+          "name": "Green leaf salad",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Sparkling rosé by the glass.",
+          "id": "RR-014-I-BD98F663F",
+          "listing": true,
+          "main": false,
+          "name": "French Bloom – “Le Rosé” by Taittinger",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Gremolata and brown butter.",
+          "id": "RR-014-I-69B8925EE",
+          "listing": true,
+          "main": false,
+          "name": "Langoustines",
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "other",
+          "course": "Sides",
+          "description": "Herb yoghurt, pepitas and endive.",
+          "id": "RR-014-I-C4A2525FD",
+          "listing": true,
+          "main": false,
+          "name": "Delica pumpkin",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Pil-pil and Sorana beans.",
+          "id": "RR-014-I-AB3E20A4F",
+          "listing": true,
+          "main": false,
+          "name": "Wood roasted striped bass",
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Lentils and jalapeño verde.",
+          "id": "RR-014-I-29BA504DD",
+          "listing": true,
+          "main": false,
+          "name": "Grilled half chicken",
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Peppercorn sauce.",
+          "id": "RR-014-I-DD5C1CDF0",
+          "listing": true,
+          "main": false,
+          "name": "Grilled beef filet",
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Potato galette, bottarga and lemon.",
+          "id": "RR-014-I-64A95B5CA",
+          "listing": true,
+          "main": false,
+          "name": "Jonah crab",
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no"
         }
       ],
       "key": "RR-014",
       "menu": "https://strakers.nyc/menu.html",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-28",
       "mixed": false,
       "name": "Straker's NYC",
       "number": 14,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-014-I-0A4F94483": 1,
+            "RR-014-I-29BA504DD": 1,
+            "RR-014-I-55E438C42": 1,
+            "RR-014-I-AB3E20A4F": 1,
+            "RR-014-I-BD98F663F": 1
+          },
+          "note": "If available, split the mussel flatbread and order the striped bass and half chicken. Beans and lentils come with the mains.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-014-I-0A4F94483": 1,
+            "RR-014-I-29BA504DD": 1,
+            "RR-014-I-55E438C42": 3,
+            "RR-014-I-69B8925EE": 1,
+            "RR-014-I-8F5BE4466": 1,
+            "RR-014-I-AB3E20A4F": 2,
+            "RR-014-I-BD98F663F": 1,
+            "RR-014-I-DD5C1CDF0": 1,
+            "RR-014-I-F42E9884B": 1
+          },
+          "note": "Start with flatbread and langoustines. Follow with two bass, one filet and one half chicken. Share potatoes and leaves.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "None",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": true,
+          "lines": {
+            "RR-014-I-0A4F94483": 2,
+            "RR-014-I-29BA504DD": 2,
+            "RR-014-I-55E438C42": 2,
+            "RR-014-I-64A95B5CA": 2,
+            "RR-014-I-69B8925EE": 1,
+            "RR-014-I-8F5BE4466": 2,
+            "RR-014-I-AB3E20A4F": 2,
+            "RR-014-I-BD98F663F": 4,
+            "RR-014-I-C4A2525FD": 1,
+            "RR-014-I-DD5C1CDF0": 2
+          },
+          "note": "Set a flatbread and crab galette at each end, with langoustines between them. Choose two portions of each main and pass the vegetables.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0.2,
+          "serviceTaxable": false,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "Resy",
       "policy": "https://resy.com/cities/new-york-ny/venues/strakers-nyc",
       "priced": false,
@@ -5525,7 +5738,8 @@
         "weekday": null
       },
       "site": "https://strakers.nyc/",
-      "slug": "strakers-nyc"
+      "slug": "strakers-nyc",
+      "tip": "The New York menu lists a 20% automatic gratuity for six or more. The drinks below are from the nonalcoholic section of the by-the-glass list."
     },
     {
       "area": "East Village",
@@ -12923,43 +13137,258 @@
     {
       "area": "SoHo",
       "book": "https://resy.com/cities/new-york-ny/venues/raoulsrestaurant",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-28",
       "cuisine": "French",
-      "description": "A French dining room in SoHo. The restaurant posts its dinner menu separately.",
+      "description": "At this Prince Street bistro, the au poivre sauce comes with a steak and hand-cut fries in the dining room. The dinner burger is a separate bar ritual.",
       "format": "À la carte",
-      "how": "Book or modify your table through Resy. The restaurant does not manage reservations in person.",
+      "how": "Book on Resy up to eight guests. Confirm dinner before 3 pm that day. Tables are held for 15 minutes. No-shows and cancellations within 12 hours cost $50 per guest.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
+          "description": "Jambalaya risotto, andouille sausage and charred scallion.",
           "id": "RR-049-I-0B6473792",
           "main": false,
           "name": "Organic Roast Chicken",
+          "price": 38,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
         },
         {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Sides",
+          "description": "Farm greens and herbs.",
+          "id": "RR-049-I-ECF3D2F60",
+          "listing": true,
+          "main": false,
+          "name": "Warm Goat Cheese Salad",
+          "price": 24,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
           "category": "meat_seafood",
+          "description": "Charred corn and Fresno chili rémoulade.",
           "id": "RR-049-I-5896EC236",
           "main": false,
           "name": "Jumbo Lump Crab Beignets",
+          "price": 27,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Sides",
+          "description": "Raoul’s dressing.",
+          "id": "RR-049-I-BAD1F4735",
+          "listing": true,
+          "main": false,
+          "name": "Artichoke Vinaigrette",
+          "price": 24,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Pepper steak with hand-cut pommes frites.",
+          "essential": true,
+          "id": "RR-049-I-AAB3E3B73",
+          "main": false,
+          "name": "Steak Prime Naturel au Poivre",
+          "price": 64,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Sides",
+          "id": "RR-049-I-086CB8765",
+          "listing": true,
+          "main": false,
+          "name": "Baby Spinach",
+          "price": 14,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Haricots verts and sunchoke purée.",
+          "id": "RR-049-I-387B9A535",
+          "listing": true,
+          "main": false,
+          "name": "Wild Dover Sole “Amandine”",
+          "price": 68,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Cornichon salad, croutons and quail egg.",
+          "id": "RR-049-I-643FB7D77",
+          "listing": true,
+          "main": false,
+          "name": "Steak Tartare",
+          "price": 28,
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "White wine, saffron, crème fraîche and breadcrumbs.",
+          "id": "RR-049-I-B75B3F05C",
+          "listing": true,
+          "main": false,
+          "name": "Bangs Island Mussel Gratin",
+          "price": 27,
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Pickled radish and violet mustard.",
+          "id": "RR-049-I-6F6D84C45",
+          "listing": true,
+          "main": false,
+          "name": "Heirloom Pork Rillettes",
+          "price": 24,
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
         }
       ],
       "key": "RR-049",
-      "menu": "https://raouls.com/",
-      "menuChecked": "2026-12-15",
+      "maxParty": 8,
+      "menu": "https://raouls.com/menu",
+      "menuChecked": "2026-12-28",
       "menuLabel": "All menus",
       "mixed": false,
       "name": "Raoul's",
       "number": 49,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-049-I-387B9A535": 1,
+            "RR-049-I-5896EC236": 1,
+            "RR-049-I-AAB3E3B73": 1
+          },
+          "note": "Share the crab beignets. The steak comes with fries and the sole with beans and sunchoke purée, so skip a separate side.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-049-I-0B6473792": 1,
+            "RR-049-I-387B9A535": 1,
+            "RR-049-I-643FB7D77": 1,
+            "RR-049-I-AAB3E3B73": 2,
+            "RR-049-I-B75B3F05C": 1,
+            "RR-049-I-BAD1F4735": 1
+          },
+          "note": "Pass the gratin, tartare and artichoke before two steaks, one roast chicken and one sole. The chicken comes with risotto.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-049-I-086CB8765": 1,
+            "RR-049-I-0B6473792": 2,
+            "RR-049-I-387B9A535": 1,
+            "RR-049-I-5896EC236": 2,
+            "RR-049-I-6F6D84C45": 1,
+            "RR-049-I-AAB3E3B73": 3,
+            "RR-049-I-ECF3D2F60": 1
+          },
+          "note": "Start with beignets at both ends, then pass the rillettes and salad. Three steaks cover half the table, with chicken and sole for the rest.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "Resy",
       "policy": "https://raouls.com/",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": 30,
@@ -12971,6 +13400,7 @@
       },
       "site": "https://raouls.com/",
       "slug": "raouls",
+      "tip": "For the dinner burger, join the first-come bar line. Raoul’s serves only 12 at dinner, all at the bar.",
       "website": "https://raouls.com/"
     },
     {
@@ -18567,44 +18997,311 @@
     {
       "area": "Greenwich Village",
       "book": "https://www.sevenrooms.com/explore/goldensteeratonefifth/reservations/create/search/",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-28",
       "cuisine": "Steakhouse",
-      "description": "The New York location of Golden Steer at One Fifth Avenue. It has its own reservation book.",
+      "description": "The New York dining room at One Fifth serves prime rib in two cuts. These orders use the 14-ounce English cut and leave room for tableside flambé.",
       "family": "American",
       "format": "À la carte",
-      "how": "Use the One Fifth location. Arrive together. The restaurant holds a table for 15 minutes and asks for 48 hours’ notice to cancel.",
+      "how": "Choose One Fifth in New York. Arrive together within the 15-minute grace period. No-shows and cancellations within 48 hours may cost $75 per guest.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
+          "description": "English cut, 14 ounces.",
           "id": "RR-085-I-3DE6035EA",
           "main": false,
           "name": "Prime Rib of Beef",
+          "price": 85,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
         },
         {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Sides",
+          "description": "Calabrian chili and garlic.",
+          "id": "RR-085-I-ACEFD5651",
+          "listing": true,
+          "main": false,
+          "name": "Tenderstem Broccolini",
+          "price": 18,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Dark rum and brown sugar flambéed tableside over vanilla ice cream.",
+          "id": "RR-085-I-24D676735",
+          "listing": true,
+          "main": false,
+          "name": "Bananas Foster",
+          "price": 26,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
           "category": "meat_seafood",
+          "description": "Two chops with glazed quince and mint jelly.",
           "id": "RR-085-I-6B4D5C0B7",
           "main": false,
           "name": "Double-cut lamb chops",
+          "price": 86,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Sides",
+          "id": "RR-085-I-0763BBB59",
+          "listing": true,
+          "main": false,
+          "name": "Whipped Potatoes",
+          "price": 17,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Five chocolate layers, ganache, hazelnut praline and espresso caramel.",
+          "id": "RR-085-I-52EA8510C",
+          "listing": true,
+          "main": false,
+          "name": "Casino Royale Cake",
+          "price": 22,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Garlic butter.",
+          "id": "RR-085-I-19D0E5B7F",
+          "listing": true,
+          "main": false,
+          "name": "Shrimp de Jonghe",
+          "price": 34,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Sides",
+          "description": "Marcona almond and sage breadcrumbs.",
+          "id": "RR-085-I-B27DA3F62",
+          "listing": true,
+          "main": false,
+          "name": "Butternut Squash",
+          "price": 18,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Cherries flambéed with cherry liqueur over vanilla ice cream.",
+          "id": "RR-085-I-1E22E86F1",
+          "listing": true,
+          "main": false,
+          "name": "Cherries Jubilee",
+          "price": 26,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Bowtie rémoulade and sweet peppers.",
+          "id": "RR-085-I-6D43CF521",
+          "listing": true,
+          "main": false,
+          "name": "Baked Crab Cake",
+          "price": 32,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "An eight-ounce cut.",
+          "id": "RR-085-I-1C08C7085",
+          "listing": true,
+          "main": false,
+          "name": "Petite Filet Mignon",
+          "price": 79,
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Chicken breast with porcini and Marsala reduction.",
+          "id": "RR-085-I-F68DFBC9C",
+          "listing": true,
+          "main": false,
+          "name": "Chicken Hunter Style",
+          "price": 42,
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Creamed spinach, hollandaise and bacon.",
+          "id": "RR-085-I-5E2C44971",
+          "listing": true,
+          "main": false,
+          "name": "Oysters Rockefeller",
+          "price": 29,
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-28"
         }
       ],
       "key": "RR-085",
       "menu": "https://goldensteer.com/pages/new-york#idmenu-navigation",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-28",
       "mixed": false,
       "name": "Golden Steer Steakhouse NYC",
       "number": 85,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-085-I-19D0E5B7F": 1,
+            "RR-085-I-1C08C7085": 1,
+            "RR-085-I-24D676735": 1,
+            "RR-085-I-3DE6035EA": 1,
+            "RR-085-I-ACEFD5651": 1
+          },
+          "note": "Share the garlic shrimp. Pair the 14-ounce prime rib with a smaller filet, then split the broccolini and bananas Foster.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-085-I-0763BBB59": 1,
+            "RR-085-I-19D0E5B7F": 1,
+            "RR-085-I-1E22E86F1": 1,
+            "RR-085-I-3DE6035EA": 2,
+            "RR-085-I-52EA8510C": 1,
+            "RR-085-I-6B4D5C0B7": 1,
+            "RR-085-I-6D43CF521": 1,
+            "RR-085-I-ACEFD5651": 1,
+            "RR-085-I-F68DFBC9C": 1
+          },
+          "note": "Start with crab and shrimp. Two guests take prime rib, the others lamb and chicken. Pass the sides and split the cherries and chocolate cake.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-085-I-0763BBB59": 1,
+            "RR-085-I-19D0E5B7F": 2,
+            "RR-085-I-1C08C7085": 2,
+            "RR-085-I-1E22E86F1": 1,
+            "RR-085-I-24D676735": 1,
+            "RR-085-I-3DE6035EA": 2,
+            "RR-085-I-52EA8510C": 1,
+            "RR-085-I-5E2C44971": 1,
+            "RR-085-I-6B4D5C0B7": 1,
+            "RR-085-I-6D43CF521": 1,
+            "RR-085-I-ACEFD5651": 2,
+            "RR-085-I-B27DA3F62": 1,
+            "RR-085-I-F68DFBC9C": 1
+          },
+          "note": "Place shrimp at both ends with oysters and crab between them. Four beef cuts, one chicken and one lamb give everyone a main. Share four sides and three desserts.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "phone": "tel:+16468461487",
       "platform": "SevenRooms",
       "policy": "https://goldensteer.com/pages/reservations",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": null,
@@ -18616,6 +19313,7 @@
       },
       "site": "https://goldensteer.com/pages/new-york",
       "slug": "golden-steer-steakhouse-nyc",
+      "tip": "Choose the dining room for tableside Caesar salad. It requires at least two orders for tableside preparation and is served without the presentation in the lounge.",
       "website": "https://goldensteer.com/pages/new-york"
     },
     {
