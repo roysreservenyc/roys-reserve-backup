@@ -10903,17 +10903,17 @@
     {
       "area": "Lower East Side",
       "book": "https://resy.com/cities/new-york-ny/venues/double-chicken-please",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-29",
       "cuisine": "Cocktail bar",
-      "description": "A Lower East Side cocktail bar with separate food and drink lists.",
+      "description": "In The Coop, Cold Pizza comes in a glass. Order a fried chicken sandwich alongside it. Free Range has a separate cocktail list.",
       "diet": "The bar lists one substantial plant-based sandwich, with sesame, peanut butter and crispy shallots.",
       "dietType": "Limited",
       "format": "Cocktail bar",
-      "how": "More than 80% of seats in The Coop go to walk-ins. Reservations last two hours. Arrive together.",
+      "how": "Over 80% of The Coop is for walk-ins. Resy seats complete parties for two hours and holds tables for ten minutes. The $2.50 booking fee per guest is nonrefundable and does not count toward the bill. For seven or eight, ask the bar to expand a booking for six.",
       "items": [
         {
           "category": "meat_seafood",
-          "description": "Ginger, white pepper and five-spice. Choose a dipping sauce when you order.",
+          "description": "Ginger, white pepper and five-spice. Dipping sauce costs extra.",
           "id": "RR-038-I-A02AB67AE",
           "main": false,
           "name": "Popcorn Chicken",
@@ -10991,16 +10991,556 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Ask for the mocktail version in The Coop.",
+          "id": "RR-038-I-B149EBD43",
+          "listing": true,
+          "main": false,
+          "name": "Key Lime Pie · mocktail",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Buttermilk fried chicken with hot honey and Thai basil.",
+          "essential": true,
+          "id": "RR-038-I-51A826FFB",
+          "main": false,
+          "name": "Hot Honey Fried Chicken",
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "cocktail",
+          "description": "Gin, stone fruit, winter melon, sweet cream, lime and egg white.",
+          "id": "RR-038-I-599463D6A",
+          "listing": true,
+          "main": false,
+          "name": "Key Lime Pie",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Fried chicken on brioche with salted egg yolk and dried shrimp.",
+          "id": "RR-038-I-873857B11",
+          "listing": true,
+          "main": false,
+          "name": "Salted Egg Yolk Fried Chicken",
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "cocktail",
+          "description": "Rum with mango, sticky rice pu’er, wakame, cold brew and coconut.",
+          "id": "RR-038-I-FFF3B8FA2",
+          "listing": true,
+          "main": false,
+          "name": "Mango Sticky Rice",
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Ruby port, shallots and coffee butter with toasted sourdough and hot honey.",
+          "id": "RR-038-I-EC4D5D927",
+          "listing": true,
+          "main": false,
+          "name": "Chicken Liver Mousse",
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no"
         }
       ],
       "key": "RR-038",
+      "maxParty": 6,
       "menu": "https://doublechickenplease.com/pages/accessible-menus",
-      "menuChecked": "2026-12-16",
-      "mixed": false,
+      "menuChecked": "2026-12-29",
+      "mixed": true,
       "name": "Double Chicken Please",
       "number": 38,
-      "ordered": false,
-      "orders": [],
+      "ordered": true,
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-038-I-180164395": 1,
+            "RR-038-I-2F498B207": 1,
+            "RR-038-I-51A826FFB": 1,
+            "RR-038-I-64941B313": 1,
+            "RR-038-I-873857B11": 1,
+            "RR-038-I-CCCFA620D": 1
+          },
+          "note": "Take one stuffed wing each, then split the two sandwiches to try both. Share the oolong pudding.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-038-I-2F498B207": 1,
+            "RR-038-I-51A826FFB": 2,
+            "RR-038-I-64941B313": 1,
+            "RR-038-I-7DF65F22C": 1,
+            "RR-038-I-873857B11": 2,
+            "RR-038-I-A02AB67AE": 1,
+            "RR-038-I-B149EBD43": 1,
+            "RR-038-I-CCCFA620D": 1,
+            "RR-038-I-E81FB040B": 1
+          },
+          "note": "Put popcorn chicken in the middle and allow one sandwich each. Split both desserts.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-038-I-180164395": 3,
+            "RR-038-I-2F498B207": 1,
+            "RR-038-I-51A826FFB": 4,
+            "RR-038-I-64941B313": 2,
+            "RR-038-I-7DF65F22C": 1,
+            "RR-038-I-873857B11": 2,
+            "RR-038-I-B149EBD43": 1,
+            "RR-038-I-CCCFA620D": 1,
+            "RR-038-I-E81FB040B": 2,
+            "RR-038-I-FFF3B8FA2": 1
+          },
+          "note": "Three pairs of wings give everyone one. Follow with a sandwich each and split dessert in pairs.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-038-I-2F498B207": 1,
+            "RR-038-I-51A826FFB": 1,
+            "RR-038-I-64941B313": 1,
+            "RR-038-I-89CAEA98A": 1
+          },
+          "note": "One tofu sandwich per vegetarian guest and one chicken sandwich per other guest. Keep the sandwiches separate.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 1
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-038-I-89CAEA98A": 2
+          },
+          "note": "One vegan tofu sandwich each. This is the only confirmed plant-based main, so the order stops there.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 2
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-038-I-2F498B207": 1,
+            "RR-038-I-51A826FFB": 2,
+            "RR-038-I-64941B313": 1,
+            "RR-038-I-7DF65F22C": 1,
+            "RR-038-I-873857B11": 1,
+            "RR-038-I-89CAEA98A": 1,
+            "RR-038-I-A02AB67AE": 1,
+            "RR-038-I-B149EBD43": 1
+          },
+          "note": "One tofu sandwich per vegetarian guest and one chicken sandwich per other guest. Keep the chicken starter on a separate plate.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 1
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-038-I-180164395": 1,
+            "RR-038-I-2F498B207": 1,
+            "RR-038-I-51A826FFB": 1,
+            "RR-038-I-64941B313": 1,
+            "RR-038-I-7DF65F22C": 1,
+            "RR-038-I-873857B11": 1,
+            "RR-038-I-89CAEA98A": 2,
+            "RR-038-I-B149EBD43": 1
+          },
+          "note": "One tofu sandwich per vegetarian guest and one chicken sandwich per other guest. Keep the chicken starter on a separate plate.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 2
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-038-I-2F498B207": 1,
+            "RR-038-I-51A826FFB": 1,
+            "RR-038-I-64941B313": 1,
+            "RR-038-I-7DF65F22C": 1,
+            "RR-038-I-89CAEA98A": 3,
+            "RR-038-I-B149EBD43": 1
+          },
+          "note": "One tofu sandwich per vegetarian guest and one chicken sandwich per other guest. Keep the sandwiches separate.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 3
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-038-I-89CAEA98A": 4
+          },
+          "note": "One vegan tofu sandwich each. This is the only confirmed plant-based main, so the order stops there.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 4
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-038-I-2F498B207": 1,
+            "RR-038-I-51A826FFB": 3,
+            "RR-038-I-64941B313": 2,
+            "RR-038-I-7DF65F22C": 1,
+            "RR-038-I-873857B11": 2,
+            "RR-038-I-89CAEA98A": 1,
+            "RR-038-I-A02AB67AE": 1,
+            "RR-038-I-B149EBD43": 1,
+            "RR-038-I-FFF3B8FA2": 1
+          },
+          "note": "One tofu sandwich per vegetarian guest and one chicken sandwich per other guest. Keep the chicken starter on a separate plate.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 1
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-038-I-2F498B207": 1,
+            "RR-038-I-51A826FFB": 2,
+            "RR-038-I-64941B313": 2,
+            "RR-038-I-7DF65F22C": 1,
+            "RR-038-I-873857B11": 2,
+            "RR-038-I-89CAEA98A": 2,
+            "RR-038-I-A02AB67AE": 1,
+            "RR-038-I-B149EBD43": 1,
+            "RR-038-I-FFF3B8FA2": 1
+          },
+          "note": "One tofu sandwich per vegetarian guest and one chicken sandwich per other guest. Keep the chicken starter on a separate plate.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 2
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-038-I-2F498B207": 1,
+            "RR-038-I-51A826FFB": 2,
+            "RR-038-I-64941B313": 2,
+            "RR-038-I-7DF65F22C": 1,
+            "RR-038-I-873857B11": 1,
+            "RR-038-I-89CAEA98A": 3,
+            "RR-038-I-A02AB67AE": 1,
+            "RR-038-I-B149EBD43": 1,
+            "RR-038-I-FFF3B8FA2": 1
+          },
+          "note": "One tofu sandwich per vegetarian guest and one chicken sandwich per other guest. Keep the chicken starter on a separate plate.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 3
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-038-I-180164395": 1,
+            "RR-038-I-2F498B207": 1,
+            "RR-038-I-51A826FFB": 1,
+            "RR-038-I-64941B313": 2,
+            "RR-038-I-7DF65F22C": 1,
+            "RR-038-I-873857B11": 1,
+            "RR-038-I-89CAEA98A": 4,
+            "RR-038-I-B149EBD43": 1,
+            "RR-038-I-FFF3B8FA2": 1
+          },
+          "note": "One tofu sandwich per vegetarian guest and one chicken sandwich per other guest. Keep the chicken starter on a separate plate.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 4
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-038-I-2F498B207": 1,
+            "RR-038-I-51A826FFB": 1,
+            "RR-038-I-64941B313": 2,
+            "RR-038-I-7DF65F22C": 1,
+            "RR-038-I-89CAEA98A": 5,
+            "RR-038-I-B149EBD43": 1,
+            "RR-038-I-FFF3B8FA2": 1
+          },
+          "note": "One tofu sandwich per vegetarian guest and one chicken sandwich per other guest. Keep the sandwiches separate.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 5
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-038-I-89CAEA98A": 6
+          },
+          "note": "One vegan tofu sandwich each. This is the only confirmed plant-based main, so the order stops there.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 6
+        }
+      ],
       "platform": "Resy",
       "policy": "https://resy.com/cities/new-york-ny/venues/double-chicken-please",
       "priced": false,
@@ -11014,7 +11554,8 @@
         "weekday": null
       },
       "site": "https://doublechickenplease.com/",
-      "slug": "double-chicken-please"
+      "slug": "double-chicken-please",
+      "tip": "The Coop offers Japanese Cold Noodle and Key Lime Pie as mocktails on request. Their separate prices aren’t listed. The pudding contains whisky and the ice cream sandwich contains port."
     },
     {
       "area": "Lower East Side",
@@ -18888,96 +19429,249 @@
     },
     {
       "area": "Upper East Side",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-29",
       "cuisine": "Cocktail bar",
-      "description": "A cocktail bar inside the Carlyle on the Upper East Side.",
-      "diet": "Onion rings and a vegan cookie plate suit a drink at the bar.",
+      "description": "The piano starts at 5:30 pm beneath Ludwig Bemelmans’ murals at The Carlyle. The jazz trio takes over at 9 pm.",
+      "diet": "The onion rings and both kinds of fries are vegetarian. The cookie plate is vegan. These are snacks and dessert, with no confirmed vegetarian main.",
       "dietType": "Limited",
       "format": "Cocktail bar",
-      "how": "Most tables go to walk-ins. The Carlyle advises allowing one to two hours at peak live music times. A small allocation is held for eligible cardholders.",
+      "how": "Mostly walk-in. Allow one to two hours at peak music times. A few tables are reserved for Amex Global Dining Access. From 5:30 pm, add a cover per guest of $20–25 at the bar or $25–35 at tables, depending on the artist.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
+          "description": "Onion marmalade, cheddar and green peppercorn aioli.",
           "id": "RR-073-I-B34BEEAD7",
           "main": false,
           "name": "Prime Aged Beef Sliders",
+          "price": 34,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per glass",
           "category": "cocktail",
+          "description": "Gin, vodka and Cocchi Americano.",
           "id": "RR-073-I-88CDEC44C",
           "main": false,
           "name": "Madeline's Vesper",
+          "price": 32,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per glass",
           "category": "mocktail",
-          "description": "A tequila alternative with blood orange, lime and soda.",
+          "description": "Tequila alternative with lime, blood orange and soda.",
           "id": "RR-073-I-B3CCA57DF",
           "main": false,
           "name": "Pepito “The Bad Hat”",
+          "price": 28,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per item",
           "category": "vegetarian",
-          "description": "Crisp onion rings with mango barbecue sauce.",
+          "description": "Served with mango barbecue sauce.",
           "id": "RR-073-I-E5381A9AD",
           "listing": true,
           "main": false,
           "name": "Zesty Beer Batter Onion Rings",
+          "price": 23,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "as_served"
+          "vegetarian": "as_served",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per item",
           "category": "dessert",
-          "description": "Double chocolate chip and vanilla funfetti.",
+          "description": "Vegan double chocolate chip and vanilla funfetti cookies.",
           "id": "RR-073-I-53D27631C",
           "listing": true,
           "main": false,
           "name": "Cookie Plate",
+          "price": 24,
           "rank": 1,
           "vegan": "as_served",
-          "vegetarian": "as_served"
+          "vegetarian": "as_served",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per item",
           "category": "meat_seafood",
+          "description": "Cheddar, red onion and special sauce on brioche, with salad or fries.",
           "id": "RR-073-I-621129952",
           "main": false,
           "name": "Carlyle Burger",
+          "price": 39,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per item",
+          "category": "vegetarian",
+          "description": "A separate side, also offered with the burger.",
+          "id": "RR-073-I-BA50B25BD",
+          "listing": true,
+          "main": false,
+          "name": "French Fries",
+          "price": 18,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "as_served",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
           "category": "cocktail",
+          "description": "Rum, sweet vermouth, cherry liqueur and two kinds of bitters.",
           "id": "RR-073-I-096289361",
           "main": false,
           "name": "Bobby's Manhattan",
+          "price": 34,
           "rank": 2,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per glass",
           "category": "mocktail",
-          "description": "Nonalcoholic vermouth, a gin alternative and verjus.",
+          "description": "Nonalcoholic vermouth and gin alternative with verjus and cucumber-lavender bitters.",
           "id": "RR-073-I-BEA3A5837",
           "main": false,
           "name": "Two Straight Lines",
+          "price": 26,
           "rank": 2,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Mixed berries and sour cream.",
+          "id": "RR-073-I-99DDA36E8",
+          "listing": true,
+          "main": false,
+          "name": "NY Cheesecake",
+          "price": 24,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "vegetarian",
+          "id": "RR-073-I-82774E9C2",
+          "listing": true,
+          "main": false,
+          "name": "Truffle Fries",
+          "price": 26,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "as_served",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Spicy andouille and brown mustard.",
+          "id": "RR-073-I-09805DCC1",
+          "listing": true,
+          "main": false,
+          "name": "House-Made Pigs in a Blanket",
+          "price": 29,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Ginger beer, lime, verjus and lemon-thyme foam.",
+          "id": "RR-073-I-E1B30400B",
+          "listing": true,
+          "main": false,
+          "name": "Ginger Highball",
+          "price": 26,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Cucumber-infused gin, dry vermouth, yellow Chartreuse and tarragon oil.",
+          "id": "RR-073-I-409E10FE3",
+          "listing": true,
+          "main": false,
+          "name": "Bemelmans Confidential",
+          "price": 34,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Six oysters with seasonal mignonette and brandy cocktail sauce.",
+          "id": "RR-073-I-B041168A5",
+          "listing": true,
+          "main": false,
+          "name": "Half Dozen Blue Point Oysters",
+          "price": 43,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Aged rum, lime, mint and bitters topped with Champagne.",
+          "id": "RR-073-I-38A06DE00",
+          "listing": true,
+          "main": false,
+          "name": "Old Cuban",
+          "price": 31,
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Hand-cut filet mignon with potato chips.",
+          "id": "RR-073-I-DB5BBC4C1",
+          "listing": true,
+          "main": false,
+          "name": "Steak Tartare",
+          "price": 63,
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "key": "RR-073",
       "menu": "https://www.rosewoodhotels.com/en/the-carlyle-new-york/dining/bemelmans-bar/bemelmans-bar-dining-menu",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-29",
       "mixed": false,
       "name": "Bemelmans Bar",
       "number": 73,
@@ -18985,7 +19679,7 @@
       "orders": [],
       "platform": "Walk-in",
       "policy": "https://www.rosewoodhotels.com/en/the-carlyle-new-york/faq",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": null,
@@ -18997,67 +19691,240 @@
       },
       "site": "https://www.rosewoodhotels.com/en/the-carlyle-new-york/dining/bemelmans-bar",
       "slug": "bemelmans-bar",
+      "tip": "For two, split the beef sliders and onion rings with a Vesper or a zero-proof Ginger Highball. The hotel asks guests to skip shorts and athletic sneakers.",
       "website": "https://www.rosewoodhotels.com/en/the-carlyle-new-york/dining/bemelmans-bar"
     },
     {
       "area": "Lower East Side",
       "book": "https://www.barcontra.com/reservations",
-      "bookingVerified": "2026-12-17",
+      "bookingVerified": "2026-12-29",
       "cuisine": "Cocktail bar",
-      "description": "A Lower East Side cocktail bar with a short food menu.",
+      "description": "Bar Contra on Orchard Street divides its cocktails into carbonated, shaken and stirred drinks. There’s a short menu of small plates, too.",
       "format": "Cocktail bar",
-      "how": "Use the reservation form on Bar Contra’s website. Choose a date, time and party size.",
+      "how": "Choose your party size, date and time on the restaurant’s booking page. The bar opens at 5:30 pm Monday through Saturday and closes on Sundays.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
+          "description": "Bayley Hazen cheese, pork sausage and scallion.",
           "id": "RR-074-I-6682C83CD",
           "main": false,
           "name": "Chicken Wings",
+          "price": 17,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Bar snacks",
+          "description": "Served with cultured wakame butter.",
+          "id": "RR-074-I-30F2CCBA0",
+          "main": false,
+          "name": "Celeriac Crumpet",
+          "price": 9,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
           "category": "dessert",
+          "description": "Potato chip ice cream, whipped mandarin and cheesecake sabayon.",
           "id": "RR-074-I-003338A1D",
           "main": false,
           "name": "Sundae",
+          "price": 16,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per glass",
           "category": "cocktail",
+          "description": "Umeboshi tequila and lime.",
           "id": "RR-074-I-BA698C868",
           "main": false,
           "name": "Saltair",
+          "price": 21,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per glass",
           "category": "mocktail",
           "description": "Schisandra, juniper, Buddha’s hand and myrrh.",
           "id": "RR-074-I-1C24B6FF3",
           "main": false,
           "name": "Schisandra",
+          "price": 21,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per item",
           "category": "meat_seafood",
+          "description": "Pimentón oil, smoked cheddar and Brazil nuts.",
           "id": "RR-074-I-A2840BD4C",
           "main": false,
           "name": "Beef Tartare",
+          "price": 20,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Bar snacks",
+          "description": "Truffle and mushroom sauce with chives.",
+          "id": "RR-074-I-2E4D55F15",
+          "listing": true,
+          "main": false,
+          "name": "Comte Tart",
+          "price": 18,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Popcorn parfait, chocolate pudding, caramel and peanuts.",
+          "id": "RR-074-I-1A2A99C8B",
+          "listing": true,
+          "main": false,
+          "name": "Frozen Popcorn",
+          "price": 16,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Pear, woodruff and saline.",
+          "id": "RR-074-I-7041AA441",
+          "listing": true,
+          "main": false,
+          "name": "PearFecto!",
+          "price": 21,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Ginger, turmeric and galangal spirit with gin and lime.",
+          "id": "RR-074-I-8360F366D",
+          "main": false,
+          "name": "Firefly Mule",
+          "price": 21,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Nduja, sofrito glaze and lemon.",
+          "id": "RR-074-I-59ACFA5AE",
+          "listing": true,
+          "main": false,
+          "name": "Grilled Bangs Island Mussels",
+          "price": 14,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Rhubarb, marigold and pomegranate.",
+          "id": "RR-074-I-C2E4F27ED",
+          "listing": true,
+          "main": false,
+          "name": "Green Bean BS",
+          "price": 21,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Tequila, mandarin, orange liqueur and wormwood.",
+          "id": "RR-074-I-8078B8D40",
+          "main": false,
+          "name": "Candarin Orange",
+          "price": 21,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Potato crisps, coffee and raw shaved onion.",
+          "id": "RR-074-I-53B75AB7E",
+          "listing": true,
+          "main": false,
+          "name": "Tuna Mayo",
+          "price": 17,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "White rum, mezcal, blanc vermouth and strawberry.",
+          "id": "RR-074-I-46E5507AE",
+          "listing": true,
+          "main": false,
+          "name": "Fantasy Island",
+          "price": 21,
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Masa batter, shiso and walnut condiment.",
+          "id": "RR-074-I-1662BBFC1",
+          "listing": true,
+          "main": false,
+          "name": "Maine Scallop",
+          "price": 14,
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "key": "RR-074",
       "menu": "https://www.barcontra.com/menu",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-29",
       "mixed": false,
       "name": "Bar Contra",
       "number": 74,
@@ -19065,7 +19932,7 @@
       "orders": [],
       "platform": "Restaurant",
       "policy": "https://www.barcontra.com/reservations",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": null,
@@ -19077,6 +19944,7 @@
       },
       "site": "https://www.barcontra.com/",
       "slug": "bar-contra",
+      "tip": "For two, start with the Saltair or a zero-proof Schisandra. Split the celeriac crumpet and chicken wings, then a sundae. Treat this as a round of drinks and snacks.",
       "website": "https://www.barcontra.com/"
     },
     {

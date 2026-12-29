@@ -105,3 +105,25 @@ test('shared units, zero, incomplete menus, variants, service, tax and gratuity'
  const counter=venue(8).items.find(i=>i.price===425)
  assert.equal(checkCost([counter],{[counter.id]:1},4,rates).subtotal,170000)
 })
+
+test('cocktail bars keep menu pricing separate from dinner estimates and dietary claims',()=>{
+ for(const id of [73,74]){
+  const r=venue(id)
+  assert.equal(r.format,'Cocktail bar')
+  assert(r.priced && r.items.every(i=>Number.isFinite(i.price)&&i.verifiedAt))
+  assert.equal(r.orders.length,0)
+  assert.equal(r.items.filter(i=>i.category==='mocktail').length,3)
+ }
+ assert.equal(venue(74).items.find(i=>i.name==='Celeriac Crumpet').vegetarian,'unknown')
+ assert.equal(venue(73).items.find(i=>i.name==='Cookie Plate').vegan,'as_served')
+ const coop=venue(38)
+ assert(!coop.priced)
+ assert.equal(coop.orders.length,15)
+ for(const order of coop.orders){
+  const count=cat=>coop.items.filter(i=>i.category===cat).reduce((sum,i)=>sum+(order.lines[i.id]||0),0)
+  assert.equal(count('vegetarian'),order.veg)
+  const sandwiches=coop.items.filter(i=>i.name.endsWith('Fried Chicken'))
+  assert.equal(sandwiches.reduce((sum,i)=>sum+(order.lines[i.id]||0),0),order.size-order.veg)
+  assert.equal(order.booking,2.5)
+ }
+})
