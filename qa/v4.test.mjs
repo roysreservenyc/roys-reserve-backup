@@ -156,8 +156,15 @@ test('shared drafts round-trip all approved combinations and reprice from the re
  let count=0
  for(const r of all)for(const o of r.orders){
   const draft={...o.lines}
-  const id=Object.keys(draft)[0]
-  draft[id]++
+  const ids=Object.keys(draft)
+  const perGuest=id=>r.items.find(i=>i.id===id).basis==='Per person'
+  for(const fixed of ids.filter(perGuest)){
+   assert.equal(draft[fixed],1)
+   const invalid=orderFragment(r,o,{...draft,[fixed]:2},rates,asOf)
+   assert(readOrder(invalid,r,rates,asOf).issue)
+  }
+  const id=ids.find(key=>!perGuest(key))??ids[0]
+  if(!perGuest(id))draft[id]++
   const link=orderFragment(r,o,draft,rates,asOf)
   assert(link.length<=2400)
   const result=readOrder(link,r,rates,asOf)

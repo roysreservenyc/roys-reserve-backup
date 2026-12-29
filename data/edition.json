@@ -4075,106 +4075,277 @@
     {
       "area": "Flatiron",
       "book": "https://resy.com/cities/new-york-ny/venues/cote-nyc",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-29",
       "cuisine": "Korean BBQ",
       "description": "Choose individual cuts at this Flatiron Korean barbecue restaurant, share a four-cut set, or book the longer steak omakase.",
       "diet": "The shared set includes beef bone consommé. Check the stocks and accompaniments separately before planning a vegetarian meal.",
       "format": "Choice of menus",
-      "how": "For two to six, use Resy or call (212) 401-7886 from noon to 10 pm New York time. Walk-ins depend on last-minute cancellations. Arrive together.",
+      "how": "Grill tables are designed for four or more. For seven or more, contact events. For two to six, book on Resy or call (212) 401-7886 from noon to 10 pm. No-shows and cancellations within 24 hours cost $50 per guest.",
       "items": [
         {
+          "basis": "Per person",
           "category": "meat_seafood",
-          "description": "Four cuts of beef with Korean accompaniments. The set includes beef bone consommé.",
+          "description": "Four cuts of beef, beef consommé, egg soufflé, stews, rice and vanilla soft serve with soy sauce caramel.",
           "id": "RR-010-I-0228D50B8",
           "main": false,
           "name": "Butcher's Feast",
+          "price": 84,
           "rank": 1,
           "serves": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per glass",
           "category": "cocktail",
-          "description": "Japanese whisky with orange and aromatic bitters.",
+          "description": "Toki whisky, oleo-saccharum and bitters.",
           "id": "RR-010-I-CE4C7715F",
           "main": false,
           "name": "COTE Fashioned",
+          "price": 23,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per glass",
           "category": "mocktail",
           "description": "Coconut water, Earl Grey, raspberry and lemon.",
           "id": "RR-010-I-C49CE132E",
           "main": false,
           "name": "Finesse",
+          "price": 16,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
         },
         {
-          "category": "dessert",
-          "description": "Included in the Butcher’s Feast.",
-          "id": "RR-010-I-89BA0F202",
-          "main": false,
-          "name": "Vanilla Soft Serve with soy sauce caramel",
-          "rank": 1,
-          "vegan": "unknown",
-          "vegetarian": "unknown"
-        },
-        {
+          "basis": "Per person",
           "category": "meat_seafood",
-          "description": "A separate tasting menu, priced per guest.",
+          "description": "A separate tasting menu. The optional Grand Tour wine pairing is $110 per person.",
           "id": "RR-010-I-AA0A23EAD",
           "main": false,
           "name": "Steak Omakase",
+          "price": 225,
           "rank": 2,
           "serves": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per glass",
           "category": "cocktail",
           "description": "Rye and bourbon with Barolo Chinato and Bénédictine.",
           "id": "RR-010-I-651064408",
           "main": false,
           "name": "Flatiron Manhattan",
+          "price": 30,
           "rank": 2,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Fuji apple and rice with citrus and cinnamon.",
+          "id": "RR-010-I-D4E7BA214",
+          "listing": true,
+          "main": false,
+          "name": "Frost",
+          "price": 17,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
           "category": "meat_seafood",
+          "description": "An à la carte cut available separately from the feast.",
           "id": "RR-010-I-2E9E7C4E0",
           "main": false,
           "name": "COTE Galbi",
+          "price": 64,
           "rank": 3,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "A choice of Haku vodka or Sipsmith gin.",
+          "id": "RR-010-I-6A5B878DD",
+          "listing": true,
+          "main": false,
+          "name": "Proper Martini",
+          "price": 23,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Ume plum or mandora orange with citrus.",
+          "id": "RR-010-I-312C2DC14",
+          "listing": true,
+          "main": false,
+          "name": "Aplós Spritz",
+          "price": 15,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Grass-fed top round with pear and crisp tendon puffs.",
+          "id": "RR-010-I-FD440E5F3",
+          "listing": true,
+          "main": false,
+          "name": "Steak Tartare",
+          "price": 29,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Ice-chilled. One oyster, without toppings.",
+          "id": "RR-010-I-89C0F1009",
+          "listing": true,
+          "main": false,
+          "name": "East/West Coast Oysters",
+          "price": 5,
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "key": "RR-010",
+      "maxParty": 6,
       "menu": "https://www.cotekoreansteakhouse.com/nycdinnermenu",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-29",
       "mixed": false,
       "name": "COTE Korean Steakhouse",
       "number": 10,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-010-I-0228D50B8": 1,
+            "RR-010-I-C49CE132E": 1,
+            "RR-010-I-CE4C7715F": 1
+          },
+          "note": "Let the feast cover dinner for both of you. Skip the extra cut and finish with the included vanilla soft serve with soy sauce caramel.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-010-I-0228D50B8": 1,
+            "RR-010-I-89C0F1009": 4,
+            "RR-010-I-C49CE132E": 1,
+            "RR-010-I-CE4C7715F": 2,
+            "RR-010-I-D4E7BA214": 1
+          },
+          "note": "Start with one oyster each. The feast brings beef for four, with rice and two stews alongside. Dessert is included.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-010-I-0228D50B8": 1,
+            "RR-010-I-651064408": 1,
+            "RR-010-I-C49CE132E": 2,
+            "RR-010-I-CE4C7715F": 2,
+            "RR-010-I-D4E7BA214": 1,
+            "RR-010-I-FD440E5F3": 2
+          },
+          "note": "Pass one tartare between each trio before the grill gets going. The feast covers six, including dessert.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "Resy",
-      "policy": "https://www.cotekoreansteakhouse.com/locations/cotenycflatiron",
-      "priced": false,
+      "policy": "https://resy.com/cities/new-york-ny/venues/cote-nyc",
+      "priced": true,
       "schedule": {
         "batch": null,
-        "days": null,
-        "hour": null,
+        "days": 30,
+        "hour": 10,
         "monthOffset": null,
         "timezone": "America/New_York",
-        "type": "irregular",
+        "type": "rolling",
         "weekday": null
       },
-      "slug": "cote-korean-steakhouse"
+      "slug": "cote-korean-steakhouse",
+      "tip": "Select the feast once for the whole table. It includes rice, stews and vanilla soft serve with soy sauce caramel. The steak omakase is a separate menu."
     },
     {
       "area": "SoHo",
@@ -13663,74 +13834,266 @@
     {
       "area": "Midtown East",
       "book": "https://resy.com/cities/new-york-ny/venues/cote-550",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-29",
       "cuisine": "Korean BBQ",
       "description": "The Madison Avenue location has its own menu and reservation book, separate from Flatiron.",
       "format": "Choice of menus",
-      "how": "Book for up to six. The bar and lounge take walk-ins for drinks and snacks.",
+      "how": "Grill tables are designed for four or more. For seven or more, contact events. The bar and lounge accept walk-ins for drinks and snacks.",
       "items": [
         {
+          "basis": "Per person",
           "category": "meat_seafood",
-          "description": "The 550 Madison location prices this set differently from Flatiron. Includes a beef consommé.",
+          "description": "Toro followed by USDA Prime and American Wagyu, beef consommé, egg soufflé, stews, rice and seasonal frozen yogurt.",
           "id": "RR-048-I-0228D50B8",
           "main": false,
           "name": "Butcher's Feast",
+          "price": 115,
           "rank": 1,
           "serves": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
         },
         {
-          "category": "dessert",
-          "id": "RR-048-I-CE016516E",
-          "main": false,
-          "name": "Seasonal Frozen Yogurt",
-          "rank": 1,
-          "vegan": "unknown",
-          "vegetarian": "unknown"
-        },
-        {
+          "basis": "Per glass",
           "category": "cocktail",
-          "description": "Poblano chili, pineapple and lime.",
+          "description": "Dobel Diamante and Empirical Soka with poblano, pineapple and lime.",
           "id": "RR-048-I-0351F679C",
           "main": false,
           "name": "Righteous Gem",
+          "price": 25,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per glass",
           "category": "mocktail",
           "description": "Coconut water, Earl Grey, raspberry and lemon.",
           "id": "RR-048-I-C49CE132E",
           "main": false,
           "name": "Finesse",
+          "price": 16,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per item",
           "category": "meat_seafood",
+          "description": "Kagoshima Wagyu, black truffle and truffle aioli on milk toast.",
           "id": "RR-048-I-38BF1D871",
           "main": false,
           "name": "A5 'Blackjack' Sandwich",
+          "price": 150,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Gin and soju with lychee and elderflower.",
+          "id": "RR-048-I-9B9298AA9",
+          "listing": true,
+          "main": false,
+          "name": "Lychee Martini",
+          "price": 23,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Cucumber and citrus with a ginger finish.",
+          "id": "RR-048-I-49A36633B",
+          "listing": true,
+          "main": false,
+          "name": "Green Estate",
+          "price": 17,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per person",
+          "category": "meat_seafood",
+          "description": "A separate tasting menu. The optional Grand Tour wine pairing is $150 per person.",
+          "id": "RR-048-I-F5F1BD85F",
+          "listing": true,
+          "main": false,
+          "name": "Steak Omakase",
+          "price": 225,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "A choice of Haku vodka or Sipsmith gin.",
+          "id": "RR-048-I-39746431F",
+          "listing": true,
+          "main": false,
+          "name": "Proper Martini",
+          "price": 23,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Ume plum or mandora orange with citrus.",
+          "id": "RR-048-I-CE60C7BEC",
+          "listing": true,
+          "main": false,
+          "name": "Aplós Spritz",
+          "price": 15,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "American Wagyu picanha with Korean pear and crisp tendon puffs.",
+          "id": "RR-048-I-EF9EB5AC5",
+          "listing": true,
+          "main": false,
+          "name": "Steak Tartare",
+          "price": 32,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Ice-chilled. One oyster, without toppings.",
+          "id": "RR-048-I-BFB3DAAB8",
+          "listing": true,
+          "main": false,
+          "name": "East/West Coast Oysters",
+          "price": 5,
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "key": "RR-048",
       "maxParty": 6,
       "menu": "https://www.cotekoreansteakhouse.com/550-madison-menu",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-29",
       "mixed": false,
       "name": "COTE 550",
       "number": 48,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-048-I-0228D50B8": 1,
+            "RR-048-I-0351F679C": 1,
+            "RR-048-I-C49CE132E": 1
+          },
+          "note": "Let the feast cover dinner for both of you. Skip the extra cut and finish with the included seasonal frozen yogurt.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-048-I-0228D50B8": 1,
+            "RR-048-I-0351F679C": 2,
+            "RR-048-I-49A36633B": 1,
+            "RR-048-I-BFB3DAAB8": 4,
+            "RR-048-I-C49CE132E": 1
+          },
+          "note": "Start with one oyster each. The feast brings beef for four, with rice and two stews alongside. Dessert is included.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-048-I-0228D50B8": 1,
+            "RR-048-I-0351F679C": 2,
+            "RR-048-I-49A36633B": 1,
+            "RR-048-I-9B9298AA9": 1,
+            "RR-048-I-C49CE132E": 2,
+            "RR-048-I-EF9EB5AC5": 2
+          },
+          "note": "Pass one tartare between each trio before the grill gets going. The feast covers six, including dessert.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "Resy",
       "policy": "https://resy.com/cities/new-york-ny/venues/cote-550",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": 14,
@@ -13741,7 +14104,8 @@
         "weekday": null
       },
       "site": "https://www.cotekoreansteakhouse.com/",
-      "slug": "cote-550"
+      "slug": "cote-550",
+      "tip": "Select the feast once for the whole table. It includes rice, stews and seasonal frozen yogurt. The steak omakase is a separate menu."
     },
     {
       "area": "SoHo",
@@ -20879,7 +21243,7 @@
     {
       "area": "Flatiron",
       "book": "https://www.sevenrooms.com/explore/rezdora/reservations/create/search/",
-      "bookingVerified": "2026-12-17",
+      "bookingVerified": "2026-12-29",
       "cuisine": "Italian",
       "description": "Handmade pasta and the cooking of Emilia-Romagna on East 20th Street.",
       "diet": "A vegetarian version of the regional pasta tasting is available. Allow two hours. The entire table must take the tasting.",
@@ -20889,70 +21253,458 @@
       "how": "Check Reservations and Experiences separately on SevenRooms. The pasta tasting requires the entire table.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
-          "description": "A traditional meat filling with Parmigiano sauce.",
+          "description": "Traditional meat filling with Parmigiano sauce.",
           "id": "RR-089-I-6B9A84139",
           "main": false,
           "name": "Anolini di Parma",
+          "price": 26,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per shared order",
           "category": "dessert",
+          "description": "One portion is enough to share between two.",
           "id": "RR-089-I-E516C4A18",
           "main": false,
           "name": "Tiramisu",
+          "price": 20,
           "rank": 1,
           "serves": 2,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Elderflower with mint, lemon and soda.",
+          "id": "RR-089-I-3AF22E8A0",
+          "listing": true,
+          "main": false,
+          "name": "Hugo Mocktail",
+          "price": 14,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per person",
           "byRequest": true,
           "category": "tasting_menu",
-          "description": "A vegetarian version is available. The whole table takes part.",
+          "description": "Two hours for the full table. A vegetarian version is available.",
           "id": "RR-089-I-AE6D7C081",
           "listing": true,
           "main": true,
           "name": "Regional Pasta Tasting",
+          "price": 110,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "modified"
+          "vegetarian": "modified",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per person",
+          "category": "vegetarian",
+          "description": "The vegetarian version of the two-hour pasta tasting. Everyone at the table participates.",
+          "id": "RR-089-I-76AB29FB3",
+          "listing": true,
+          "main": true,
+          "name": "Vegetarian Regional Pasta Tasting",
+          "price": 110,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "as_served",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Black pepper, arugula, mezcal and lime.",
+          "id": "RR-089-I-D3C620E89",
+          "listing": true,
+          "main": false,
+          "name": "Anguana",
+          "price": 20,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
           "category": "meat_seafood",
+          "description": "Fine ribbons of pasta with Modenese ragù.",
           "id": "RR-089-I-CB081B27C",
           "main": false,
           "name": "Tagliolini al Ragu",
+          "price": 28,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
         },
         {
+          "basis": "Per item",
           "category": "dessert",
           "description": "Brown butter, Parmigiano and balsamic vinegar.",
           "id": "RR-089-I-DFBE1662F",
           "listing": true,
           "main": false,
           "name": "Gelato al Parmigiano",
+          "price": 18,
           "rank": 2,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Rosemary-infused gin with fig, lemon and bitters.",
+          "id": "RR-089-I-89D6F7C11",
+          "listing": true,
+          "main": false,
+          "name": "Figaro",
+          "price": 23,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "A nonalcoholic spin on the Negroni.",
+          "id": "RR-089-I-427F2BC98",
+          "listing": true,
+          "main": false,
+          "name": "St. Agrestis Phony Negroni",
+          "price": 14,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Fried dough with prosciutto, mortadella and guanciale.",
+          "essential": true,
+          "id": "RR-089-I-38FFBE826",
+          "main": false,
+          "name": "Gnocco Fritto",
+          "price": 18,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Apple tart with thyme and caramel.",
+          "id": "RR-089-I-9F9F4A8BE",
+          "listing": true,
+          "main": false,
+          "name": "Crostata di Mele",
+          "price": 18,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Bitter aperitivo with pomegranate and soda.",
+          "id": "RR-089-I-C2AC35821",
+          "listing": true,
+          "main": false,
+          "name": "Paradiso",
+          "price": 24,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "A nonalcoholic amaro.",
+          "id": "RR-089-I-B5D86968B",
+          "listing": true,
+          "main": false,
+          "name": "St. Agrestis Amaro Falso",
+          "price": 14,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Lobster and chives in an Emilian tomato sauce.",
+          "id": "RR-089-I-C3C85F2D1",
+          "listing": true,
+          "main": false,
+          "name": "Strozzapreti",
+          "price": 35,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Two colors of pasta with a slow-braised white sausage ragù.",
+          "id": "RR-089-I-968115FC9",
+          "listing": true,
+          "main": false,
+          "name": "Gramigna Giallo e Verde",
+          "price": 28,
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Black bass with squash, apple and thyme.",
+          "id": "RR-089-I-86C67C711",
+          "listing": true,
+          "main": false,
+          "name": "Spigola Nera con Zucca e Mela",
+          "price": 36,
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Braised beef cheek with sunchoke and celery.",
+          "id": "RR-089-I-0DCA2E8E2",
+          "listing": true,
+          "main": false,
+          "name": "Guancia di Manzo Brasata",
+          "price": 36,
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "key": "RR-089",
       "menu": "https://www.rezdora.nyc/menus/",
-      "menuChecked": "2026-12-17",
+      "menuChecked": "2026-12-29",
       "mixed": false,
       "name": "Rezdôra",
       "number": 89,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-089-I-38FFBE826": 1,
+            "RR-089-I-3AF22E8A0": 1,
+            "RR-089-I-6B9A84139": 1,
+            "RR-089-I-86C67C711": 1,
+            "RR-089-I-CB081B27C": 1,
+            "RR-089-I-D3C620E89": 1,
+            "RR-089-I-E516C4A18": 1
+          },
+          "note": "Split the gnocco, then trade a few bites of filled pasta and ragù. Share the bass and one tiramisu.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-089-I-0DCA2E8E2": 1,
+            "RR-089-I-38FFBE826": 2,
+            "RR-089-I-3AF22E8A0": 1,
+            "RR-089-I-427F2BC98": 1,
+            "RR-089-I-6B9A84139": 1,
+            "RR-089-I-86C67C711": 1,
+            "RR-089-I-89D6F7C11": 1,
+            "RR-089-I-968115FC9": 1,
+            "RR-089-I-9F9F4A8BE": 1,
+            "RR-089-I-C3C85F2D1": 1,
+            "RR-089-I-CB081B27C": 1,
+            "RR-089-I-D3C620E89": 1,
+            "RR-089-I-E516C4A18": 1
+          },
+          "note": "Pass two plates of gnocco. Take a pasta each, then split the bass and beef cheek in pairs. Share the tart and tiramisu.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-089-I-0DCA2E8E2": 1,
+            "RR-089-I-38FFBE826": 2,
+            "RR-089-I-3AF22E8A0": 1,
+            "RR-089-I-427F2BC98": 1,
+            "RR-089-I-6B9A84139": 2,
+            "RR-089-I-86C67C711": 2,
+            "RR-089-I-89D6F7C11": 1,
+            "RR-089-I-968115FC9": 1,
+            "RR-089-I-B5D86968B": 1,
+            "RR-089-I-C2AC35821": 1,
+            "RR-089-I-C3C85F2D1": 1,
+            "RR-089-I-CB081B27C": 2,
+            "RR-089-I-D3C620E89": 1,
+            "RR-089-I-DFBE1662F": 1,
+            "RR-089-I-E516C4A18": 2
+          },
+          "note": "Start with two plates of gnocco. Pass the anolini and tagliolini down both ends alongside the lobster and sausage pastas. Share three secondi and finish with gelato and two tiramisus.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-089-I-76AB29FB3": 1
+          },
+          "note": "For two, let the vegetarian tasting cover dinner. No extra pasta is needed. One selection covers the table at the per-guest rate.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 2
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-089-I-76AB29FB3": 1
+          },
+          "note": "Reserve two hours for all four. Choose the vegetarian tasting together and skip separate starters. One selection covers the table at the per-guest rate.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 4
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-089-I-76AB29FB3": 1
+          },
+          "note": "Request the vegetarian tasting for all six when reserving. Allow two hours and leave the course sequence to the kitchen. One selection covers the table at the per-guest rate.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 6
+        }
+      ],
       "phone": "tel:+16466929090",
       "platform": "SevenRooms",
       "policy": "https://www.sevenrooms.com/explore/rezdora/reservations/create/search/",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": null,
@@ -20964,6 +21716,7 @@
       },
       "site": "https://www.rezdora.nyc/",
       "slug": "rezdora",
+      "tip": "Choose either à la carte or the two-hour pasta tasting for the whole table. Ask for the vegetarian tasting when booking. The optional wine pairing is $90 per guest.",
       "website": "https://www.rezdora.nyc/"
     },
     {
