@@ -3,7 +3,7 @@
     "tax": 0.08875,
     "tip": 0.2
   },
-  "refresh": "2026-12-28",
+  "refresh": "2026-12-29",
   "restaurants": [
     {
       "area": "West Village",
@@ -8664,31 +8664,639 @@
     {
       "area": "Midtown East",
       "book": "https://resy.com/cities/new-york-ny/venues/monkey-bar-nyc",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-29",
       "cuisine": "American",
-      "description": "The Midtown East location has its own drinks and food lists.",
+      "description": "At this Midtown dining room, the prime rib French dip comes with Gruyère and jus. The bar serves the same menu.",
+      "diet": "A plant-based burger is available on request. It gives each vegetarian diner a main, though the choice is narrow.",
+      "dietType": "Limited",
       "family": "American",
       "format": "À la carte",
-      "how": "Check Resy first. The bar also takes walk-ins.",
+      "how": "Reserve for up to eight. Online bookings carry a $2.50 fee per guest, which may vary on holidays. The walk-in bar serves the full menu without the fee.",
       "items": [
         {
           "category": "meat_seafood",
+          "description": "Two Snake River Farms patties with pickles, onions and dijonnaise.",
           "id": "RR-028-I-D574836B8",
           "main": false,
           "name": "Wagyu Cheeseburger",
           "rank": 1,
           "vegan": "no",
           "vegetarian": "no"
+        },
+        {
+          "category": "other",
+          "course": "Sides",
+          "description": "Avocado and fines herbes.",
+          "id": "RR-028-I-8EF1440C2",
+          "listing": true,
+          "main": false,
+          "name": "Butter Lettuce Salad",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "cocktail",
+          "description": "Roku Minori gin, Dolin dry vermouth, Castelvetrano olives and lemon twist.",
+          "id": "RR-028-I-25BDC7C6B",
+          "listing": true,
+          "main": false,
+          "name": "Monkey Bar Martini",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "byRequest": true,
+          "category": "vegetarian",
+          "description": "Request the plant-based burger when ordering.",
+          "id": "RR-028-I-8AA544746",
+          "listing": true,
+          "main": true,
+          "name": "Plant-based burger",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "modified"
+        },
+        {
+          "category": "mocktail",
+          "description": "Peach purée, ginger beer and mint.",
+          "id": "RR-028-I-66FF5475D",
+          "listing": true,
+          "main": false,
+          "name": "Ginger Peach Fizz",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Gruyère and jus for dipping.",
+          "essential": true,
+          "id": "RR-028-I-D373EEAC3",
+          "main": false,
+          "name": "Prime Rib French Dip",
+          "rank": 2,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "other",
+          "course": "Pasta & sides",
+          "description": "Vodka sauce, basil and Parmesan.",
+          "id": "RR-028-I-440806FCC",
+          "main": false,
+          "name": "Vodka Rigatoni",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "cocktail",
+          "description": "Sipsmith gin, Tito’s vodka and Lillet Blanc.",
+          "id": "RR-028-I-053231EE5",
+          "listing": true,
+          "main": false,
+          "name": "Vesper",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Tequila alternative, lime and agave.",
+          "id": "RR-028-I-34CC0107C",
+          "listing": true,
+          "main": false,
+          "name": "Ritual Margarita",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Béarnaise and French fries.",
+          "id": "RR-028-I-C88A8B76D",
+          "listing": true,
+          "main": false,
+          "name": "Ribeye Steak Frites",
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "cocktail",
+          "description": "Nikka Coffey Grain whisky, kokuto and bitters.",
+          "id": "RR-028-I-484652D71",
+          "listing": true,
+          "main": false,
+          "name": "Tokyo Old Fashioned",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Bottled Phony Negroni.",
+          "id": "RR-028-I-19D0D79F7",
+          "listing": true,
+          "main": false,
+          "name": "St. Agrestis “Negroni”",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Red sauce, Parmesan and garlic bread.",
+          "id": "RR-028-I-CC0799C4F",
+          "listing": true,
+          "main": false,
+          "name": "Slow Roasted Wagyu Meatballs",
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Blue crab, preserved lemon and rémoulade.",
+          "id": "RR-028-I-7B068E7C9",
+          "listing": true,
+          "main": false,
+          "name": "Baked Crab Cakes",
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Clam broth, olive oil and herbs.",
+          "id": "RR-028-I-9206467AA",
+          "listing": true,
+          "main": false,
+          "name": "Linguine with Clams",
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Two prime beef patties, American cheddar, pickles, onions and dijonnaise.",
+          "essential": true,
+          "id": "RR-028-I-475D0A585",
+          "main": false,
+          "name": "Double Cheeseburger",
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no"
         }
       ],
       "key": "RR-028",
+      "maxParty": 8,
       "menu": "https://www.nycmonkeybar.com/menus/",
-      "menuChecked": "2026-12-15",
-      "mixed": false,
+      "menuChecked": "2026-12-29",
+      "mixed": true,
       "name": "Monkey Bar",
       "number": 28,
-      "ordered": false,
-      "orders": [],
+      "ordered": true,
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-028-I-25BDC7C6B": 1,
+            "RR-028-I-66FF5475D": 1,
+            "RR-028-I-8EF1440C2": 1,
+            "RR-028-I-D373EEAC3": 1,
+            "RR-028-I-D574836B8": 1
+          },
+          "note": "Split the lettuce salad, then trade halves of the French dip and Wagyu burger.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-028-I-053231EE5": 1,
+            "RR-028-I-25BDC7C6B": 1,
+            "RR-028-I-34CC0107C": 1,
+            "RR-028-I-66FF5475D": 1,
+            "RR-028-I-7B068E7C9": 1,
+            "RR-028-I-8EF1440C2": 1,
+            "RR-028-I-9206467AA": 1,
+            "RR-028-I-C88A8B76D": 1,
+            "RR-028-I-D373EEAC3": 1,
+            "RR-028-I-D574836B8": 1
+          },
+          "note": "Start with crab cakes and salad. Follow with two sandwiches, clam linguine and steak frites.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-028-I-19D0D79F7": 1,
+            "RR-028-I-25BDC7C6B": 2,
+            "RR-028-I-34CC0107C": 1,
+            "RR-028-I-475D0A585": 1,
+            "RR-028-I-484652D71": 1,
+            "RR-028-I-66FF5475D": 1,
+            "RR-028-I-7B068E7C9": 1,
+            "RR-028-I-8EF1440C2": 1,
+            "RR-028-I-9206467AA": 2,
+            "RR-028-I-C88A8B76D": 1,
+            "RR-028-I-CC0799C4F": 1,
+            "RR-028-I-D373EEAC3": 2
+          },
+          "note": "Pass the crab cakes, meatballs and lettuce first. Three sandwiches, a ribeye and two clam pastas give each diner a main.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-028-I-8AA544746": 1,
+            "RR-028-I-D373EEAC3": 1
+          },
+          "note": "Request one plant-based burger for each vegetarian guest. The other diners each get a separate main. Keep the jus with the French dip.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 1
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-028-I-8AA544746": 2
+          },
+          "note": "Request one plant-based burger for each vegetarian guest. This is a single-choice burger meal. Additional sides and drinks are left out because their preparation is unclear.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 2
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-028-I-8AA544746": 1,
+            "RR-028-I-9206467AA": 1,
+            "RR-028-I-D373EEAC3": 1,
+            "RR-028-I-D574836B8": 1
+          },
+          "note": "Request one plant-based burger for each vegetarian guest. The other diners each get a separate main. Keep the jus with the French dip.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 1
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-028-I-8AA544746": 2,
+            "RR-028-I-9206467AA": 1,
+            "RR-028-I-D373EEAC3": 1
+          },
+          "note": "Request one plant-based burger for each vegetarian guest. The other diners each get a separate main. Keep the jus with the French dip.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 2
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-028-I-8AA544746": 3,
+            "RR-028-I-D373EEAC3": 1
+          },
+          "note": "Request one plant-based burger for each vegetarian guest. The other diners each get a separate main. Keep the jus with the French dip.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 3
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-028-I-8AA544746": 4
+          },
+          "note": "Request one plant-based burger for each vegetarian guest. This is a single-choice burger meal. Additional sides and drinks are left out because their preparation is unclear.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 4
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-028-I-475D0A585": 1,
+            "RR-028-I-8AA544746": 1,
+            "RR-028-I-9206467AA": 1,
+            "RR-028-I-C88A8B76D": 1,
+            "RR-028-I-D373EEAC3": 1,
+            "RR-028-I-D574836B8": 1
+          },
+          "note": "Request one plant-based burger for each vegetarian guest. The other diners each get a separate main. Keep the jus with the French dip.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 1
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-028-I-8AA544746": 2,
+            "RR-028-I-9206467AA": 1,
+            "RR-028-I-C88A8B76D": 1,
+            "RR-028-I-D373EEAC3": 1,
+            "RR-028-I-D574836B8": 1
+          },
+          "note": "Request one plant-based burger for each vegetarian guest. The other diners each get a separate main. Keep the jus with the French dip.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 2
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-028-I-8AA544746": 3,
+            "RR-028-I-9206467AA": 1,
+            "RR-028-I-C88A8B76D": 1,
+            "RR-028-I-D373EEAC3": 1
+          },
+          "note": "Request one plant-based burger for each vegetarian guest. The other diners each get a separate main. Keep the jus with the French dip.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 3
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-028-I-8AA544746": 4,
+            "RR-028-I-9206467AA": 1,
+            "RR-028-I-D373EEAC3": 1
+          },
+          "note": "Request one plant-based burger for each vegetarian guest. The other diners each get a separate main. Keep the jus with the French dip.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 4
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-028-I-8AA544746": 5,
+            "RR-028-I-D373EEAC3": 1
+          },
+          "note": "Request one plant-based burger for each vegetarian guest. The other diners each get a separate main. Keep the jus with the French dip.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 5
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 2.5,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-028-I-8AA544746": 6
+          },
+          "note": "Request one plant-based burger for each vegetarian guest. This is a single-choice burger meal. Additional sides and drinks are left out because their preparation is unclear.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 6
+        }
+      ],
       "platform": "Resy",
       "policy": "https://www.nycmonkeybar.com/res",
       "priced": false,
@@ -8702,7 +9310,8 @@
         "weekday": null
       },
       "site": "https://www.nycmonkeybar.com/",
-      "slug": "monkey-bar"
+      "slug": "monkey-bar",
+      "tip": "The buttery mashed potatoes include chicken jus. The plant-based burger has no listed price."
     },
     {
       "area": "Midtown",
@@ -18508,35 +19117,383 @@
     {
       "area": "Midtown",
       "book": "https://resy.com/cities/new-york-ny/venues/the-grill-ny",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-29",
       "cuisine": "American",
-      "description": "A Midtown grill in the Seagram Building with separate lunch and dinner menus.",
+      "description": "At the Seagram Building, the prime rib arrives by trolley and the pasta sauce starts with a tableside press.",
       "family": "American",
       "format": "À la carte",
-      "how": "Reserve on Resy or contact the restaurant by email.",
+      "how": "Book on Resy or email reservations@thegrillnewyork.com. Cancel dinner by noon that day or lunch at least 12 hours ahead to avoid a $50 fee per guest.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
+          "description": "Spit-roasted beef with a deviled bone, carved tableside.",
           "id": "RR-076-I-F4A29B1F1",
           "main": false,
           "name": "Prime Rib",
+          "price": 110,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "id": "RR-076-I-7528698C7",
+          "main": false,
+          "name": "Park Ave. Baked Alaska",
+          "price": 20,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Sides",
+          "description": "Grilled preparation.",
+          "id": "RR-076-I-693766735",
+          "listing": true,
+          "main": false,
+          "name": "Mushrooms",
+          "price": 19,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "London dry gin and dry vermouth.",
+          "id": "RR-076-I-58F2936BE",
+          "main": false,
+          "name": "The Martini",
+          "price": 28,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per listed item",
+          "category": "na_beer",
+          "id": "RR-076-I-6A1EF63BF",
+          "listing": true,
+          "main": false,
+          "name": "Athletic Brewing IPA",
+          "price": 10,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "The server presses bones tableside to finish the sauce.",
+          "essential": true,
+          "id": "RR-076-I-106883AE1",
+          "main": false,
+          "name": "Pasta a la Presse",
+          "price": 42,
+          "rank": 2,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "other",
+          "course": "Sides",
+          "description": "Whipped preparation.",
+          "id": "RR-076-I-88AFD79E8",
+          "listing": true,
+          "main": false,
+          "name": "Potatoes",
+          "price": 19,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Gin, lemon, honey and lavender.",
+          "id": "RR-076-I-DBA8D99DE",
+          "listing": true,
+          "main": false,
+          "name": "The Grill Sour",
+          "price": 26,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per listed item",
+          "category": "na_beer",
+          "id": "RR-076-I-5B681FE77",
+          "listing": true,
+          "main": false,
+          "name": "Crazy Mountain Lager",
+          "price": 10,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "id": "RR-076-I-37451CA0B",
+          "listing": true,
+          "main": false,
+          "name": "Lemon Chiffon",
+          "price": 20,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Dungeness crab.",
+          "essential": true,
+          "id": "RR-076-I-42B73B841",
+          "main": false,
+          "name": "The Seagram Crab Cake",
+          "price": 49,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Gin, amber vermouth, maraschino and absinthe.",
+          "id": "RR-076-I-FDEC892F9",
+          "listing": true,
+          "main": false,
+          "name": "Turf Club",
+          "price": 28,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "id": "RR-076-I-5BE2D4447",
+          "listing": true,
+          "main": false,
+          "name": "Chocolate Malt Terrine",
+          "price": 20,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Bourbon, Campari and vermouth.",
+          "id": "RR-076-I-0A2468E61",
+          "listing": true,
+          "main": false,
+          "name": "Boulevardier",
+          "price": 26,
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "With Vidalia onion.",
+          "id": "RR-076-I-D30797357",
+          "listing": true,
+          "main": false,
+          "name": "Grilled Salmon",
+          "price": 53,
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "id": "RR-076-I-7D853EBBF",
+          "listing": true,
+          "main": false,
+          "name": "Honey Mustard Duckling",
+          "price": 59,
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "A 40-ounce cut for two guests.",
+          "id": "RR-076-I-03A401F96",
+          "listing": true,
+          "main": false,
+          "name": "Porterhouse for Two",
+          "price": 295,
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Key lime.",
+          "id": "RR-076-I-B87E4834E",
+          "listing": true,
+          "main": false,
+          "name": "Nantucket Bay Scallops",
+          "price": 42,
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "key": "RR-076",
       "legacy": "grill",
       "menu": "https://thegrillnewyork.com/#menu",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-29",
       "mixed": false,
       "name": "The Grill",
       "number": 76,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-076-I-106883AE1": 1,
+            "RR-076-I-58F2936BE": 1,
+            "RR-076-I-5B681FE77": 1,
+            "RR-076-I-7528698C7": 1,
+            "RR-076-I-88AFD79E8": 1,
+            "RR-076-I-D30797357": 1,
+            "RR-076-I-F4A29B1F1": 1
+          },
+          "note": "Split the pressed pasta before the prime rib and salmon. Share the whipped potatoes and finish with one Baked Alaska.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-076-I-106883AE1": 1,
+            "RR-076-I-37451CA0B": 1,
+            "RR-076-I-42B73B841": 1,
+            "RR-076-I-58F2936BE": 1,
+            "RR-076-I-5B681FE77": 1,
+            "RR-076-I-693766735": 1,
+            "RR-076-I-6A1EF63BF": 1,
+            "RR-076-I-7528698C7": 1,
+            "RR-076-I-7D853EBBF": 1,
+            "RR-076-I-88AFD79E8": 1,
+            "RR-076-I-B87E4834E": 1,
+            "RR-076-I-D30797357": 1,
+            "RR-076-I-DBA8D99DE": 1,
+            "RR-076-I-F4A29B1F1": 2
+          },
+          "note": "Share scallops, crab cake and pasta. Two guests get the trolley service, the others salmon and duck. Pass the sides and split both desserts.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-076-I-03A401F96": 1,
+            "RR-076-I-0A2468E61": 1,
+            "RR-076-I-106883AE1": 2,
+            "RR-076-I-37451CA0B": 1,
+            "RR-076-I-42B73B841": 2,
+            "RR-076-I-58F2936BE": 2,
+            "RR-076-I-5B681FE77": 1,
+            "RR-076-I-5BE2D4447": 1,
+            "RR-076-I-693766735": 1,
+            "RR-076-I-6A1EF63BF": 2,
+            "RR-076-I-7528698C7": 1,
+            "RR-076-I-7D853EBBF": 1,
+            "RR-076-I-88AFD79E8": 2,
+            "RR-076-I-D30797357": 1,
+            "RR-076-I-F4A29B1F1": 2
+          },
+          "note": "Split two crab cakes and two pastas to start. One porterhouse serves two, with two prime ribs, salmon and duck for the other four. Pair off for dessert.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "Resy",
       "policy": "https://resy.com/cities/new-york-ny/venues/the-grill-ny",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": 30,
@@ -18547,7 +19504,8 @@
         "weekday": null
       },
       "site": "https://thegrillnewyork.com/",
-      "slug": "the-grill"
+      "slug": "the-grill",
+      "tip": "The 40-ounce porterhouse is one order for two. Holiday set menus have separate prices."
     },
     {
       "area": "Financial District",
@@ -21704,16 +22662,16 @@
     },
     {
       "area": "East Harlem",
-      "bookingVerified": "2026-12-14",
+      "bookingVerified": "2026-12-29",
       "cuisine": "Italian",
-      "description": "At the East Harlem original, dinner is by invitation. The kitchen serves the table family-style.",
+      "description": "The East Harlem original serves Italian American dishes family style. For invited guests, these orders are starting points for the conversation with the server.",
       "family": "Italian",
       "format": "À la carte",
-      "how": "The New York restaurant lists visits by invitation. It does not offer a public online booking link.",
+      "how": "New York tables are by invitation. Weeknight seatings begin at 7 pm. The reservation links for Miami Beach and St Andrews do not apply here.",
       "items": [
         {
           "category": "meat_seafood",
-          "description": "Beef, veal and pork meatballs in marinara.",
+          "description": "Beef, veal and pork in marinara. Quantities count individual meatballs.",
           "essential": true,
           "id": "RR-098-I-4420C01E7",
           "main": false,
@@ -21779,12 +22737,105 @@
         }
       ],
       "key": "RR-098",
-      "menuChecked": "2026-12-16",
+      "menuChecked": "2026-12-29",
       "mixed": false,
       "name": "Rao's",
       "number": 98,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-098-I-41FB1D733": 2,
+            "RR-098-I-4420C01E7": 2,
+            "RR-098-I-96B0D9F89": 1,
+            "RR-098-I-CDB492A08": 1,
+            "RR-098-I-E7E21D2A4": 1
+          },
+          "note": "Allow one meatball each. Share the seafood salad and split a bone-in veal chop, with cheesecake between you.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-098-I-41FB1D733": 4,
+            "RR-098-I-4420C01E7": 4,
+            "RR-098-I-864A21DA0": 1,
+            "RR-098-I-96B0D9F89": 2,
+            "RR-098-I-CDB492A08": 1,
+            "RR-098-I-E7E21D2A4": 1
+          },
+          "note": "Pass the salad and take a meatball each. Share the chop and the chicken so everyone can taste both. Split two desserts.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-098-I-41FB1D733": 6,
+            "RR-098-I-4420C01E7": 6,
+            "RR-098-I-864A21DA0": 1,
+            "RR-098-I-96B0D9F89": 3,
+            "RR-098-I-CDB492A08": 2,
+            "RR-098-I-E7E21D2A4": 2
+          },
+          "note": "Set a salad at each end and count out six meatballs. Pass the chicken between two shared chops. Divide three cheesecakes in pairs.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "Restaurant",
       "policy": "https://www.raos1896.com/",
       "priced": false,
@@ -21799,7 +22850,7 @@
       },
       "site": "https://www.raos1896.com/",
       "slug": "raos",
-      "tip": "Allow one meatball per guest and split the veal chop. The server talks through the evening’s dishes at the table.",
+      "tip": "Meatball quantities count individual meatballs, not platters. Ask which dishes are on tonight before deciding how much to share.",
       "website": "https://www.raos1896.com/"
     },
     {
