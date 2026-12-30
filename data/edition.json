@@ -15298,18 +15298,20 @@
     {
       "area": "Williamsburg",
       "book": "https://resy.com/cities/new-york-ny/venues/misi",
-      "bookingVerified": "2026-12-17",
+      "bookingVerified": "2026-12-30",
       "cuisine": "Italian",
       "description": "At this Williamsburg pasta restaurant, the filling tells only part of the story. The ricotta occhi come with bottarga, and the linguine with anchovy and colatura.",
+      "diet": "For a vegetarian pasta, ask about the cooking liquid and finishing fat in the chickpea pappardelle or the 30-clove tomato sauce. The leeks contain anchovy, and the ricotta occhi contain cured fish roe.",
       "family": "Italian",
       "format": "À la carte",
-      "how": "Look for a kitchen counter seating on Resy or set a dinner notification.",
+      "how": "Look for a kitchen counter seat as well as the dining room. For a daytime meal, check Friday through Sunday, 11:30 am to 2:30 pm.",
       "items": [
         {
           "category": "cocktail",
+          "description": "Aperol, Cynar, lemon and tonic.",
           "id": "RR-051-I-2B6E89BB7",
           "main": false,
-          "name": "A&T Spritz",
+          "name": "A+T Spritz",
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown"
@@ -15326,6 +15328,7 @@
         },
         {
           "category": "cocktail",
+          "description": "Olive oil-washed Beefeater gin and Ambrato vermouth.",
           "id": "RR-051-I-9C9B73868",
           "main": false,
           "name": "Martini",
@@ -15356,6 +15359,17 @@
           "vegetarian": "no"
         },
         {
+          "category": "cocktail",
+          "description": "House bitter, Prosecco and club soda.",
+          "id": "RR-051-I-BEC65EC2F",
+          "listing": true,
+          "main": false,
+          "name": "Misi Spritz",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
           "category": "meat_seafood",
           "description": "Anchovy, garlic, parsley and colatura.",
           "id": "RR-051-I-26D301C43",
@@ -15367,6 +15381,17 @@
           "vegetarian": "no"
         },
         {
+          "category": "cocktail",
+          "description": "Gin, house bitter, white vermouth, citrus and egg white.",
+          "id": "RR-051-I-8F5BD2B5D",
+          "listing": true,
+          "main": false,
+          "name": "Negroni Sour",
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
           "category": "meat_seafood",
           "description": "Anchovy, parsley and pistachios.",
           "id": "RR-051-I-2221EC2B0",
@@ -15376,11 +15401,22 @@
           "rank": 5,
           "vegan": "no",
           "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Spicy ’nduja, San Marzano tomato and pecorino.",
+          "id": "RR-051-I-17487EB2A",
+          "listing": true,
+          "main": false,
+          "name": "Bucatini",
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no"
         }
       ],
       "key": "RR-051",
       "menu": "https://www.misinewyork.com/menus/",
-      "menuChecked": "2026-12-17",
+      "menuChecked": "2026-12-30",
       "mixed": false,
       "name": "Misi",
       "number": 51,
@@ -15494,7 +15530,8 @@
         "weekday": null
       },
       "site": "https://www.misinewyork.com/",
-      "slug": "misi"
+      "slug": "misi",
+      "tip": "Start with the lemon and bottarga in the occhi before the sausage sugo. Leave room for gelato and ask about the day’s flavors."
     },
     {
       "area": "West Village",
@@ -16273,73 +16310,173 @@
     {
       "area": "Williamsburg",
       "book": "https://resy.com/cities/new-york-ny/venues/laser-wolf-brooklyn",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-30",
       "cuisine": "Israeli",
-      "description": "An Israeli restaurant on the rooftop of the Hoxton in Williamsburg.",
+      "description": "On the roof of the Hoxton in Williamsburg, a grill order includes hummus, pita, salatim and brown sugar soft serve. The whole branzino serves two.",
+      "diet": "Eggplant and shawarma-spiced cauliflower are listed as grill mains. Ask which sauces, salatim and dessert components the kitchen can serve vegetarian before choosing the set.",
       "format": "Choice of menus",
-      "how": "Choose a party size of up to eight.",
+      "how": "Book for up to eight on Resy. Select Table for a standard table. Bar and Counter both mean stools, and the restaurant generally can’t switch seating types on arrival.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
           "description": "Includes the salatim and brown sugar soft serve.",
           "id": "RR-055-I-8AF49F6C5",
           "listing": true,
           "main": false,
           "name": "Chicken Shishlik",
+          "price": 54,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-30"
         },
         {
-          "category": "dessert",
-          "description": "The grill menu ends with soft serve, lemon poppy seed cake and blueberry sauce.",
-          "id": "RR-055-I-C8CBD86EC",
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Frozen vodka, Aperol, guava and lime.",
+          "id": "RR-055-I-CF5AD5920",
           "listing": true,
           "main": false,
-          "name": "Brown Sugar Soft Serve",
+          "name": "Get Shishlik'd",
+          "price": 19,
           "rank": 1,
           "vegan": "unknown",
-          "vegetarian": "unknown"
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-30"
         },
         {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Passionfruit, lime and orange.",
+          "id": "RR-055-I-8A5886A52",
+          "listing": true,
+          "main": false,
+          "name": "Passion Fruit Cooler",
+          "price": 12,
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "basis": "Per item",
           "category": "meat_seafood",
           "description": "Charcoal-grilled lamb with the full spread of salatim and dessert.",
           "id": "RR-055-I-25620BC8C",
           "listing": true,
           "main": false,
           "name": "Spicy Lamb Kofta",
+          "price": 58,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-30"
         },
         {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Rum, falernum and arak with passionfruit, orange and oat milk.",
+          "id": "RR-055-I-2008FF271",
+          "listing": true,
+          "main": false,
+          "name": "Wolf's Fang",
+          "price": 18,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Herbal nonalcoholic spirit, celery, dill and lemon.",
+          "id": "RR-055-I-397DBE566",
+          "listing": true,
+          "main": false,
+          "name": "Verdant Vesper",
+          "price": 14,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "basis": "Per item",
           "category": "meat_seafood",
           "description": "The grill price includes salatim and dessert.",
           "id": "RR-055-I-8690D89E1",
           "listing": true,
           "main": false,
           "name": "Brisket Kebab",
+          "price": 58,
           "rank": 3,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-30"
         },
         {
+          "basis": "Per glass",
+          "category": "cocktail",
+          "description": "Baharat-infused gin, apple brandy, vanilla and lemon.",
+          "id": "RR-055-I-26BB4607C",
+          "listing": true,
+          "main": false,
+          "name": "Drop It Like It's Baharat",
+          "price": 18,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Mint lemonade.",
+          "id": "RR-055-I-627D58DDB",
+          "listing": true,
+          "main": false,
+          "name": "Lemonana",
+          "price": 12,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "basis": "Per shared order",
           "category": "meat_seafood",
           "description": "One whole fish with ginger and tomato for two guests. Includes salatim and dessert.",
           "id": "RR-055-I-30BEF6A10",
           "listing": true,
           "main": false,
           "name": "Whole Branzino",
+          "price": 128,
           "rank": 4,
           "serves": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Sour cherry, baharat, lemon and iced tea.",
+          "id": "RR-055-I-08EDC585C",
+          "listing": true,
+          "main": false,
+          "name": "Baharat Cherry Iced Tea",
+          "price": 12,
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-30"
         }
       ],
       "key": "RR-055",
       "maxParty": 8,
       "menu": "https://www.laserwolfbrooklyn.com/menus",
-      "menuChecked": "2026-12-14",
+      "menuChecked": "2026-12-30",
       "mixed": false,
       "name": "Laser Wolf",
       "number": 55,
@@ -16357,7 +16494,9 @@
           "fixed": 0,
           "included": false,
           "lines": {
-            "RR-055-I-30BEF6A10": 1
+            "RR-055-I-30BEF6A10": 1,
+            "RR-055-I-627D58DDB": 1,
+            "RR-055-I-CF5AD5920": 1
           },
           "note": "The branzino counts for two. Each other diner gets a grill plate. Salatim and soft serve are included.",
           "prepayment": {
@@ -16383,9 +16522,13 @@
           "fixed": 0,
           "included": false,
           "lines": {
+            "RR-055-I-2008FF271": 1,
             "RR-055-I-25620BC8C": 1,
+            "RR-055-I-26BB4607C": 1,
             "RR-055-I-30BEF6A10": 1,
-            "RR-055-I-8AF49F6C5": 1
+            "RR-055-I-627D58DDB": 1,
+            "RR-055-I-8AF49F6C5": 1,
+            "RR-055-I-CF5AD5920": 1
           },
           "note": "The branzino counts for two. Each other diner gets a grill plate. Salatim and soft serve are included.",
           "prepayment": {
@@ -16411,10 +16554,16 @@
           "fixed": 0,
           "included": false,
           "lines": {
+            "RR-055-I-2008FF271": 1,
             "RR-055-I-25620BC8C": 1,
+            "RR-055-I-26BB4607C": 1,
             "RR-055-I-30BEF6A10": 1,
+            "RR-055-I-397DBE566": 1,
+            "RR-055-I-627D58DDB": 1,
             "RR-055-I-8690D89E1": 1,
-            "RR-055-I-8AF49F6C5": 2
+            "RR-055-I-8A5886A52": 1,
+            "RR-055-I-8AF49F6C5": 2,
+            "RR-055-I-CF5AD5920": 1
           },
           "note": "The branzino counts for two. Each other diner gets a grill plate. Salatim and soft serve are included.",
           "prepayment": {
@@ -16431,7 +16580,7 @@
       ],
       "platform": "Resy",
       "policy": "https://resy.com/cities/new-york-ny/venues/laser-wolf-brooklyn",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": 21,
@@ -16443,6 +16592,7 @@
       },
       "site": "https://www.laserwolfbrooklyn.com/",
       "slug": "laser-wolf",
+      "tip": "Count the branzino for two and one individual grill order for each remaining guest. Skip the extra hummus and salatim unless you’re ordering à la carte. Soft serve comes with lemon poppy seed cake and blueberry sauce.",
       "website": "https://www.laserwolfbrooklyn.com/"
     },
     {
@@ -18793,44 +18943,226 @@
     {
       "area": "SoHo",
       "book": "https://www.sevenrooms.com/explore/rosciolinyc/reservations/create/search",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-30",
       "cuisine": "Italian",
-      "description": "Roman cooking and Italian deli traditions in SoHo. Check which dining experience you’re booking.",
+      "description": "At the SoHo alimentari, start with salumi and cheese, then split the carbonara and amatriciana. The dinner-only Roscioli Feast adds a fish course and tiramisu.",
+      "diet": "The event FAQ allows vegetarian and vegan requests at booking. Ask separately about dinner. Carbonara, gricia and amatriciana contain guanciale. For cacio e pepe, check the cheese rennet.",
       "family": "Italian",
       "format": "Choice of menus",
-      "how": "Select the dining experience before choosing your time.",
+      "how": "Choose table or counter seating for à la carte dinner. If you see Large Party Prix Fixe, check its terms before booking. The Roscioli Feast is a separate dinner option.",
       "items": [
         {
+          "basis": "Per item",
           "category": "meat_seafood",
+          "description": "Rigatoni with guanciale, pecorino and black pepper.",
           "id": "RR-061-I-A0E0A499D",
           "main": false,
           "name": "Carbonara",
+          "price": 33,
           "rank": 1,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-30"
         },
         {
+          "basis": "Per item",
           "category": "meat_seafood",
+          "description": "Mezze maniche with tomato, guanciale and pecorino.",
           "id": "RR-061-I-535001B4A",
           "main": false,
           "name": "Amatriciana",
+          "price": 35,
           "rank": 2,
           "vegan": "no",
-          "vegetarian": "no"
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Spaghettoni with guanciale, pecorino and black pepper.",
+          "id": "RR-061-I-CF63DEBDF",
+          "listing": true,
+          "main": false,
+          "name": "Gricia",
+          "price": 32,
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "basis": "Per shared order",
+          "category": "meat_seafood",
+          "description": "A board of cured meats and cheeses.",
+          "id": "RR-061-I-BCD538EB5",
+          "listing": true,
+          "main": false,
+          "name": "Salumi e Formaggi",
+          "price": 36,
+          "rank": 4,
+          "serves": 2,
+          "variant": "For 2",
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "basis": "Per shared order",
+          "category": "meat_seafood",
+          "description": "A board of cured meats and cheeses.",
+          "id": "RR-061-I-9CCAEE45B",
+          "listing": true,
+          "main": false,
+          "name": "Salumi e Formaggi",
+          "price": 61,
+          "rank": 5,
+          "serves": 4,
+          "variant": "For 4",
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Roman meatballs with polenta, tomato sauce and Fiore Sardo.",
+          "id": "RR-061-I-1E84A4958",
+          "listing": true,
+          "main": false,
+          "name": "Polpette al Sugo",
+          "price": 33,
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Striped bass with borlotti beans, escarole and fig leaf oil.",
+          "id": "RR-061-I-178A91BBD",
+          "listing": true,
+          "main": false,
+          "name": "Pesce e Fagioli",
+          "price": 38,
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "basis": "Per person",
+          "category": "meat_seafood",
+          "description": "Focaccia and cured meats, antipasti, a choice of pasta, striped bass and tiramisu. Optional wine pairing adds $60 per guest.",
+          "id": "RR-061-I-6FCF27372",
+          "listing": true,
+          "main": false,
+          "name": "The Roscioli Feast",
+          "price": 110,
+          "rank": 8,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2026-12-30"
         }
       ],
       "key": "RR-061",
-      "menu": "https://www.rosciolinyc.com/",
-      "menuChecked": "2026-12-15",
+      "menu": "https://www.rosciolinyc.com/menu",
+      "menuChecked": "2026-12-30",
       "menuLabel": "All menus",
       "mixed": false,
       "name": "Roscioli NYC",
       "number": 61,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-061-I-535001B4A": 1,
+            "RR-061-I-A0E0A499D": 1,
+            "RR-061-I-BCD538EB5": 1
+          },
+          "note": "Share the board for two. Trade a few bites of the carbonara and tomato-based amatriciana. This à la carte order excludes drinks and dessert.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-061-I-178A91BBD": 1,
+            "RR-061-I-535001B4A": 1,
+            "RR-061-I-9CCAEE45B": 1,
+            "RR-061-I-A0E0A499D": 1,
+            "RR-061-I-CF63DEBDF": 1
+          },
+          "note": "One board for four, then pass the three Roman pastas around the table. Split the bass as a lighter finish. Drinks and dessert are separate.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-061-I-6FCF27372": 1
+          },
+          "note": "For a dinner reservation offering the Feast, select it once for all six. Each guest chooses a pasta. Bass and tiramisu follow, so skip extra secondi. Wine pairing is optional and excluded.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "SevenRooms",
       "policy": "https://www.sevenrooms.com/explore/rosciolinyc/reservations/create/search",
-      "priced": false,
+      "priced": true,
       "schedule": {
         "batch": null,
         "days": 14,
@@ -18842,6 +19174,7 @@
       },
       "site": "https://www.rosciolinyc.com/",
       "slug": "roscioli-nyc",
+      "tip": "These are credit card prices. The menu already includes the 3% surcharge, which the restaurant waives for cash, debit and gift cards.",
       "website": "https://www.rosciolinyc.com/"
     },
     {
