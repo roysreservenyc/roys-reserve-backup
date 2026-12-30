@@ -3,7 +3,7 @@
     "tax": 0.08875,
     "tip": 0.2
   },
-  "refresh": "2026-12-29",
+  "refresh": "2026-12-30",
   "restaurants": [
     {
       "area": "West Village",
@@ -4955,11 +4955,12 @@
     {
       "area": "SoHo",
       "book": "https://www.sevenrooms.com/explore/450wbroadway/reservations/create/search/",
-      "bookingVerified": "2026-12-17",
+      "bookingVerified": "2026-12-30",
       "cuisine": "Mediterranean",
       "description": "A coal-fired Mediterranean kitchen on West Broadway. Start with raw fish, then move to the lamb or the layered strip steak.",
+      "diet": "For a vegetarian main, ask whether the mushroom and farro can be cooked with vegetable stock and without animal fat. The kitchen says the menu omits some ingredients.",
       "format": "À la carte",
-      "how": "Use Alert Me on the SevenRooms page if your preferred time is missing.",
+      "how": "Or’esh releases tables on DoorDash for up to four. Use the waitlist if your time is gone. Arrive together within 15 minutes of the reservation. Tables are held for two hours once seated.",
       "items": [
         {
           "basis": "Per item",
@@ -4971,7 +4972,7 @@
           "rank": 1,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per glass",
@@ -4984,7 +4985,7 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per glass",
@@ -4998,7 +4999,7 @@
           "variant": "Non-alcoholic",
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -5011,7 +5012,7 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -5023,7 +5024,7 @@
           "rank": 2,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per glass",
@@ -5036,7 +5037,7 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -5050,7 +5051,7 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per glass",
@@ -5064,7 +5065,7 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -5078,7 +5079,7 @@
           "rank": 3,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per glass",
@@ -5092,7 +5093,7 @@
           "rank": 3,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -5106,12 +5107,13 @@
           "rank": 4,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         }
       ],
       "key": "RR-012",
+      "maxParty": 4,
       "menu": "https://www.oresh.com/menus/",
-      "menuChecked": "2026-12-17",
+      "menuChecked": "2026-12-30",
       "mixed": false,
       "name": "Or'esh",
       "number": 12,
@@ -5182,58 +5184,24 @@
           "size": 4,
           "tipBasis": "Subtotal",
           "veg": 0
-        },
-        {
-          "additionalTip": "Customary",
-          "booking": 0,
-          "deposit": {
-            "amount": 0,
-            "nonrefundable": false,
-            "treatment": "None"
-          },
-          "feeTaxable": true,
-          "fixed": 0,
-          "included": false,
-          "lines": {
-            "RR-012-I-1FECF0803": 1,
-            "RR-012-I-2395DC5AC": 2,
-            "RR-012-I-27328AA1C": 1,
-            "RR-012-I-2EA42D606": 2,
-            "RR-012-I-3D79F33B4": 2,
-            "RR-012-I-4D21A12E9": 2,
-            "RR-012-I-6271EAA0D": 2,
-            "RR-012-I-7816C04F7": 1,
-            "RR-012-I-8BAEEF968": 2,
-            "RR-012-I-FD35A25F8": 3
-          },
-          "note": "Give each end a strip, a kebab and a duck breast after the hamachi. Split three desserts.",
-          "prepayment": {
-            "amount": 0,
-            "nonrefundable": false,
-            "treatment": "None"
-          },
-          "service": 0,
-          "serviceTaxable": true,
-          "size": 6,
-          "tipBasis": "Subtotal",
-          "veg": 0
         }
       ],
       "phone": "tel:+12122928999",
       "platform": "SevenRooms",
-      "policy": "https://www.sevenrooms.com/explore/450wbroadway/reservations/create/search/",
+      "policy": "https://www.oresh.com/location/oresh/",
       "priced": true,
       "schedule": {
         "batch": null,
-        "days": null,
-        "hour": null,
+        "days": 7,
+        "hour": 10,
         "monthOffset": null,
         "timezone": "America/New_York",
-        "type": "unknown",
+        "type": "rolling",
         "weekday": null
       },
       "site": "https://www.oresh.com/",
-      "slug": "oresh"
+      "slug": "oresh",
+      "tip": "The $16 Charred Pepper Margarita is the nonalcoholic version. The similarly named $23 cocktail contains tequila and sotol."
     },
     {
       "area": "West Village",
@@ -15531,12 +15499,13 @@
     {
       "area": "West Village",
       "book": "https://www.opentable.com/r/san-sabino-reservations-new-york",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-30",
       "cuisine": "Italian seafood",
       "description": "West Village Italian American cooking, with seafood on the cold side of the menu and an anchovy-spiked steak among the mains.",
+      "diet": "Before choosing the ricotta gnudi, ask about the cheese and any stock in the sauce. The printed Tricolore Sabino lists Piave Vecchio, which the online description omits.",
       "family": "Italian",
       "format": "À la carte",
-      "how": "The restaurant releases tables exclusively on OpenTable.",
+      "how": "Reserve on OpenTable. The bar opens at 4:30 pm, dinner starts at 5 pm and the last seating is at 10:30 pm.",
       "items": [
         {
           "basis": "Per item",
@@ -15548,7 +15517,7 @@
           "rank": 1,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per glass",
@@ -15560,7 +15529,7 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per glass",
@@ -15573,7 +15542,7 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -15587,7 +15556,7 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -15599,7 +15568,7 @@
           "rank": 2,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per glass",
@@ -15611,7 +15580,7 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -15625,7 +15594,21 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Cold brew, demerara and yucca.",
+          "id": "RR-052-I-85CC4C014",
+          "listing": true,
+          "main": false,
+          "name": "Espresso Shakerato",
+          "price": 14,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -15639,7 +15622,7 @@
           "rank": 3,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -15653,7 +15636,21 @@
           "rank": 3,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Passionfruit, Thai basil, tonic and lime.",
+          "id": "RR-052-I-4B974EFD8",
+          "listing": true,
+          "main": false,
+          "name": "Passion & Tonico",
+          "price": 14,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -15667,12 +15664,12 @@
           "rank": 4,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         }
       ],
       "key": "RR-052",
       "menu": "https://www.sansabinonyc.com/menus/",
-      "menuChecked": "2026-12-17",
+      "menuChecked": "2026-12-30",
       "mixed": false,
       "name": "San Sabino",
       "number": 52,
@@ -15793,6 +15790,7 @@
       },
       "site": "https://www.sansabinonyc.com/",
       "slug": "san-sabino",
+      "tip": "The steak comes with anchovy chili crisp and the stuffed mussels contain ’nduja. If your group avoids seafood or pork, take those off the shared order.",
       "website": "https://www.sansabinonyc.com/"
     },
     {
@@ -21824,11 +21822,13 @@
     {
       "area": "Flatiron",
       "book": "https://www.gramercytavern.com/reservations/",
-      "bookingVerified": "2026-12-14",
+      "bookingVerified": "2026-12-30",
       "cuisine": "American",
       "description": "The Tavern is Gramercy Tavern’s à la carte room. The orders here use its regular menu. The Dining Room and holiday menus are separate.",
+      "diet": "Both rooms accommodate dietary requests. In The Tavern, ask whether the grilled broccolini main can be made with vegetable stock. The pappardelle has duck ragù and the chips are cooked in duck fat.",
       "family": "American",
       "format": "Choice of menus",
+      "how": "Select The Tavern for these à la carte orders. The bar takes walk-ins. For the five-course dinner, book The Dining Room. Call (212) 477-0777 from noon to 9 pm to discuss dietary requests.",
       "items": [
         {
           "basis": "Per item",
@@ -21841,7 +21841,7 @@
           "rank": 1,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per glass",
@@ -21854,7 +21854,7 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per glass",
@@ -21866,7 +21866,7 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -21880,7 +21880,7 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -21893,7 +21893,7 @@
           "rank": 2,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -21907,7 +21907,7 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per glass",
@@ -21921,7 +21921,7 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -21935,7 +21935,7 @@
           "rank": 3,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -21949,7 +21949,35 @@
           "rank": 3,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "basis": "Per glass",
+          "category": "mocktail",
+          "description": "Choose the classic or white version.",
+          "id": "RR-088-I-EC68B351B",
+          "listing": true,
+          "main": false,
+          "name": "St. Agrestis Phony Negroni",
+          "price": 15,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "basis": "Per item",
+          "category": "dessert",
+          "description": "Rye, cinnamon and caramel.",
+          "id": "RR-088-I-4A96E029C",
+          "listing": true,
+          "main": false,
+          "name": "Apple Cider Doughnuts",
+          "price": 18,
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -21963,7 +21991,7 @@
           "rank": 4,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         },
         {
           "basis": "Per item",
@@ -21977,13 +22005,13 @@
           "rank": 5,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2026-12-30"
         }
       ],
       "key": "RR-088",
       "legacy": "gramercy",
       "menu": "https://www.gramercytavern.com/",
-      "menuChecked": "2026-12-17",
+      "menuChecked": "2026-12-30",
       "menuLabel": "All menus",
       "mixed": false,
       "name": "Gramercy Tavern",
@@ -22106,7 +22134,8 @@
         "weekday": null
       },
       "site": "https://www.gramercytavern.com/",
-      "slug": "gramercy-tavern"
+      "slug": "gramercy-tavern",
+      "tip": "For a mixed group, choose the room first. The Tavern lets each guest order separately. The Dining Room serves a seasonal menu at dinner."
     },
     {
       "area": "Flatiron",
