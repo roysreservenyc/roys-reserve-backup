@@ -3,7 +3,7 @@
     "tax": 0.08875,
     "tip": 0.2
   },
-  "refresh": "2026-12-30",
+  "refresh": "2026-12-31",
   "restaurants": [
     {
       "area": "West Village",
@@ -19425,16 +19425,17 @@
     {
       "area": "Tribeca",
       "book": "https://www.exploretock.com/atera",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-31",
       "cuisine": "Contemporary tasting",
-      "description": "A seasonal tasting menu at a counter in Tribeca.",
-      "diet": "Contact the restaurant about specific dietary needs before booking.",
+      "description": "At Atera in Tribeca, the counter wraps around the open kitchen. For five, choose the high-top table.",
+      "diet": "Email Atera before booking to check whether the kitchen can adapt the full tasting menu for a vegetarian guest.",
       "format": "Tasting menu",
-      "how": "Look on Tock for the next release date.",
+      "how": "Check Tock for the next release. The counter seats parties of one to four and the high-top takes two to five. Standard bookings require a $200 deposit per guest. Allow at least 48 hours for cancellations or changes.",
       "items": [
         {
           "basis": "Per person",
           "category": "tasting_menu",
+          "description": "The courses change with the season.",
           "id": "RR-067-I-CC9831EBC",
           "main": false,
           "name": "Tasting menu",
@@ -19442,11 +19443,12 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-31"
         },
         {
           "basis": "Per person",
           "category": "beverage_pairing",
+          "description": "Optional with the regular tasting menu.",
           "id": "RR-067-I-9BA334AE7",
           "main": false,
           "name": "Wine pairing",
@@ -19454,12 +19456,13 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-31"
         }
       ],
       "key": "RR-067",
+      "maxParty": 5,
       "menu": "https://ateranyc.com/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-31",
       "mixed": false,
       "name": "Atera",
       "number": 67,
@@ -19480,21 +19483,23 @@
         "weekday": null
       },
       "slug": "atera",
+      "tip": "Wine by the glass is an alternative to the full pairing. Menu prices exclude service and gratuity. Special events have separate pricing.",
       "website": "https://ateranyc.com/"
     },
     {
       "area": "Williamsburg",
       "book": "https://www.opentable.com/r/aska-brooklyn",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-31",
       "cuisine": "Scandinavian tasting",
       "description": "A Scandinavian tasting menu in Williamsburg, Brooklyn.",
+      "diet": "Check with Aska before prepaying for a vegetarian diner. Detail each guest’s restrictions on OpenTable at least 72 hours in advance.",
       "format": "Tasting menu",
-      "how": "At noon New York time on the first of each month, Aska opens the following month. Choose your date before opening the booking page.",
+      "how": "OpenTable releases the following month at noon Eastern on the first. Reservations are prepaid and nonrefundable. Ask at least 48 hours ahead about rebooking within 30 days for $100 per person.",
       "items": [
         {
           "basis": "Per person",
           "category": "tasting_menu",
-          "description": "Twelve to fourteen courses built around produce from the Northeast. Wine pairings are available at the table.",
+          "description": "Twelve to fourteen courses built around ingredients from the Northeast. Optional wine pairings start at $250 per guest and can be chosen at the table.",
           "id": "RR-068-I-1F333024C",
           "main": false,
           "name": "Aska Tasting Menu",
@@ -19502,10 +19507,12 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-31"
         }
       ],
       "key": "RR-068",
+      "menu": "https://www.askanyc.com/dining",
+      "menuChecked": "2026-12-31",
       "mixed": false,
       "name": "Aska",
       "number": 68,
@@ -19527,6 +19534,7 @@
       },
       "site": "https://www.askanyc.com/",
       "slug": "aska",
+      "tip": "For six to ten, request the private dining room for the full tasting. The Cellar Lounge serves a separate nine-course menu.",
       "website": "https://www.askanyc.com/"
     },
     {
@@ -21840,16 +21848,18 @@
     {
       "area": "Midtown",
       "book": "https://www.themodernnyc.com/reservations-11/",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-31",
       "cuisine": "New American tasting",
-      "description": "A contemporary American dining room at the Museum of Modern Art. Check the room when booking.",
+      "description": "Overlooking MoMA’s sculpture garden, The Modern offers two lengths of dinner. Lunch adds a three-course option for a shorter visit.",
+      "diet": "Check vegetarian arrangements with the dining room before booking. The squash ravioli on the lunch menu comes with charcuterie sauce.",
       "family": "American",
       "format": "Tasting menu",
-      "how": "For The Modern, choose the dining room. The Bar Room takes reservations separately and also welcomes walk-ins.",
+      "how": "Choose The Modern for the dining room. Book at noon Eastern 28 days ahead. The separate Bar Room takes walk-ins. The Kitchen Table seats up to four.",
       "items": [
         {
           "basis": "Per person",
           "category": "tasting_menu",
+          "description": "Six courses with extra bites to share.",
           "id": "RR-086-I-24E65ADEB",
           "main": false,
           "name": "Lunch tasting menu",
@@ -21857,12 +21867,12 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-31"
         },
         {
           "basis": "Per person",
           "category": "beverage_pairing",
-          "description": "This is the lower-priced pairing for the lunch tasting menu. The three-course prix fixe has its own wine option.",
+          "description": "The lighter spend of the two pairings for the six-course lunch.",
           "id": "RR-086-I-53EB4A3D9",
           "main": false,
           "name": "Discovery Pairing · lunch",
@@ -21870,12 +21880,96 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-31"
+        },
+        {
+          "basis": "Per person",
+          "category": "tasting_menu",
+          "description": "Choose three courses. The lunch menu lists jasmine coconut gelato with kabosu and lemongrass among the desserts.",
+          "id": "RR-086-I-1EC838150",
+          "listing": true,
+          "main": false,
+          "name": "Three Course Prix Fixe · lunch",
+          "price": 115,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-31"
+        },
+        {
+          "basis": "Per person",
+          "category": "beverage_pairing",
+          "description": "For the six-course lunch tasting.",
+          "id": "RR-086-I-C9D10E0B7",
+          "listing": true,
+          "main": false,
+          "name": "Reserve Pairing · lunch",
+          "price": 295,
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-31"
+        },
+        {
+          "basis": "Per person",
+          "category": "tasting_menu",
+          "description": "The shorter dinner. The sample menu includes raw scallops with grapefruit dashi and kombu.",
+          "id": "RR-086-I-9B8CC8B72",
+          "listing": true,
+          "main": false,
+          "name": "Impressions · dinner",
+          "price": 185,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-31"
+        },
+        {
+          "basis": "Per person",
+          "category": "beverage_pairing",
+          "description": "For the three-course prix fixe only.",
+          "id": "RR-086-I-7658D55FC",
+          "listing": true,
+          "main": false,
+          "name": "Wine Pairing · three-course lunch",
+          "price": 85,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-31"
+        },
+        {
+          "basis": "Per person",
+          "category": "tasting_menu",
+          "description": "The longer dinner. The sample adds cauliflower with crab and venison with maitake and juniper.",
+          "id": "RR-086-I-7D783D37C",
+          "listing": true,
+          "main": false,
+          "name": "Abstractions · dinner",
+          "price": 285,
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-31"
+        },
+        {
+          "basis": "Per person",
+          "category": "tasting_menu",
+          "description": "A separate tasting inside the kitchen for up to four, at lunch or dinner.",
+          "id": "RR-086-I-5CBA29F02",
+          "listing": true,
+          "main": false,
+          "name": "The Kitchen Table",
+          "price": 345,
+          "rank": 5,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-31"
         }
       ],
       "key": "RR-086",
       "menu": "https://www.themodernnyc.com/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-31",
       "menuLabel": "All menus",
       "mixed": false,
       "name": "The Modern",
@@ -21884,7 +21978,7 @@
       "orders": [],
       "platform": "Restaurant",
       "policy": "https://www.themodernnyc.com/reservations-11/",
-      "price": 255,
+      "price": 115,
       "priceLabel": "Starting menu per person",
       "priced": true,
       "schedule": {
@@ -21897,7 +21991,8 @@
         "weekday": null
       },
       "site": "https://www.themodernnyc.com/",
-      "slug": "the-modern"
+      "slug": "the-modern",
+      "tip": "At dinner, the sample menus both finish with black cherry, chocolate and Earl Grey. Abstractions adds green apple with coconut and bergamot. Courses change, and holiday seatings are priced separately."
     },
     {
       "area": "Greenwich Village",
