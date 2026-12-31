@@ -9458,18 +9458,18 @@
     {
       "area": "Midtown",
       "book": "https://resy.com/cities/new-york-ny/venues/le-bernardin",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-31",
       "cuisine": "French seafood",
-      "description": "A French dining room in Midtown with a focus on seafood. The dinner menu is linked here.",
-      "diet": "The entire table chooses the vegetarian tasting together.",
+      "description": "At Eric Ripert’s Midtown dining room, choose a three-course lunch, a four-course dinner or a tasting menu for the table.",
+      "diet": "The vegetarian tasting runs from chilled soba to a hazelnut and chocolate cone. Everyone at the table must choose the same tasting menu. Ask about individual vegetarian options before planning a mixed dinner.",
       "dietType": "Good",
       "format": "Choice of menus",
-      "how": "Reserve the main dining room. The lounge accepts walk-ins.",
+      "how": "The following month opens on the first. Check the restaurant’s release notice for separate Resy and phone times. A card is required. Cancel at least 48 hours ahead to avoid a $150 fee per guest. The lounge takes walk-ins only.",
       "items": [
         {
           "basis": "Per person",
           "category": "tasting_menu",
-          "description": "Chilled soba, stuffed cabbage and black truffle tagliatelle. The menu is chosen by the whole table.",
+          "description": "Chilled soba, beet bourguignon, stuffed cabbage and black truffle tagliatelle, followed by apple and hazelnut desserts.",
           "id": "RR-029-I-6B7FDFAFD",
           "listing": true,
           "main": true,
@@ -9478,12 +9478,12 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "as_served",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-31"
         },
         {
           "basis": "Per person",
           "category": "beverage_pairing",
-          "description": "The difference between the food-only and paired menus, per guest.",
+          "description": "The additional cost per guest for either tasting menu. The paired totals are $450 for the vegetarian menu and $530 for the chef’s menu.",
           "id": "RR-029-I-9AEA06655",
           "listing": true,
           "main": false,
@@ -9492,12 +9492,12 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-31"
         },
         {
           "basis": "Per person",
           "category": "tasting_menu",
-          "description": "A seafood-led progression, from tuna and caviar to lobster and black truffle.",
+          "description": "The current holiday menu opens with bluefin tuna and caviar and includes lobster with crispy lasagna and black truffle sauce.",
           "id": "RR-029-I-A4E39981F",
           "listing": true,
           "main": false,
@@ -9506,12 +9506,40 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-31"
+        },
+        {
+          "basis": "Per person",
+          "category": "tasting_menu",
+          "description": "Four courses. Options include yellowfin tuna with foie gras and grilled hiramasa with mushroom-filled cabbage.",
+          "id": "RR-029-I-FF899810C",
+          "listing": true,
+          "main": false,
+          "name": "Dinner Prix Fixe",
+          "price": 225,
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-31"
+        },
+        {
+          "basis": "Per person",
+          "category": "tasting_menu",
+          "description": "Three courses. Options include lobster with crispy lasagna and black truffle sauce.",
+          "id": "RR-029-I-84584AEB8",
+          "listing": true,
+          "main": false,
+          "name": "Lunch Prix Fixe",
+          "price": 142,
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-31"
         }
       ],
       "key": "RR-029",
       "menu": "https://www.le-bernardin.com/menus",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2026-12-31",
       "menuLabel": "All menus",
       "mixed": false,
       "name": "Le Bernardin",
@@ -9519,7 +9547,7 @@
       "ordered": false,
       "orders": [],
       "platform": "Resy",
-      "policy": "https://resy.com/cities/new-york-ny/venues/le-bernardin",
+      "policy": "https://www.le-bernardin.com/accessible/reservations",
       "priced": true,
       "schedule": {
         "batch": null,
@@ -9531,7 +9559,8 @@
         "weekday": null
       },
       "site": "https://www.le-bernardin.com/",
-      "slug": "le-bernardin"
+      "slug": "le-bernardin",
+      "tip": "For dessert, the coffee choux pairs dulce de leche with coffee ice cream. The Mont Blanc layers chestnut cream, vanilla Chantilly and crisp meringue."
     },
     {
       "area": "Columbus Circle",
@@ -19193,16 +19222,17 @@
     {
       "area": "Flatiron",
       "book": "https://www.exploretock.com/noda-nyc",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-31",
       "cuisine": "Omakase",
-      "description": "An omakase counter on West 20th Street. Reservations are handled by Tock.",
+      "description": "Behind Shinji on West 20th Street, Noda serves a seasonal omakase at a curved counter. The beverage team offers wine, sake and cocktails.",
+      "diet": "Ask Noda whether the kitchen can serve a complete vegetarian omakase before prepaying.",
       "format": "Omakase",
-      "how": "Book the prepaid counter for one to six. Tock lists the next release on its reservation page.",
+      "how": "Check Tock for the next release. The regular prepaid counter lists one to five guests. Once you choose a time, you have seven minutes to finish booking. For six or seven, check directly. For eight or more, email the restaurant.",
       "items": [
         {
           "basis": "Per person",
           "category": "tasting_menu",
-          "description": "A seasonal progression of twenty courses at the counter. Special events have separate pricing.",
+          "description": "Twenty courses, opening with small composed dishes before the sushi.",
           "id": "RR-062-I-280ABBB9D",
           "main": false,
           "name": "Noda’s Counter",
@@ -19210,11 +19240,12 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-31"
         }
       ],
       "key": "RR-062",
-      "maxParty": 6,
+      "maxParty": 5,
+      "menuChecked": "2026-12-31",
       "mixed": false,
       "name": "Noda",
       "number": 62,
@@ -19236,6 +19267,7 @@
       },
       "site": "https://www.noda.nyc/",
       "slug": "noda",
+      "tip": "Choose the regular counter experience for the standard menu. Special events have their own prices and inclusions.",
       "website": "https://www.noda.nyc/"
     },
     {
@@ -23685,18 +23717,18 @@
     {
       "area": "Columbus Circle",
       "book": "https://www.sevenrooms.com/explore/jeangeorges/reservations/create/search/",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2026-12-31",
       "cuisine": "French",
-      "description": "The restaurant at Columbus Circle includes two dining rooms, Jean-Georges and Nougatine.",
-      "diet": "The kitchen offers a separate six-course vegetarian menu.",
+      "description": "At One Central Park West, Jean-Georges serves a shorter lunch and four dinner menus. The 1997 Classics menu revisits dishes from the restaurant’s early years.",
+      "diet": "Choose the six-course vegetarian dinner for a full meat-free menu. The six-course lunch includes fish. Ask about lunch substitutions before booking.",
       "dietType": "Good",
       "format": "Choice of menus",
-      "how": "Choose Jean-Georges for the tasting menus. Nougatine and the Terrace have separate bookings.",
+      "how": "Book Jean-Georges on SevenRooms for the dining room. Nougatine and the Terrace have separate reservations. For seating or dietary requests, call the dining room at (212) 299-3900.",
       "items": [
         {
           "basis": "Per person",
           "category": "tasting_menu",
-          "description": "The sample sequence moves from caviar to black bass, Wagyu and sugar pumpkin.",
+          "description": "Caviar with quinoa and buttermilk, black bass and Wagyu, then Mont Blanc with satsuma and espresso chocolate.",
           "id": "RR-092-I-998D7859F",
           "listing": true,
           "main": false,
@@ -23705,12 +23737,12 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-31"
         },
         {
           "basis": "Per person",
           "category": "tasting_menu",
-          "description": "A longer meal that includes egg toast with caviar.",
+          "description": "Egg toast with caviar, Maine lobster and spiced duck, finishing with caramelized apple, crème fraîche and quince.",
           "id": "RR-092-I-758991CE7",
           "listing": true,
           "main": false,
@@ -23719,12 +23751,12 @@
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-31"
         },
         {
           "basis": "Per person",
           "category": "tasting_menu",
-          "description": "A dedicated menu with potato pierogi, cabbage and flowering tofu.",
+          "description": "Potato pierogi with garlic butter, agedashi tofu in romanesco broth and truffled cabbage. Gingerbread, cranberry and pistachio close the menu.",
           "id": "RR-092-I-1D23901A4",
           "listing": true,
           "main": true,
@@ -23733,12 +23765,12 @@
           "rank": 3,
           "vegan": "unknown",
           "vegetarian": "as_served",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-31"
         },
         {
           "basis": "Per person",
           "category": "tasting_menu",
-          "description": "A retrospective menu with egg caviar and tuna ribbons.",
+          "description": "Egg caviar with vodka whipped cream, tuna ribbons, lobster tartine and warm chocolate cake with vanilla ice cream.",
           "id": "RR-092-I-B06A3B011",
           "listing": true,
           "main": false,
@@ -23747,12 +23779,40 @@
           "rank": 4,
           "vegan": "unknown",
           "vegetarian": "unknown",
-          "verifiedAt": "2026-12-15"
+          "verifiedAt": "2026-12-31"
+        },
+        {
+          "basis": "Per person",
+          "category": "tasting_menu",
+          "description": "Select three savory dishes, then cheese or dessert. Lobster and Wagyu carry supplements.",
+          "id": "RR-092-I-A0299BADF",
+          "listing": true,
+          "main": false,
+          "name": "Three Course · lunch",
+          "price": 138,
+          "rank": 5,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-31"
+        },
+        {
+          "basis": "Per person",
+          "category": "tasting_menu",
+          "description": "Egg toast with caviar, amberjack, cabbage, black bass and duck, followed by Mont Blanc.",
+          "id": "RR-092-I-4C39736C5",
+          "listing": true,
+          "main": false,
+          "name": "Six Course · lunch",
+          "price": 298,
+          "rank": 6,
+          "vegan": "unknown",
+          "vegetarian": "unknown",
+          "verifiedAt": "2026-12-31"
         }
       ],
       "key": "RR-092",
       "menu": "https://www.jean-georgesrestaurant.com/jean-georges/menus/",
-      "menuChecked": "2026-12-14",
+      "menuChecked": "2026-12-31",
       "mixed": false,
       "name": "Jean-Georges",
       "number": 92,
@@ -23772,6 +23832,7 @@
       },
       "site": "https://www.jean-georgesrestaurant.com/",
       "slug": "jean-georges",
+      "tip": "The two six-course dinners share a black truffle course with chanterelles, rice and chives. For egg caviar and warm chocolate cake, choose 1997 Classics. Dishes change with the season.",
       "website": "https://www.jean-georgesrestaurant.com/"
     },
     {
