@@ -3,7 +3,7 @@
     "tax": 0.08875,
     "tip": 0.2
   },
-  "refresh": "2026-12-31",
+  "refresh": "2027-01-01",
   "restaurants": [
     {
       "area": "West Village",
@@ -10855,13 +10855,16 @@
     {
       "area": "Upper East Side",
       "book": "https://www.sevenrooms.com/explore/leveaudor/reservations/create/search/",
-      "bookingVerified": "2026-12-14",
+      "bookingVerified": "2027-01-01",
       "cuisine": "French bistro",
-      "description": "A fifteen-table French bistro on East 60th Street. Reservations go through SevenRooms.",
+      "description": "This East 60th Street bistro has just fifteen tables. The prix fixe is $85 per person at lunch, Tuesday through Friday, and $145 at dinner, Tuesday through Saturday.",
+      "diet": "Both menus list stuffed cabbage with farro and mushrooms. Ask about the filling, stock and sauce before counting on it as a vegetarian main.",
       "format": "Prix fixe",
+      "how": "Book the exact party size on SevenRooms. The dining room seats up to four per table and won’t combine tables. For six, inquire about private dining. The five bar seats take walk-ins. No-shows pay the full menu price.",
       "items": [
         {
           "category": "meat_seafood",
+          "description": "Pastry-wrapped pâté on both lunch and dinner menus.",
           "id": "RR-037-I-F4DF8C391",
           "main": false,
           "name": "Pâté en Croûte",
@@ -10871,6 +10874,7 @@
         },
         {
           "category": "dessert",
+          "description": "Floating meringue from the dinner dessert selection.",
           "id": "RR-037-I-D610990E1",
           "main": false,
           "name": "Île Flottante",
@@ -10879,18 +10883,119 @@
           "vegetarian": "unknown"
         },
         {
+          "category": "tasting_menu",
+          "description": "Tuesday to Friday. Choices include duck confit or roast chicken with potato purée.",
+          "id": "RR-037-I-6C1E49534",
+          "listing": true,
+          "main": false,
+          "name": "Lunch prix fixe",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
           "category": "meat_seafood",
+          "description": "Duck breast with cherries at dinner. Lunch lists duck confit instead.",
           "id": "RR-037-I-151C4A93C",
           "main": false,
           "name": "Duck Magret aux Cerises",
           "rank": 2,
           "vegan": "no",
           "vegetarian": "no"
+        },
+        {
+          "category": "dessert",
+          "description": "Thin prune tart.",
+          "id": "RR-037-I-5CFD4F07D",
+          "listing": true,
+          "main": false,
+          "name": "Tarte Fine aux Pruneaux",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "tasting_menu",
+          "description": "Tuesday to Saturday. The green salad is served for the table.",
+          "id": "RR-037-I-0CF040A46",
+          "listing": true,
+          "main": false,
+          "name": "Dinner prix fixe",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Provençal snails, offered at lunch and dinner.",
+          "id": "RR-037-I-30F2441B1",
+          "listing": true,
+          "main": false,
+          "name": "Les Escargots Provençal",
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "dessert",
+          "description": "Chocolate gratin.",
+          "id": "RR-037-I-010798EBC",
+          "listing": true,
+          "main": false,
+          "name": "Gratin au Chocolat",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "A choice of oysters or littleneck clams.",
+          "id": "RR-037-I-B1345B5F9",
+          "listing": true,
+          "main": false,
+          "name": "Oysters ou Little Necks",
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Strips of fluke with tartare sauce.",
+          "id": "RR-037-I-3A315B7A9",
+          "listing": true,
+          "main": false,
+          "name": "Goujonettes of Fluke",
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Hanger steak and fries with béarnaise or pepper sauce.",
+          "id": "RR-037-I-F1907F293",
+          "listing": true,
+          "main": false,
+          "name": "Onglet Frites",
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Chicken with Jura’s yellow wine.",
+          "id": "RR-037-I-87508A4B1",
+          "listing": true,
+          "main": false,
+          "name": "Poulet au Vin Jaune",
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no"
         }
       ],
       "key": "RR-037",
+      "maxParty": 4,
       "menu": "https://www.lvdnyc.com/menus/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2027-01-01",
       "mixed": false,
       "name": "Le Veau d'Or",
       "number": 37,
@@ -10908,7 +11013,8 @@
         "type": "rolling",
         "weekday": null
       },
-      "slug": "le-veau-dor"
+      "slug": "le-veau-dor",
+      "tip": "For two at dinner, start with pâté and escargots, then split the duck and steak frites. For four, add oysters and fluke to start, then chicken and the market fish. The green salad comes for the table."
     },
     {
       "area": "Lower East Side",
@@ -19585,14 +19691,16 @@
     {
       "area": "Williamsburg",
       "book": "https://resy.com/cities/new-york-ny/venues/maison-premiere",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2027-01-01",
       "cuisine": "Cocktail / seafood",
-      "description": "A Williamsburg oyster bar with a cocktail program. The linked menu covers dinner.",
+      "description": "At this Williamsburg oyster bar, the Old King Cole Martini is prepared tableside. The full dinner menu ends at 10:30 pm.",
+      "diet": "The mushroom salad comes with stracciatella and the chicory salad with blue cheese. Ask about cheese and dressing ingredients before planning a vegetarian meal.",
       "format": "Cocktail bar",
-      "how": "Check Resy up to one month ahead for parties of up to six. Specify your seating preference when booking.",
+      "how": "Book up to six on Resy one month ahead. Request the garden in season. The bar and dining room also take walk-ins as space allows. Inquire directly about the greenhouse table for up to ten.",
       "items": [
         {
           "category": "meat_seafood",
+          "description": "Fried shallot, capers, egg yolk and anchovy aioli.",
           "id": "RR-069-I-CCA561123",
           "main": false,
           "name": "Steak Tartare",
@@ -19601,24 +19709,268 @@
           "vegetarian": "no"
         },
         {
+          "category": "cocktail",
+          "description": "Old Raj gin, orange bitters and Gordal olives, prepared tableside. Caviar is extra.",
+          "id": "RR-069-I-D8F0393F7",
+          "main": false,
+          "name": "Old King Cole Martini",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Pineapple, lime, ginger, green bell pepper and ginger beer.",
+          "id": "RR-069-I-66CC79DFD",
+          "listing": true,
+          "main": false,
+          "name": "The Giving Tree",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
           "category": "meat_seafood",
+          "description": "Maine lobster with brown butter on brioche, served with potato chips.",
           "id": "RR-069-I-386D4B1D3",
           "main": false,
           "name": "Lobster Roll",
           "rank": 2,
           "vegan": "no",
           "vegetarian": "no"
+        },
+        {
+          "category": "cocktail",
+          "description": "A rye Sazerac with Herbsaint, Peychaud’s and Creole bitters.",
+          "id": "RR-069-I-424C8B6D8",
+          "main": false,
+          "name": "St. Jefferson",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Orange and pineapple juices with lemon and coconut.",
+          "id": "RR-069-I-1B3726708",
+          "listing": true,
+          "main": false,
+          "name": "Piña Colada",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Garlic and herb butter, Espelette pepper and breadcrumbs.",
+          "id": "RR-069-I-AA575BEB5",
+          "listing": true,
+          "main": false,
+          "name": "Broiled Oysters",
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "cocktail",
+          "description": "A Sazerac with single-barrel rye, Jade 1901 and aromatic bitters.",
+          "id": "RR-069-I-A0622AD97",
+          "main": false,
+          "name": "St. Tammany",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Peach, grapefruit, cucumber and basil with soda.",
+          "id": "RR-069-I-0D59F83F2",
+          "listing": true,
+          "main": false,
+          "name": "Open Secret",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Bluefin tuna, dayboat scallop and mackerel.",
+          "id": "RR-069-I-90BD75560",
+          "listing": true,
+          "main": false,
+          "name": "Crudo Trio",
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "cocktail",
+          "description": "Four styles of sherry with lemon and blackberry.",
+          "id": "RR-069-I-77EBD3652",
+          "listing": true,
+          "main": false,
+          "name": "Maison Sherry Cobbler",
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Passion fruit, pineapple, lemon and soda.",
+          "id": "RR-069-I-149D73AFC",
+          "listing": true,
+          "main": false,
+          "name": "Hurricane",
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Cherrystone butter, gremolata and Osetra caviar.",
+          "id": "RR-069-I-E23B341C5",
+          "listing": true,
+          "main": false,
+          "name": "Linguini and Clams",
+          "rank": 5,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Corn succotash, bacon and Nantua sauce.",
+          "id": "RR-069-I-B6B3B0477",
+          "listing": true,
+          "main": false,
+          "name": "Seared Day Boat Scallops",
+          "rank": 6,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Potato gnocchi, black truffle bordelaise and Tuscan kale.",
+          "id": "RR-069-I-0A8A983E5",
+          "listing": true,
+          "main": false,
+          "name": "Wagyu Beef Cheek",
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no"
         }
       ],
       "key": "RR-069",
+      "maxParty": 6,
       "menu": "https://maisonpremiere.com/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2027-01-01",
       "menuLabel": "All menus",
       "mixed": false,
       "name": "Maison Premiere",
       "number": 69,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-069-I-0D59F83F2": 1,
+            "RR-069-I-B6B3B0477": 1,
+            "RR-069-I-CCA561123": 1,
+            "RR-069-I-D8F0393F7": 1,
+            "RR-069-I-E23B341C5": 1
+          },
+          "note": "Share the tartare first, then take one main each. The scallops come with bacon.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-069-I-0A8A983E5": 1,
+            "RR-069-I-1B3726708": 1,
+            "RR-069-I-424C8B6D8": 1,
+            "RR-069-I-66CC79DFD": 1,
+            "RR-069-I-90BD75560": 1,
+            "RR-069-I-AA575BEB5": 1,
+            "RR-069-I-B6B3B0477": 1,
+            "RR-069-I-D8F0393F7": 1,
+            "RR-069-I-E23B341C5": 2
+          },
+          "note": "Pass the crudo and broiled oysters before two orders of linguini, one scallop plate and one beef cheek.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-069-I-0A8A983E5": 2,
+            "RR-069-I-0D59F83F2": 1,
+            "RR-069-I-149D73AFC": 1,
+            "RR-069-I-424C8B6D8": 1,
+            "RR-069-I-66CC79DFD": 1,
+            "RR-069-I-77EBD3652": 1,
+            "RR-069-I-90BD75560": 1,
+            "RR-069-I-AA575BEB5": 2,
+            "RR-069-I-B6B3B0477": 2,
+            "RR-069-I-CCA561123": 1,
+            "RR-069-I-D8F0393F7": 1,
+            "RR-069-I-E23B341C5": 2
+          },
+          "note": "Share the crudo and tartare cold, then pass two orders of broiled oysters. Two of each main give everyone a plate.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "Resy",
       "policy": "https://maisonpremiere.com/",
       "priced": false,
@@ -19633,6 +19985,7 @@
       },
       "site": "https://maisonpremiere.com/",
       "slug": "maison-premiere",
+      "tip": "The lobster roll is market price. Ask for today’s price before adding it to the table. The restaurant currently lists no oyster happy hour.",
       "website": "https://maisonpremiere.com/"
     },
     {
@@ -19735,12 +20088,36 @@
     {
       "area": "Flatiron",
       "book": "https://resy.com/cities/new-york-ny/venues/clemente-bar",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2027-01-01",
       "cuisine": "Cocktail bar",
-      "description": "The lounge serves à la carte cocktails and bar snacks. These drinks come from its sample list and can change. The Studio is a separate tasting experience.",
+      "description": "Enter through Eleven Madison Park and head upstairs for cocktails and shared plates. The Lounge publishes a sample menu, so the selections below can change.",
+      "diet": "The Lounge sample includes a mushroom burger with ranch and avocado inari. Check the dressing and rice seasoning with the team when arranging a vegetarian meal.",
       "format": "Cocktail bar",
-      "how": "Choose between the lounge and the tasting studio before booking. Use the Resy waitlist if your date is full.",
+      "how": "Reserve the Lounge on Resy up to three weeks ahead for up to six. Walk-ins are welcome. Guests must be 21 or older. Cancel at least 48 hours ahead to avoid a $25 fee per guest. The Studio books separately.",
       "items": [
+        {
+          "category": "meat_seafood",
+          "description": "Roast duck on milk bread with scallion, cilantro and unagi sauce.",
+          "id": "RR-072-I-BFCE70FD3",
+          "listing": true,
+          "main": false,
+          "name": "D.L.T.",
+          "rank": 1,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "other",
+          "course": "Bar snacks",
+          "description": "Sticky rice, lime and shiso.",
+          "id": "RR-072-I-E32049AFA",
+          "listing": true,
+          "main": false,
+          "name": "Avocado Inari Pockets",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
         {
           "category": "cocktail",
           "description": "Toki Japanese whisky with masa, fig leaf and Bitter Bianco.",
@@ -19749,6 +20126,40 @@
           "main": false,
           "name": "Restricted Vision",
           "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Seedlip Garden, cucumber, green apple and amazake.",
+          "id": "RR-072-I-A95ECAE7D",
+          "listing": true,
+          "main": false,
+          "name": "Proxy Fizz",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "dessert",
+          "description": "Milk ice cream with honey brittle.",
+          "id": "RR-072-I-83398C620",
+          "listing": true,
+          "main": false,
+          "name": "Milk and Honey",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "other",
+          "course": "Bar snacks",
+          "description": "Butter lettuce, tomato and ranch.",
+          "id": "RR-072-I-FC82D8FA8",
+          "listing": true,
+          "main": false,
+          "name": "Clemente Mushroom Burger",
+          "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown"
         },
@@ -19764,12 +20175,56 @@
           "vegetarian": "unknown"
         },
         {
+          "category": "mocktail",
+          "description": "Everleaf Mountain with cola spices and clarified whey.",
+          "id": "RR-072-I-840C9C252",
+          "listing": true,
+          "main": false,
+          "name": "Kalimotxo",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Country ham oil, pickled green tomato, Alabama white sauce and hot sauce.",
+          "id": "RR-072-I-5DD0926E4",
+          "listing": true,
+          "main": false,
+          "name": "Darling Fried Chicken",
+          "rank": 2,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "dessert",
+          "description": "Candied hazelnuts and vanilla cream.",
+          "id": "RR-072-I-AA0096628",
+          "listing": true,
+          "main": false,
+          "name": "Chocolate Mousse",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
           "category": "cocktail",
           "description": "Gin and clairin, with basil, pepita orgeat and rhubarb.",
           "id": "RR-072-I-EC7F89E0D",
           "listing": true,
           "main": false,
           "name": "Still Life",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Roots Divino Bianco, red bitter, Earl Grey and toasted coconut foam.",
+          "id": "RR-072-I-0BB313E34",
+          "listing": true,
+          "main": false,
+          "name": "Marlboro",
           "rank": 3,
           "vegan": "unknown",
           "vegetarian": "unknown"
@@ -19787,8 +20242,9 @@
         }
       ],
       "key": "RR-072",
+      "maxParty": 6,
       "menu": "https://www.clementebar.com/bar",
-      "menuChecked": "2026-12-17",
+      "menuChecked": "2027-01-01",
       "mixed": false,
       "name": "Clemente Bar",
       "number": 72,
@@ -19808,7 +20264,7 @@
       },
       "site": "https://www.clementebar.com/",
       "slug": "clemente-bar",
-      "tip": "The lounge publishes a rotating sample list. The Studio takes separate reservations for the two-hour omakase.",
+      "tip": "The Lounge allows an hour and 45 minutes for up to three guests and two hours for four or more. Look for the zero-proof section on the drinks list.",
       "website": "https://www.clementebar.com/"
     },
     {
