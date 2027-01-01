@@ -13582,13 +13582,13 @@
     {
       "area": "East Village",
       "book": "https://resy.com/link?venue_id=79848",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2027-01-01",
       "cuisine": "Ramen",
       "description": "Breakfast ramen in the East Village. The chef’s counter seats parties of two from Friday to Sunday. Choose the bowls when you book.",
-      "diet": "Everything Egg Drop makes a full breakfast. Select vegetarian sesame-shoyu when preordering. The separate broth cup contains schmaltz.",
+      "diet": "Choose vegetarian sesame-shoyu for Everything Egg Drop when preordering. The separate broth cup contains schmaltz. The kitchen does not offer vegan or gluten-free ramen.",
       "dietType": "Limited",
       "format": "À la carte",
-      "how": "Two-person reservations open on the 1st and 15th of each month at 9 am ET.",
+      "how": "Choose Chef’s Counter on Resy for two, Friday through Sunday. Preorder when booking. Reservations are nonrefundable. Request a date change at least 48 hours ahead, subject to availability.",
       "items": [
         {
           "basis": "Per item",
@@ -13603,7 +13603,7 @@
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "modified",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2027-01-01"
         },
         {
           "basis": "Per item",
@@ -13618,7 +13618,7 @@
           "variant": "With soy egg",
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2027-01-01"
         },
         {
           "basis": "Per item",
@@ -13632,7 +13632,7 @@
           "rank": 2,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2027-01-01"
         },
         {
           "basis": "Per item",
@@ -13646,7 +13646,7 @@
           "rank": 3,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2027-01-01"
         },
         {
           "basis": "Per item",
@@ -13660,13 +13660,57 @@
           "rank": 4,
           "vegan": "no",
           "vegetarian": "no",
-          "verifiedAt": "2026-12-17"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Nori-shoyu with cream cheese foam, pickled red onion, fried capers and dill.",
+          "id": "RR-044-I-4379C5E04",
+          "listing": true,
+          "main": false,
+          "name": "Lox",
+          "price": 33,
+          "rank": 5,
+          "variant": "With soy egg",
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Applewood-smoked bacon, Parmesan, pepper and scallions in lard-shoyu.",
+          "essential": true,
+          "id": "RR-044-I-9AEDED608",
+          "main": false,
+          "name": "Bacon & Cheese",
+          "price": 31,
+          "rank": 6,
+          "variant": "With fried egg",
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "basis": "Per item",
+          "category": "meat_seafood",
+          "description": "Smoked bacon with Parmesan, pepper and scallions.",
+          "id": "RR-044-I-FF24FC89C",
+          "listing": true,
+          "main": false,
+          "name": "Bacon, Fried Egg & Cheese Bao",
+          "price": 10,
+          "rank": 7,
+          "vegan": "no",
+          "vegetarian": "no",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "key": "RR-044",
       "maxParty": 2,
       "menu": "https://www.ramenbyra.com/ramen-by-ra",
-      "menuChecked": "2026-12-17",
+      "menuChecked": "2027-01-01",
       "mixed": true,
       "name": "Ramen By Ra",
       "number": 44,
@@ -13767,7 +13811,7 @@
       },
       "site": "https://www.ramenbyra.com/",
       "slug": "ramen-by-ra",
-      "tip": "The counter requires a preorder through Resy. Window service has a different menu.",
+      "tip": "The 45-minute sitting includes a ten-minute grace period. Orders are final. For a solo visit, the pickup window offers a separate menu. At the counter, try hot hojicha or chilled sparkling tea.",
       "website": "https://www.ramenbyra.com/"
     },
     {
@@ -19991,15 +20035,16 @@
     {
       "area": "Gramercy",
       "book": "https://resy.com/cities/new-york-ny/venues/martinys",
-      "bookingVerified": "2026-12-18",
+      "bookingVerified": "2027-01-01",
       "cuisine": "Cocktail bar",
-      "description": "Takuma Watanabe’s Japanese cocktail bar occupies a former carriage house on East 17th Street. The signature martini brings together sherry, port and cognac.",
+      "description": "A three-story Gramercy carriage house is home to Takuma Watanabe’s Japanese cocktail bar. The house martini brings together gin, sherry, port and Cognac.",
+      "diet": "If you plan to eat here, check the evening’s bar bites with Martiny’s before booking for a vegetarian guest.",
       "format": "Cocktail bar",
-      "how": "Guests must be 21 or older. Reserved seats have a $50 minimum per person and a ten-minute grace period. Cancel free until 1 pm on the day. Walk-ins are seated in arrival order.",
+      "how": "Reserve on Resy 14 days ahead or walk in on a first-come basis. Reserved seats carry a $50 minimum per guest. Cancel by 1 pm on the day of your visit to avoid a fee. The bar holds seats for ten minutes.",
       "items": [
         {
           "category": "cocktail",
-          "description": "Bombay Sapphire gin and Manzanilla sherry with port, St-Germain, cognac and a marinated grape.",
+          "description": "Bombay Sapphire gin, manzanilla sherry, port, elderflower liqueur, Hine Rare Cognac and grapes.",
           "id": "RR-070-I-F59080E8B",
           "main": false,
           "name": "Grand Martiny's",
@@ -20009,7 +20054,7 @@
         }
       ],
       "key": "RR-070",
-      "menuChecked": "2026-12-18",
+      "menuChecked": "2027-01-01",
       "mixed": false,
       "name": "Martiny's",
       "number": 70,
@@ -20029,21 +20074,22 @@
       },
       "site": "https://www.martinys.com/",
       "slug": "martinys",
-      "tip": "Try a sip first, then eat the marinated grape halfway through the drink. Reserved seats allow 1 hour 45 minutes for one to three guests and two hours for four or more.",
+      "tip": "Guests must be 21 or older. Allow an hour and 45 minutes for one to three people, or two hours for four or more. Seating requests depend on availability.",
       "website": "https://www.martinys.com/"
     },
     {
       "area": "Financial District",
       "book": "https://resy.com/cities/new-york-ny/venues/overstory",
-      "bookingVerified": "2026-12-14",
+      "bookingVerified": "2027-01-01",
       "cuisine": "Cocktail bar",
-      "description": "A Financial District cocktail bar for guests 21 and over.",
+      "description": "On the 64th floor of 70 Pine Street, Overstory pairs a wraparound terrace with cocktails and a short menu of bar snacks. The orders here are for drinks and bites.",
+      "diet": "The focaccia comes with green garbanzo hummus, labne and zhoug. Ask about the bread and dips before choosing it for a vegetarian guest.",
       "format": "Cocktail bar",
-      "how": "The bar accepts reservations and takes walk-ins when seats are available.",
+      "how": "Reserve for two to six on Resy. Most seats go to walk-ins, including solo guests. The bar holds reservations for 15 minutes. Check the $25 per-person cancellation terms before booking.",
       "items": [
         {
           "category": "meat_seafood",
-          "description": "Toasted poppy seed bun with celery and aioli.",
+          "description": "On a toasted poppy seed bun with celery and aioli.",
           "id": "RR-071-I-386D4B1D3",
           "listing": true,
           "main": false,
@@ -20053,7 +20099,52 @@
           "vegetarian": "no"
         },
         {
+          "category": "other",
+          "course": "Bar snacks",
+          "description": "Green garbanzo hummus, labne and zhoug.",
+          "id": "RR-071-I-139587713",
+          "listing": true,
+          "main": false,
+          "name": "Focaccia & Dips",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "cocktail",
+          "description": "Vodka, cherry blossom and strawberry with vermouth and absinthe.",
+          "id": "RR-071-I-418E123A0",
+          "listing": true,
+          "main": false,
+          "name": "Pink Tuxedo",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "dessert",
+          "id": "RR-071-I-C670DD281",
+          "listing": true,
+          "main": false,
+          "name": "Hazelnut Rocher Ice Cream Bar",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Carbonated honey and sea salt.",
+          "id": "RR-071-I-F7A53E704",
+          "listing": true,
+          "main": false,
+          "name": "Salted Honey Soda",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
           "category": "meat_seafood",
+          "description": "Pickled serrano, yogurt dip and hot sauce.",
           "id": "RR-071-I-9404E2F74",
           "listing": true,
           "main": false,
@@ -20061,14 +20152,197 @@
           "rank": 2,
           "vegan": "no",
           "vegetarian": "no"
+        },
+        {
+          "category": "other",
+          "course": "Bar snacks",
+          "description": "Spicy pickled vegetables and roasted almonds.",
+          "id": "RR-071-I-94FBD7BE4",
+          "listing": true,
+          "main": false,
+          "name": "Pickles & Marcona Almonds",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "cocktail",
+          "description": "Gin and dry vermouth with snap pea, peach and plum.",
+          "id": "RR-071-I-C66B7FC8A",
+          "listing": true,
+          "main": false,
+          "name": "Cold Snap",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Jasmine kombucha with celery and lime.",
+          "id": "RR-071-I-858FD8502",
+          "listing": true,
+          "main": false,
+          "name": "Jasmine Sour",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Mango, Scotch bonnet and Tsuyahime rice in toasted nori.",
+          "id": "RR-071-I-B6653C4C7",
+          "listing": true,
+          "main": false,
+          "name": "Hamachi Hand Roll",
+          "rank": 3,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "cocktail",
+          "description": "Whiskey, Earl Grey and vanilla with Champagne and clarified milk.",
+          "id": "RR-071-I-9F4F9B651",
+          "listing": true,
+          "main": false,
+          "name": "In The Clouds",
+          "rank": 3,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "meat_seafood",
+          "description": "Spanish mackerel with pickled peppers and charred fennel.",
+          "id": "RR-071-I-D493A5B21",
+          "listing": true,
+          "main": false,
+          "name": "Mackerel and Saltines",
+          "rank": 4,
+          "vegan": "no",
+          "vegetarian": "no"
+        },
+        {
+          "category": "cocktail",
+          "description": "Tequila and rum with watermelon, chili, sumac and lime.",
+          "id": "RR-071-I-E6E464359",
+          "listing": true,
+          "main": false,
+          "name": "Aguarita",
+          "rank": 4,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
         }
       ],
       "key": "RR-071",
+      "maxParty": 6,
+      "menu": "https://www.overstory-nyc.com/",
+      "menuChecked": "2027-01-01",
       "mixed": false,
       "name": "Overstory",
       "number": 71,
       "ordered": false,
-      "orders": [],
+      "orders": [
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-071-I-858FD8502": 1,
+            "RR-071-I-94FBD7BE4": 1,
+            "RR-071-I-B6653C4C7": 2,
+            "RR-071-I-C66B7FC8A": 1,
+            "RR-071-I-C670DD281": 1
+          },
+          "note": "Start with pickles and almonds, then take one hand roll each. Share the ice cream bar with your drinks.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 2,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-071-I-139587713": 1,
+            "RR-071-I-386D4B1D3": 2,
+            "RR-071-I-418E123A0": 1,
+            "RR-071-I-858FD8502": 1,
+            "RR-071-I-9404E2F74": 2,
+            "RR-071-I-C670DD281": 2,
+            "RR-071-I-E6E464359": 1,
+            "RR-071-I-F7A53E704": 1
+          },
+          "note": "Pass the focaccia while the drinks arrive. Choose one lobster roll or chicken plate per person and split an ice cream bar between each pair.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 4,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        },
+        {
+          "additionalTip": "Customary",
+          "booking": 0,
+          "deposit": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "feeTaxable": true,
+          "fixed": 0,
+          "included": false,
+          "lines": {
+            "RR-071-I-139587713": 1,
+            "RR-071-I-386D4B1D3": 2,
+            "RR-071-I-418E123A0": 1,
+            "RR-071-I-858FD8502": 1,
+            "RR-071-I-9404E2F74": 2,
+            "RR-071-I-94FBD7BE4": 1,
+            "RR-071-I-9F4F9B651": 1,
+            "RR-071-I-B6653C4C7": 2,
+            "RR-071-I-C66B7FC8A": 1,
+            "RR-071-I-C670DD281": 3,
+            "RR-071-I-D493A5B21": 1,
+            "RR-071-I-E6E464359": 1,
+            "RR-071-I-F7A53E704": 1
+          },
+          "note": "Set out the almonds, dips and mackerel for the table. Split into pairs for hand rolls, lobster rolls or fried chicken. Share three ice cream bars.",
+          "prepayment": {
+            "amount": 0,
+            "nonrefundable": false,
+            "treatment": "None"
+          },
+          "service": 0,
+          "serviceTaxable": true,
+          "size": 6,
+          "tipBasis": "Subtotal",
+          "veg": 0
+        }
+      ],
       "platform": "Resy",
       "policy": "https://www.overstory-nyc.com/",
       "priced": false,
@@ -20083,6 +20357,7 @@
       },
       "site": "https://www.overstory-nyc.com/",
       "slug": "overstory",
+      "tip": "Guests must be 21 or older. Check in downstairs at 70 Pine, take the elevator to the 63rd floor and follow the team upstairs. The kitchen closes at 10 pm Sunday and 11 pm Monday through Saturday.",
       "website": "https://www.overstory-nyc.com/"
     },
     {
