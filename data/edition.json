@@ -3,7 +3,7 @@
     "tax": 0.08875,
     "tip": 0.2
   },
-  "refresh": "2027-01-01",
+  "refresh": "2027-01-02",
   "restaurants": [
     {
       "area": "West Village",
@@ -6482,7 +6482,7 @@
     {
       "area": "Lower East Side",
       "book": "https://resy.com/cities/new-york-ny/venues/iara",
-      "bookingVerified": "2026-12-16",
+      "bookingVerified": "2027-01-02",
       "cuisine": "Brazilian",
       "description": "Brazilian cooking on the Lower East Side, with a charcoal grill and a pantry of cassava, tucupi and Amazonian beans.",
       "diet": "Ask for the vegan moqueca when ordering. The standard version contains fish. The kitchen also offers vegan preparations of the heart of palm and cassava broth.",
@@ -6515,7 +6515,7 @@
         {
           "byRequest": true,
           "category": "dessert",
-          "description": "Ask for vegan cupuaçu ice cream with tapioca and sweet farofa.",
+          "description": "Ask for vegan cupuaçu gelato with tapioca pearls and sweet farofa.",
           "id": "RR-016-I-075F1BC81",
           "listing": true,
           "main": false,
@@ -6539,8 +6539,19 @@
           "vegetarian": "modified"
         },
         {
+          "category": "mocktail",
+          "description": "Cupuaçu, lime, coconut milk, decaf black tea and cumaru vanilla honey.",
+          "id": "RR-016-I-CF55D8502",
+          "listing": true,
+          "main": false,
+          "name": "Cupuaçu Sour",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
           "category": "meat_seafood",
-          "description": "Dry-aged tilefish in a coconut and dendê broth with Hudson Valley rice.",
+          "description": "Dry-aged tilefish in a coconut and dendê broth with Anson Mills heritage rice.",
           "essential": true,
           "id": "RR-016-I-00035C5E3",
           "main": false,
@@ -6552,7 +6563,7 @@
         {
           "byRequest": true,
           "category": "vegetarian",
-          "description": "Ask for the vegan preparation of grilled heart of palm with Brazil nuts and basil.",
+          "description": "Request the vegan preparation of heart of palm with candied Brazil nut, cupuaçu and passion fruit vinaigrette.",
           "id": "RR-016-I-81A901C71",
           "listing": true,
           "main": false,
@@ -6575,11 +6586,22 @@
         },
         {
           "category": "dessert",
-          "description": "Cassava and coconut toffee cake.",
+          "description": "Cassava and coconut cake with coconut-lime sorbet and cumaru toffee.",
           "id": "RR-016-I-8A16E0C05",
           "listing": true,
           "main": false,
           "name": "Bolo de Mandioca",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
+          "category": "mocktail",
+          "description": "Apple, puxuri and club soda.",
+          "id": "RR-016-I-177ED13A1",
+          "listing": true,
+          "main": false,
+          "name": "Apple Soda",
           "rank": 2,
           "vegan": "unknown",
           "vegetarian": "unknown"
@@ -6645,7 +6667,7 @@
       "key": "RR-016",
       "maxParty": 6,
       "menu": "https://iara.nyc/menu",
-      "menuChecked": "2026-12-16",
+      "menuChecked": "2027-01-02",
       "mixed": true,
       "name": "Iara",
       "number": 16,
@@ -12350,14 +12372,14 @@
     {
       "area": "Nolita",
       "book": "https://resy.com/cities/new-york-ny/venues/rubirosa",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2027-01-02",
       "cuisine": "Italian / pizza",
       "description": "Thin-crust pies come in two sizes on Mulberry Street. Split an 18-inch pie, or save room for the sausage and broccoli rabe cavatelli.",
       "diet": "Choose vegan cheese on the Fresca or Classic. Order a separate pie for the table to share.",
       "dietType": "Good",
       "family": "Italian",
       "format": "À la carte",
-      "how": "Book for up to seven on Resy. You can also call at 11 am ET or join the walk-in list in person.",
+      "how": "Book for up to seven on Resy or call (212) 965-0500 from 11 am ET. Walk-ins join the list in person. Allow 75 minutes for two or 90 minutes for four to seven.",
       "items": [
         {
           "category": "cocktail",
@@ -12589,7 +12611,7 @@
       "key": "RR-040",
       "maxParty": 7,
       "menu": "https://www.rubirosanyc.com/menus/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2027-01-02",
       "mixed": true,
       "name": "Rubirosa",
       "number": 40,
@@ -25983,16 +26005,17 @@
     {
       "area": "Nolita",
       "book": "https://resy.com/cities/new-york-ny/venues/thai-diner",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2027-01-02",
       "cuisine": "Thai",
       "description": "Thai American cooking in Nolita. Vegetarian and vegan versions appear separately on the menu.",
       "diet": "Several noodle and rice dishes have a vegan version with tofu.",
       "dietType": "Good",
       "format": "À la carte",
-      "how": "Most seats go to walk-ins. A few tables open online. Bring the whole party before asking for a table.",
+      "how": "Most seats go to walk-ins. Arrive together to join the list. Resy has a few tables up to a week ahead and holds them for ten minutes. Tables of six or more include a 20% gratuity.",
       "items": [
         {
           "category": "meat_seafood",
+          "description": "Chicken, lemongrass and tapioca dumplings with a spicy dipping sauce.",
           "id": "RR-099-I-5E8139E0F",
           "main": false,
           "name": "Drunken Dumplings",
@@ -26013,6 +26036,7 @@
         },
         {
           "category": "cocktail",
+          "description": "Tequila, tamarind, Thai bird chili and lime. Mezcal costs extra.",
           "id": "RR-099-I-D39371D1C",
           "main": false,
           "name": "Spicy Tamarind Margarita",
@@ -26022,6 +26046,7 @@
         },
         {
           "category": "meat_seafood",
+          "description": "Egg, cheese and sai oua herbal sausage wrapped in roti. Available until 4 pm.",
           "id": "RR-099-I-E06A787C8",
           "main": false,
           "name": "Thai Diner Egg Sandwich",
@@ -26031,6 +26056,7 @@
         },
         {
           "category": "cocktail",
+          "description": "Vodka, guava and mint.",
           "id": "RR-099-I-0AB0F5CAF",
           "main": false,
           "name": "Guava Sour",
@@ -26111,7 +26137,7 @@
       ],
       "key": "RR-099",
       "menu": "https://www.thaidiner.com/home-1",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2027-01-02",
       "mixed": true,
       "name": "Thai Diner",
       "number": 99,
@@ -26299,7 +26325,7 @@
           "veg": 4
         },
         {
-          "additionalTip": "Customary",
+          "additionalTip": "None",
           "booking": 0,
           "deposit": {
             "amount": 0,
@@ -26308,7 +26334,7 @@
           },
           "feeTaxable": true,
           "fixed": 0,
-          "included": false,
+          "included": true,
           "lines": {
             "RR-099-I-0AB0F5CAF": 3,
             "RR-099-I-4D35552AD": 2,
@@ -26325,14 +26351,14 @@
             "nonrefundable": false,
             "treatment": "None"
           },
-          "service": 0,
-          "serviceTaxable": true,
+          "service": 0.2,
+          "serviceTaxable": false,
           "size": 6,
           "tipBasis": "Subtotal",
           "veg": 0
         },
         {
-          "additionalTip": "Customary",
+          "additionalTip": "None",
           "booking": 0,
           "deposit": {
             "amount": 0,
@@ -26341,7 +26367,7 @@
           },
           "feeTaxable": true,
           "fixed": 0,
-          "included": false,
+          "included": true,
           "lines": {
             "RR-099-I-0AB0F5CAF": 3,
             "RR-099-I-4D35552AD": 1,
@@ -26358,14 +26384,14 @@
             "nonrefundable": false,
             "treatment": "None"
           },
-          "service": 0,
-          "serviceTaxable": true,
+          "service": 0.2,
+          "serviceTaxable": false,
           "size": 6,
           "tipBasis": "Subtotal",
           "veg": 3
         },
         {
-          "additionalTip": "Customary",
+          "additionalTip": "None",
           "booking": 0,
           "deposit": {
             "amount": 0,
@@ -26374,7 +26400,7 @@
           },
           "feeTaxable": true,
           "fixed": 0,
-          "included": false,
+          "included": true,
           "lines": {
             "RR-099-I-55CC66265": 2,
             "RR-099-I-7D22722D6": 2,
@@ -26387,8 +26413,8 @@
             "nonrefundable": false,
             "treatment": "None"
           },
-          "service": 0,
-          "serviceTaxable": true,
+          "service": 0.2,
+          "serviceTaxable": false,
           "size": 6,
           "tipBasis": "Subtotal",
           "veg": 6
