@@ -7369,28 +7369,48 @@
     {
       "area": "Upper East Side",
       "book": "https://www.sevenrooms.com/explore/sushinoznyc/reservations/create/search/",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2027-01-02",
       "cuisine": "Omakase",
       "description": "An Upper East Side omakase with a 48-hour notice policy for dietary requests.",
-      "diet": "Sushi Noz cannot accommodate vegetarian or gluten-free menus. Discuss other dietary restrictions at least 72 hours ahead.",
+      "diet": "Sushi Noz cannot accommodate vegetarian, gluten-free, shellfish-free, soy-free, rice-free or kosher menus. Contact the restaurant at least 72 hours ahead about other restrictions.",
       "dietType": "Not accommodated",
       "format": "Omakase",
-      "how": "Book on SevenRooms and check the chef residency first. Review the 72-hour cancellation rule before paying.",
+      "how": "Check the chef on SevenRooms. The six-seat Ash Room starts at 5:30 and 8:45 pm, the eight-seat Hinoki counter at 6 and 9 pm. Cancel more than 72 hours ahead for a refund less 3%. Later cancellations forfeit the deposit.",
       "items": [
         {
+          "category": "beverage_pairing",
+          "id": "RR-020-I-0EB353A6F",
+          "listing": true,
+          "main": false,
+          "name": "Signature Pairing",
+          "rank": 1,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
+        },
+        {
           "category": "tasting_menu",
-          "description": "Five or six small plates precede the nigiri. Leave room for the final miso soup, tamago and dessert.",
+          "description": "Five or six small plates precede 12 to 14 pieces of seasonal nigiri, then miso soup, tamago and dessert.",
           "id": "RR-020-I-1308EFF53",
           "main": false,
           "name": "Edomae tasting menu",
           "rank": 1,
           "vegan": "unknown",
           "vegetarian": "unknown"
+        },
+        {
+          "category": "beverage_pairing",
+          "id": "RR-020-I-CD7638484",
+          "listing": true,
+          "main": false,
+          "name": "Prestige Pairing",
+          "rank": 2,
+          "vegan": "unknown",
+          "vegetarian": "unknown"
         }
       ],
       "key": "RR-020",
       "menu": "https://www.sushinoz.com/",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2027-01-02",
       "menuLabel": "Omakase details",
       "mixed": false,
       "name": "Sushi Noz",
@@ -7410,7 +7430,8 @@
         "weekday": null
       },
       "site": "https://www.sushinoz.com/",
-      "slug": "sushi-noz"
+      "slug": "sushi-noz",
+      "tip": "Allow about two and a half hours. Pairings typically mix sake, champagne and white wine."
     },
     {
       "area": "Williamsburg",
@@ -9666,16 +9687,17 @@
     {
       "area": "Flatiron",
       "book": "https://resy.com/cities/new-york-ny/venues/eleven-madison-park",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2027-01-02",
       "cuisine": "Contemporary tasting",
       "description": "The dining room offers a full tasting menu. The bar offers a shorter tasting and à la carte snacks.",
       "diet": "The full tasting menu can be served entirely plant-based.",
       "dietType": "Good",
       "format": "Tasting menu",
-      "how": "The following month opens on the first of each month. Choose the dining room or bar tasting before looking on Resy.",
+      "how": "The following month opens on the first. Book up to seven in the dining room or four in the lounge. Resy takes full payment for tastings, with no refunds or date changes.",
       "items": [
         {
           "category": "tasting_menu",
+          "description": "Six courses mix individual and shared plates. Allow two to three hours for two diners. A fully plant-based menu is available.",
           "id": "RR-031-I-60ACF60C2",
           "main": false,
           "name": "Dining room tasting menu",
@@ -9685,7 +9707,7 @@
         },
         {
           "category": "tasting_menu",
-          "description": "For a shorter dinner, book the bar. Walk-in snacks and drinks are a separate option.",
+          "description": "Four or five courses at a lounge table. Allow about two hours for two diners.",
           "id": "RR-031-I-A23D17DA0",
           "main": false,
           "name": "Bar tasting menu",
@@ -9695,8 +9717,9 @@
         }
       ],
       "key": "RR-031",
+      "maxParty": 7,
       "menu": "https://www.elevenmadisonpark.com/ourrestaurant",
-      "menuChecked": "2026-12-15",
+      "menuChecked": "2027-01-02",
       "menuLabel": "Menu formats",
       "mixed": false,
       "name": "Eleven Madison Park",
@@ -9717,7 +9740,7 @@
       },
       "site": "https://www.elevenmadisonpark.com/",
       "slug": "eleven-madison-park",
-      "tip": "The bar also accepts walk-ins for à la carte snacks and drinks.",
+      "tip": "For a shorter visit, walk in for bar snacks and drinks. Gratuity is separate from the tasting menu.",
       "website": "https://www.elevenmadisonpark.com/"
     },
     {
@@ -21940,17 +21963,17 @@
     {
       "area": "Tribeca",
       "book": "https://resy.com/cities/ny/ito",
-      "bookingVerified": "2026-12-15",
+      "bookingVerified": "2027-01-02",
       "cuisine": "Omakase",
       "description": "A 16-seat omakase counter on Barclay Street with two sittings each evening, Tuesday to Saturday.",
-      "diet": "ITO cannot accommodate vegetarians, vegans or diners avoiding raw fish. Other dietary requests require at least 48 hours’ notice.",
+      "diet": "ITO cannot accommodate vegetarian or vegan menus or guests avoiding raw fish. Resy asks for 72 hours’ notice for other restrictions.",
       "dietType": "Not accommodated",
       "format": "Omakase",
-      "how": "Seatings are at 6 pm and 8:30 pm, Tuesday through Saturday.",
+      "how": "Book up to six on Resy for 6 or 8:30 pm, Tuesday through Saturday. Confirm within 24 hours of the reminder. Changes or cancellations inside 72 hours cost $295 per affected guest.",
       "items": [
         {
           "category": "tasting_menu",
-          "description": "Allow two hours for the counter. Drinks are separate and requests for dietary changes need at least 48 hours’ notice.",
+          "description": "A two-hour sushi counter menu. Beverages, tax and gratuity are separate.",
           "id": "RR-078-I-B5C82E858",
           "main": false,
           "name": "Omakase",
@@ -21960,6 +21983,7 @@
         },
         {
           "category": "beverage_pairing",
+          "description": "The seasonal pairing typically combines wine and sake.",
           "id": "RR-078-I-C567BFBA5",
           "main": false,
           "name": "Seasonal beverage pairing",
@@ -21969,8 +21993,9 @@
         }
       ],
       "key": "RR-078",
+      "maxParty": 6,
       "menu": "https://itotribeca.com/ito-new-york",
-      "menuChecked": "2026-12-14",
+      "menuChecked": "2027-01-02",
       "menuLabel": "Omakase details",
       "mixed": false,
       "name": "ITO",
@@ -21991,7 +22016,7 @@
       },
       "site": "https://itotribeca.com/ito-new-york",
       "slug": "ito",
-      "tip": "Allow two hours. Sittings begin at 6 pm and 8.30 pm."
+      "tip": "Look for the black door and allow two hours at the counter."
     },
     {
       "area": "Flatiron",
